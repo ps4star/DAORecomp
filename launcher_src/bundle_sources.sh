@@ -28,5 +28,19 @@ bundle_sources() {
 # bundle_check [--compile] FILE GEN: FILE (a launcher, a bundle.bin or bundle_macos.bin) against bundle_sources GEN
 bundle_check() {
 	c=""; [ "$1" = --compile ] && { c=--compile; shift; }
+	case "$1" in
+	*linux_arm64*)
+		# (the Linux ARM64 launcher carries no FFmpeg program -- nothing of Convert Movies for DAO -- and release_check.sh
+		# has no way to say so: its step 1 here, ff13decomp2's bundle_verify.exe with --no-ffmpeg; its compile step
+		# covers the x86-64 targets, which the other launchers' checks already compile)
+		BV="${FF13DECOMP:-$HOME/proj/ff13decomp2}/build/bundle_verify.exe"
+		echo "release_check: $1 (Linux ARM64: no FFmpeg program)"
+		bundle_sources "$2" | while IFS= read -r a; do printf '%s=%s\0' "$(wslpath -m "${a%=*}")" "${a##*=}"; done |
+			xargs -0 "$BV" "$(wslpath -m "$1")" --no-ffmpeg > /tmp/daorecomp_bv_arm64.out 2>&1
+		rc=$?
+		grep -v '^bundle_verify: FFmpeg present$' /tmp/daorecomp_bv_arm64.out | sed 's/^/  /' | tail -40
+		[ $rc = 0 ] || { echo "release_check: $1 is incomplete or does not hold the current sources (above) -- build it again"; return 1; }
+		return 0 ;;
+	esac
 	bundle_sources "$2" | tr '\n' '\0' | xargs -0 sh "${FF13DECOMP:-$HOME/proj/ff13decomp2}/tools/bundle_verify/release_check.sh" $c "$1"
 }
