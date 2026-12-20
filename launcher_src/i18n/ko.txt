@@ -1,0 +1,2481 @@
+# The launcher in ko (launcher/i18n.odin): each English text, and its translation under it after a tab.
+# Made by tools/launcher_i18n.sh merge.
+@languages ko
+Cannot make the APK's signing key (no random numbers from the system).
+	APK 서명 키를 만들 수 없습니다(시스템에서 난수를 얻을 수 없음).
+Cannot make the APK's certificate.
+	APK 인증서를 만들 수 없습니다.
+Cannot sign the APK's certificate.
+	APK 인증서에 서명할 수 없습니다.
+Cannot keep the APK's signing key in %s.
+	APK 서명 키를 %s에 보관할 수 없습니다.
+A new signing key for your APKs: %s (keep it: an update installs over the app only when signed by the same key)
+	APK용 새 서명 키: %s (잘 보관하세요: 같은 키로 서명된 경우에만 기존 앱 위에 업데이트를 설치할 수 있습니다)
+Cannot sign the APK.
+	APK에 서명할 수 없습니다.
+Cannot write %s.
+	%s을(를) 쓸 수 없습니다.
+This launcher carries no APK files for %s (%s).
+	이 런처에는 %s(%s)용 APK 파일이 없습니다.
+Cannot read %s.
+	%s을(를) 읽을 수 없습니다.
+Writing the APK
+	APK 쓰는 중
+As AppImage
+	AppImage로
+DAORecomp: the game is not at $XRC_GAME_DIR
+	DAORecomp: $XRC_GAME_DIR에 게임이 없습니다
+Copy your "Dragon Age: Origins" folder (the one with weiss_data in it) next to the AppImage, or set XRC_GAME_DIR.
+	"Dragon Age: Origins" 폴더(weiss_data가 있는 폴더)를 AppImage 옆에 복사하거나 XRC_GAME_DIR을 설정하세요.
+Packing the AppImage
+	AppImage 패키징 중
+This launcher carries no AppImage runtime for %s.
+	이 런처에는 %s용 AppImage 런타임이 없습니다.
+not compressed: install squashfs-tools (mksquashfs) for a smaller file
+	압축되지 않음: 파일을 더 작게 하려면 squashfs-tools(mksquashfs)를 설치하세요
+Checking the game
+	게임 확인 중
+No C compiler that can build the game: install one first.
+	게임을 빌드할 수 있는 C 컴파일러가 없습니다. 먼저 설치하세요.
+Game: %s
+	게임: %s
+Compiler: %s
+	컴파일러: %s
+Deleted %d old source files
+	이전 소스 파일 %d개를 삭제했습니다
+Sources: %s (%d files changed)
+	소스: %s (%d개 파일 변경됨)
+This launcher carries no files for %s.
+	이 런처에는 %s용 파일이 없습니다.
+FFmpeg: your own build in %s
+	FFmpeg: %s의 사용자 빌드
+Options: %v
+	옵션: %v
+Link-Time Optimization is off for this build: Clang's needs LLVM's linker (ld.lld) beside it, and there is none.
+	이 빌드에서는 링크 타임 최적화가 꺼집니다: Clang의 LTO에는 옆에 LLVM 링커(ld.lld)가 필요한데 없습니다.
+Compiling %d of %d files on %d cores
+	%d / %d개 파일을 %d개 코어로 컴파일 중
+Compiling: %d of %d (%s)
+	컴파일 중: %d / %d (%s)
+Linking
+	링크 중
+Linking failed.
+	링크에 실패했습니다.
+(If DAORecomp is running, close it and Build again: Windows cannot replace a running program.)
+	(DAORecomp가 실행 중이면 종료한 후 다시 [빌드]하세요: Windows는 실행 중인 프로그램을 교체할 수 없습니다.)
+Cannot write the output in %s.
+	%s에 출력을 쓸 수 없습니다.
+Built %s: copy it to the %s computer with %s (it says how).
+	%s 빌드 완료: %s 컴퓨터에 %s(으)로 복사하세요(방법이 안내되어 있습니다).
+Built %s: install it on the %s device; %s says how, and where the game's files go.
+	%s 빌드 완료: %s 기기에 설치하세요. 방법과 게임 파일 위치는 %s에 안내되어 있습니다.
+Built %s: copy the folder %s to the %s computer (its README.txt says how).
+	%s 빌드 완료: %s 폴더를 %s 컴퓨터에 복사하세요(방법은 폴더 안의 README.txt 참고).
+Built
+	빌드 완료
+Built %s
+	%s 빌드 완료
+Cannot write %s in %s.
+	%s을(를) %s에 쓸 수 없습니다.
+Profile-Guided Optimization is off for this build: %s.
+	이 빌드에서는 프로필 기반 최적화가 꺼집니다: %s.
+Profile-Guided Optimization is off for this build: no profile in the bundle.
+	이 빌드에서는 프로필 기반 최적화가 꺼집니다: 번들에 프로필이 없습니다.
+Profile-Guided Optimization is off for this build: this Clang cannot read the profile (an older version?).
+	이 빌드에서는 프로필 기반 최적화가 꺼집니다: 이 Clang은 프로필을 읽을 수 없습니다(이전 버전?).
+Profile-Guided Optimization: %s
+	프로필 기반 최적화: %s
+Could not read the data folder %s: %v
+	데이터 폴더 %s을(를) 읽을 수 없습니다: %v
+Clearing the data folder: %s
+	데이터 폴더 지우는 중: %s
+Could not delete %s: %v
+	%s을(를) 삭제할 수 없습니다: %v
+Any ARM64 CPU (Default)
+	모든 ARM64 CPU(기본값)
+Ampere / Graviton 2 servers
+	Ampere / Graviton 2 서버
+64-bit ARM Linux (glibc 2.34 or newer: Debian 12, Ubuntu 22.04, Raspberry Pi OS 12 and later)
+	64비트 ARM Linux(glibc 2.34 이상: Debian 12, Ubuntu 22.04, Raspberry Pi OS 12 이후)
+Any ARM64 phone (Default)
+	모든 ARM64 휴대폰(기본값)
+2019 and later flagships (Cortex-A76)
+	2019년 이후 플래그십(Cortex-A76)
+2021 and later flagships (Cortex-X1)
+	2021년 이후 플래그십(Cortex-X1)
+Android 10 or newer, 64-bit ARM, Vulkan: an APK to install (no cutscenes yet)
+	Android 10 이상, 64비트 ARM, Vulkan: 설치용 APK(컷신은 아직 미지원)
+Needs Clang (GCC compiles only for its own computer): install Clang, then Check again on the Home tab.
+	Clang이 필요합니다(GCC는 자기 컴퓨터용으로만 컴파일합니다): Clang을 설치한 후 홈 탭에서 [다시 확인]을 누르세요.
+Needs LLVM's linker (ld.lld.exe) beside Clang: LLVM-MinGW and MSYS2's Clang have it.
+	Clang 옆에 LLVM 링커(ld.lld.exe)가 필요합니다: LLVM-MinGW와 MSYS2의 Clang에 포함되어 있습니다.
+Needs LLVM's linker, lld (e.g. sudo apt install lld).
+	LLVM 링커 lld가 필요합니다(예: sudo apt install lld).
+Target: %s, CPU %s
+	대상: %s, CPU %s
+Linker: %s
+	링커: %s
+Builds the game for another kind of computer, with the Options tab's options. It runs there, not here.
+	옵션 탭의 설정으로 다른 종류의 컴퓨터용 게임을 빌드합니다. 이 컴퓨터가 아닌 해당 컴퓨터에서 실행됩니다.
+Target:
+	대상:
+Runs on every 64-bit ARM phone
+	모든 64비트 ARM 휴대폰에서 실행
+Runs on every ARM64 CPU
+	모든 ARM64 CPU에서 실행
+Faster there, but only that CPU and newer ones
+	해당 기기에서 더 빠르지만, 그 CPU 이상에서만 실행
+Settings:
+	설정:
+Use Android Preset
+	Android 프리셋 사용
+Sets the Options tab for a phone: 960x540, 60 fps, 512 shadows, anti-aliasing off, half-resolution effects, 4 GB memory, -O1, 2 pipeline threads. Builds for this computer use them too.
+	옵션 탭을 휴대폰용으로 설정합니다: 960x540, 60 fps, 그림자 512, 안티앨리어싱 끔, 효과 절반 해상도, 메모리 4 GB, -O1, 파이프라인 스레드 2개. 이 컴퓨터용 빌드에도 적용됩니다.
+Sets the Options tab: 960x540, 60 fps, light graphics
+	옵션 탭 설정: 960x540, 60 fps, 가벼운 그래픽
+Compiler:
+	컴파일러:
+Looking for compilers…
+	컴파일러 찾는 중…
+No Clang found
+	Clang을 찾을 수 없음
+Linker:
+	링커:
+No lld found
+	lld를 찾을 수 없음
+Output:
+	출력:
+Not built yet
+	아직 빌드되지 않음
+Build for %s
+	%s용 빌드
+Wait for the current task to finish.
+	현재 작업이 끝날 때까지 기다리세요.
+Needs the game (its exe is read for the build): choose its folder on the Home tab.
+	게임이 필요합니다(빌드 시 exe를 읽음): 홈 탭에서 게임 폴더를 선택하세요.
+Builds the game for %s into %s.
+	%s용 게임을 %s에 빌드합니다.
+Cancel
+	취소
+Clang (Best)
+	Clang(최적)
+Choose clang
+	clang 선택
+cannot write in the launcher's folder
+	런처 폴더에 쓸 수 없음
+it does not start
+	실행되지 않음
+not found
+	찾을 수 없음
+the C library's headers (pthread.h) are missing -- SteamOS removes them; Install it for me puts them back
+	C 라이브러리 헤더(pthread.h)가 없습니다 -- SteamOS에서 제거됩니다. [자동 설치]로 복원할 수 있습니다
+the C library's headers (pthread.h) are missing: install glibc's development files (Install it for me)
+	C 라이브러리 헤더(pthread.h)가 없습니다: glibc 개발 파일을 설치하세요([자동 설치])
+it cannot build the game (%s)
+	게임을 빌드할 수 없음(%s)
+the programs it makes do not run here (%s)
+	생성한 프로그램이 여기서 실행되지 않음(%s)
+the programs it makes do not run here
+	생성한 프로그램이 여기서 실행되지 않음
+C compiler
+	C 컴파일러
+builds the game from the bundled sources
+	번들된 소스로 게임을 빌드합니다
+Visual C++ (cl) is installed, but it cannot build the game yet (it needs clang)
+	Visual C++(cl)이 설치되어 있지만 아직 게임을 빌드할 수 없습니다(clang 필요)
+none found
+	찾을 수 없음
+Install LLVM-MinGW (winget)
+	LLVM-MinGW 설치(winget)
+Install Apple's command line tools
+	Apple 명령줄 도구 설치
+Install Clang and the C headers (%s)
+	Clang 및 C 헤더 설치(%s)
+Install Clang (%s)
+	Clang 설치(%s)
+Links
+	관련 링크
+converts the movies (the game plays them without it)
+	동영상을 변환합니다(없어도 게임은 동영상을 재생할 수 있음)
+included with the launcher
+	런처에 포함됨
+included with the launcher (the Windows FFmpeg: Convert Movies runs it through Wine)
+	런처에 포함됨(Windows용 FFmpeg: [동영상 변환]이 Wine을 통해 실행)
+Install FFmpeg (winget)
+	FFmpeg 설치(winget)
+Install FFmpeg (Homebrew)
+	FFmpeg 설치(Homebrew)
+Install Homebrew (brew.sh) first, then FFmpeg
+	먼저 Homebrew(brew.sh)를 설치한 후 FFmpeg를 설치하세요
+Install FFmpeg (%s)
+	FFmpeg 설치(%s)
+Looking for C compilers
+	C 컴파일러 찾는 중
+Looking for FFmpeg
+	FFmpeg 찾는 중
+Looking for Wine
+	Wine 찾는 중
+Checked what is installed
+	설치된 항목을 확인했습니다
+The install ended with code %d.
+	설치가 코드 %d(으)로 종료되었습니다.
+Finish the installer Apple opened, then press Check again.
+	Apple이 연 설치 프로그램을 완료한 후 [다시 확인]을 누르세요.
+Choose clang…
+	clang 선택…
+Choose clang.exe (e.g. LLVM-MinGW's bin\clang.exe)
+	clang.exe를 선택하세요(예: LLVM-MinGW의 bin\clang.exe)
+Checking
+	확인 중
+runs the movie converter (a Windows program) for Convert Movies
+	[동영상 변환]에서 동영상 변환기(Windows 프로그램)를 실행합니다
+not found (only Convert Movies needs it)
+	찾을 수 없음([동영상 변환]에만 필요)
+Install Wine (Homebrew)
+	Wine 설치(Homebrew)
+Install Homebrew (brew.sh) first, then Wine
+	먼저 Homebrew(brew.sh)를 설치한 후 Wine을 설치하세요
+not found: install Proton in Steam (only Convert Movies needs it)
+	찾을 수 없음: Steam에서 Proton을 설치하세요([동영상 변환]에만 필요)
+In Steam: Library > search Proton > install one, then Check again
+	Steam에서: 라이브러리 > Proton 검색 > 하나를 설치한 후 [다시 확인]을 누르세요
+Install Wine (%s)
+	Wine 설치(%s)
+English
+	영어
+Japanese
+	일본어
+French
+	프랑스어
+German
+	독일어
+Italian
+	이탈리아어
+Spanish
+	스페인어
+Korean
+	한국어
+Traditional Chinese
+	중국어(번체)
+These can be changed once the current task has finished.
+	현재 작업이 끝나면 변경할 수 있습니다.
+These apply the next time the game starts; no Build needed.
+	다음 게임 시작 시 적용됩니다. 빌드할 필요 없습니다.
+Language
+	언어
+Voice:
+	음성:
+The spoken language, cutscenes included
+	음성 언어(컷신 포함)
+Subtitles & UI:
+	자막 및 UI:
+The language of subtitles, menus and all other text
+	자막, 메뉴 및 기타 모든 텍스트의 언어
+Cutscenes
+	컷신
+Cutscene Colors:
+	컷신 색상:
+Corrected
+	보정
+Original
+	원본
+As the PC release shows them: dark scenes crushed to black, bright ones blown out
+	PC판 그대로의 표시: 어두운 장면은 검게 뭉개지고 밝은 장면은 하얗게 날아감
+The cutscenes' full color range, as encoded: detail kept in dark and bright scenes
+	인코딩된 그대로의 전체 색 범위: 어두운 장면과 밝은 장면의 디테일 유지
+Brightness:
+	밝기:
+Cutscene brightness (a gain: black stays black)
+	컷신 밝기(게인: 검은색은 그대로 유지)
+Contrast:
+	대비:
+Cutscene contrast, about mid-gray
+	중간 회색 기준 컷신 대비
+Saturation:
+	채도:
+Cutscene color strength (0%: black and white)
+	컷신 색 강도(0%: 흑백)
+Reset
+	초기화
+Save Folders
+	세이브 폴더
+Not found
+	찾을 수 없음
+1 .dat file
+	.dat 파일 1개
+Remove
+	제거
+No folders added
+	추가된 폴더 없음
+Add Folder…
+	폴더 추가…
+Folders with save files (.dat) for the game to take in, besides Steam's; the newest copy of each save wins
+	Steam 외에 게임이 불러올 세이브 파일(.dat)이 있는 폴더. 각 세이브는 가장 최신 사본이 사용됩니다
+HD Textures
+	HD 텍스처
+Import ZIP Again…
+	ZIP 다시 가져오기…
+Import ZIP…
+	ZIP 가져오기…
+Get
+	받기
+Get downloads the mod's ZIP (Nexus Mods); Import ZIP… puts its textures beside the game's (about 25 GB free needed while it runs)
+	[받기]는 모드 ZIP을 다운로드합니다(Nexus Mods). [ZIP 가져오기…]는 텍스처를 게임 파일 옆에 배치합니다(진행 중 약 25 GB의 여유 공간 필요)
+Importing: %s
+	가져오는 중: %s
+Imported from %s (%s voices); the game's own files are unchanged
+	%s에서 가져옴(%s 음성). 게임 원본 파일은 변경되지 않았습니다
+Import Archive Again…
+	아카이브 다시 가져오기…
+Import Archive…
+	아카이브 가져오기…
+Get downloads the mod (Nexus Mods: the standalone version); Import Archive… unpacks its textures (about 3.5 GB) beside the game's
+	[받기]는 모드를 다운로드합니다(Nexus Mods: 독립 실행형 버전). [아카이브 가져오기…]는 텍스처(약 3.5 GB)를 게임 파일 옆에 압축 해제합니다
+Imported from %s (%s files): sharper fonts, menus and maps
+	%s에서 가져옴(%s개 파일): 더 선명한 글꼴, 메뉴, 지도
+HD Textures:
+	HD 텍스처:
+Import an HD mod first
+	먼저 HD 모드를 가져오세요
+the HD Project's and the HD Fonts & GUI textures
+	HD Project 및 HD Fonts & GUI 텍스처
+the HD Project's textures
+	HD Project 텍스처
+the HD Fonts & GUI textures
+	HD Fonts & GUI 텍스처
+The game uses %s
+	게임에서 사용: %s
+The game's own textures
+	게임 원본 텍스처
+The game's original archives were discarded: the HD textures are always used
+	게임의 원본 아카이브가 삭제되었습니다: HD 텍스처가 항상 사용됩니다
+Imported for %s voices: with these voices the game's own textures are used (Import again)
+	%s 음성용으로 가져옴: 현재 음성에서는 게임 원본 텍스처가 사용됩니다(다시 가져오세요)
+Old Assets:
+	이전 에셋:
+Discard Old Assets
+	이전 에셋 삭제
+After an import: deletes the mod's ZIP and the game's archives the HD copies replace
+	가져온 후: 모드 ZIP과 HD 사본으로 대체된 게임 아카이브를 삭제합니다
+Discarded (Steam's Verify integrity of game files restores them)
+	삭제됨(Steam의 게임 파일 무결성 확인으로 복원 가능)
+Frees about %.1f GB (the mod's ZIP and the game's replaced archives)
+	약 %.1f GB 확보(모드 ZIP과 대체된 게임 아카이브)
+Choose a folder with save files (.dat)
+	세이브 파일(.dat)이 있는 폴더 선택
+Choose an HD mod's archive (the HD Project's .zip, HD Fonts and GUI's .rar)
+	HD 모드 아카이브 선택(HD Project의 .zip, HD Fonts and GUI의 .rar)
+Choose the Dragon Age: Origins folder
+	Dragon Age: Origins 폴더 선택
+Mod archives (.zip, .rar)
+	모드 아카이브(.zip, .rar)
+*.zip *.ZIP *.rar *.RAR|Mod archives
+	*.zip *.ZIP *.rar *.RAR|모드 아카이브
+Up
+	위로
+Home
+	홈
+(no folders or ZIP files here)
+	(여기에 폴더나 ZIP 파일이 없음)
+(no folders here)
+	(여기에 폴더가 없음)
+Click the FF XIII HD Project's ZIP file to import it.
+	FF XIII HD Project의 ZIP 파일을 클릭하여 가져옵니다.
+Dragon Age: Origins is in this folder.
+	이 폴더에 Dragon Age: Origins가 있습니다.
+Open the folder Dragon Age: Origins is installed in (the one with weiss_data).
+	Dragon Age: Origins가 설치된 폴더(weiss_data가 있는 폴더)를 여세요.
+No .dat files in this folder (only its own files are looked at, not its subfolders').
+	이 폴더에 .dat 파일이 없습니다(하위 폴더는 제외하고 이 폴더의 파일만 확인합니다).
+Choose this folder
+	이 폴더 선택
+the launcher's sources are damaged (no dispatch table)
+	런처 소스가 손상되었습니다(디스패치 테이블 없음)
+the launcher's sources are damaged (no exe check)
+	런처 소스가 손상되었습니다(exe 검사 없음)
+it cannot be read
+	읽을 수 없음
+it is not a Windows program
+	Windows 프로그램이 아님
+it is another regional edition of the game (Steam depot %s; this launcher's code is from the North America / Europe edition, depot 292122): it is not supported yet, and re-installing gets the same one
+	게임의 다른 지역판입니다(Steam 디포 %s. 이 런처의 코드는 북미/유럽판, 디포 292122 기준): 아직 지원되지 않으며, 다시 설치해도 같은 판이 설치됩니다
+Steam's DRM wrapper removed
+	Steam DRM 래퍼 제거됨
+a modified copy of the game (%s)
+	수정된 게임 사본(%s)
+a different version of the game or a modified copy
+	다른 버전의 게임 또는 수정된 사본
+Cannot run %s.
+	%s을(를) 실행할 수 없습니다.
+Cannot copy %s to %s (is there room?).
+	%s을(를) %s에 복사할 수 없습니다(공간이 충분한가요?).
+Choose the Dragon Age: Origins folder first (Home).
+	먼저 Dragon Age: Origins 폴더를 선택하세요(홈).
+The game's original archives were discarded (Discard Old Assets): an import needs them. Have Steam restore them (Properties > Installed Files > Verify integrity of game files), then Import again.
+	게임의 원본 아카이브가 삭제되었습니다([이전 에셋 삭제]): 가져오려면 원본이 필요합니다. Steam에서 복원한 후(속성 > 설치된 파일 > 게임 파일 무결성 확인) 다시 가져오세요.
+Checking the ZIP
+	ZIP 확인 중
+Cannot open %s.
+	%s을(를) 열 수 없습니다.
+The game has no weiss_data/sys/%s%s.win32.bin (%s voices).
+	게임에 weiss_data/sys/%s%s.win32.bin이 없습니다(%s 음성).
+The mod's tools are Windows programs: install Wine (Home tab: Check) and Import again.
+	모드의 도구는 Windows 프로그램입니다: Wine을 설치하고(홈 탭: [다시 확인]) 다시 가져오세요.
+Setting up Wine (the first time: about a minute)
+	Wine 설정 중(처음 한 번: 약 1분)
+Wine could not set up its folder (%s).
+	Wine이 폴더를 설정하지 못했습니다(%s).
+Cannot make %s.
+	%s을(를) 만들 수 없습니다.
+Importing %s (%d textures) for %s voices into %s
+	%s(텍스처 %d개)을(를) %s 음성용으로 %s에 가져오는 중
+This takes a while and needs about 25 GB free while it runs (about 8 GB stay). The game's own files are not changed.
+	시간이 걸리며 진행 중에는 약 25 GB의 여유 공간이 필요합니다(최종적으로 약 8 GB 사용). 게임 원본 파일은 변경되지 않습니다.
+FF XIII HD Project import: %s -> %s (region %s)
+	FF XIII HD Project 가져오기: %s -> %s (지역 %s)
+Unpacking the ZIP: %d of about %d files
+	ZIP 압축 해제 중: %d / 약 %d개 파일
+Cannot unpack %s from the ZIP (is there room?).
+	ZIP에서 %s을(를) 압축 해제할 수 없습니다(공간이 충분한가요?).
+The mod's ff13tool.exe does not run here.
+	모드의 ff13tool.exe가 여기서 실행되지 않습니다.
+Wine needs its 32-bit support for it (see the Home tab's Wine line).
+	이를 위해 Wine의 32비트 지원이 필요합니다(홈 탭의 Wine 항목 참고).
+Copying the game's archives
+	게임 아카이브 복사 중
+Unpacking white_img%s
+	white_img%s 압축 해제 중
+Unpacking zone %s
+	구역 %s 압축 해제 중
+zone %s: no %s / %s
+	구역 %s: %s / %s 없음
+Unpacking white_scr%s
+	white_scr%s 압축 해제 중
+ff13tool did not unpack white_scr (see the import log).
+	ff13tool이 white_scr을 압축 해제하지 못했습니다(가져오기 로그 참고).
+Log: %s
+	로그: %s
+The main characters' models are not the original ones (another mod's?): they are left as they are.
+	주요 캐릭터 모델이 원본이 아닙니다(다른 모드?): 그대로 둡니다.
+Putting in the HD textures: %d of %d (%s %s)
+	HD 텍스처 적용 중: %d / %d (%s %s)
+Packing white_scr%s again
+	white_scr%s 다시 패킹 중
+ff13tool could not pack white_scr again (see the import log).
+	ff13tool이 white_scr을 다시 패킹하지 못했습니다(가져오기 로그 참고).
+No texture could be put in (see the import log): nothing was changed.
+	텍스처를 하나도 적용하지 못했습니다(가져오기 로그 참고): 아무것도 변경되지 않았습니다.
+Finishing
+	마무리 중
+Could not keep the HD Fonts and GUI textures: import that mod's archive again.
+	HD Fonts and GUI 텍스처를 유지하지 못했습니다: 해당 모드의 아카이브를 다시 가져오세요.
+Cannot move the new archives to %s.
+	새 아카이브를 %s(으)로 옮길 수 없습니다.
+HD Textures imported: %d zones and %d models, in %s. HD Textures is On.
+	HD 텍스처 가져오기 완료: 구역 %d개, 모델 %d개, 위치 %s. HD 텍스처가 켜졌습니다.
+Imported
+	가져옴
+There is no finished HD Textures import.
+	완료된 HD 텍스처 가져오기가 없습니다.
+Cannot write in %s.
+	%s에 쓸 수 없습니다.
+Deleting %s
+	%s 삭제 중
+Could not delete %s.
+	%s을(를) 삭제할 수 없습니다.
+Discarded %d of the game's original archives%s: %.1f GB freed. HD Textures stays On; Steam's Verify integrity of game files brings the originals back.
+	게임의 원본 아카이브 %d개%s을(를) 삭제했습니다: %.1f GB 확보. HD 텍스처는 켜진 상태로 유지되며, Steam의 게임 파일 무결성 확인으로 원본을 복원할 수 있습니다.
+Discard the old assets?
+	이전 에셋을 삭제하시겠습니까?
+, and the mod's ZIP (%s)
+	, 모드 ZIP(%s)
+Discard
+	삭제
+Keep them
+	유지
+Checking %s
+	%s 확인 중
+Importing %s (%d files, %.1f GB) into %s
+	%s(%d개 파일, %.1f GB)을(를) %s에 가져오는 중
+Unpacking: %d of %d files
+	압축 해제 중: %d / %d개 파일
+Cannot unpack %s (%s).
+	%s을(를) 압축 해제할 수 없습니다(%s).
+Cannot write %s (is there room?).
+	%s을(를) 쓸 수 없습니다(공간이 충분한가요?).
+Cannot move the textures to %s.
+	텍스처를 %s(으)로 옮길 수 없습니다.
+HD Fonts and GUI imported: %d files in %s. HD Textures is On.
+	HD Fonts and GUI 가져오기 완료: %d개 파일, 위치 %s. HD 텍스처가 켜졌습니다.
+Could not make %s: start the game with Run.
+	%s을(를) 만들 수 없습니다: [실행]으로 게임을 시작하세요.
+no game built yet
+	아직 빌드된 게임 없음
+Could not write %s: start the game with Run.
+	%s을(를) 쓸 수 없습니다: [실행]으로 게임을 시작하세요.
+The game is in Applications too (%s): start it from there, Launchpad or Spotlight, without the launcher.
+	게임이 응용 프로그램 폴더에도 있습니다(%s): 런처 없이 그곳이나 Launchpad, Spotlight에서 시작할 수 있습니다.
+Looking for Dragon Age: Origins
+	Dragon Age: Origins 찾는 중
+not found: choose its folder
+	찾을 수 없음: 폴더를 선택하세요
+that folder has no weiss_data/prog/win/bin/DAOrigins.exe
+	해당 폴더에 weiss_data/prog/win/bin/DAOrigins.exe가 없음
+Game: %s (%s)
+	게임: %s (%s)
+Rebuild
+	다시 빌드
+DAORecomp: its bundled sources are missing or damaged
+	DAORecomp: 번들된 소스가 없거나 손상되었습니다
+Build
+	빌드
+Cross-Compile
+	크로스 컴파일
+game ok %v, %d cutscenes to convert, %d discardable (%.1f GB), %d kept
+	게임 정상 %v, 변환할 컷신 %d개, 삭제 가능 %d개(%.1f GB), 유지 %d개
+compiler: %s (%s)%s
+	컴파일러: %s (%s)%s
+options: %v
+	옵션: %v
+DAORecomp: could not open a window: %s
+	DAORecomp: 창을 열 수 없습니다: %s
+DAORecomp: could not open a window
+	DAORecomp: 창을 열 수 없습니다
+Options
+	옵션
+Features & Mods
+	기능 및 모드
+Running…
+	실행 중…
+Run
+	실행
+Could not start %s.
+	%s을(를) 시작할 수 없습니다.
+The game is running.
+	게임이 실행 중입니다.
+Starts %s.
+	%s을(를) 시작합니다.
+Rebuild to Run
+	다시 빌드 후 실행
+The game here was built by another version of this launcher: its cache is cleared and the game built again, so this version's fixes are in it.
+	여기 있는 게임은 다른 버전의 런처로 빌드되었습니다: 캐시를 지우고 게임을 다시 빌드하여 이 버전의 수정 사항을 반영합니다.
+Discard Movies
+	동영상 삭제
+Convert Movies
+	동영상 변환
+Clear Cache
+	캐시 지우기
+Close the game first: it cannot be rebuilt while it runs.
+	먼저 게임을 종료하세요: 실행 중에는 다시 빌드할 수 없습니다.
+Needs the game: choose its folder.
+	게임이 필요합니다: 게임 폴더를 선택하세요.
+Needs a C compiler.
+	C 컴파일러가 필요합니다.
+Builds the game with the options of the Options tab.
+	옵션 탭의 설정으로 게임을 빌드합니다.
+Needs the game.
+	게임이 필요합니다.
+Every movie is converted.
+	모든 동영상이 변환되었습니다.
+Converts the %d cutscenes that have no MP4 yet (it can be cancelled and continued later).
+	아직 MP4가 없는 컷신 %d개를 변환합니다(취소한 후 나중에 이어서 할 수 있습니다).
+Close the game first.
+	먼저 게임을 종료하세요.
+Deletes what earlier Builds left in the data folder (unpacked sources, compiled objects, tools), so the next Build starts over and compiles everything. Saves and settings stay.
+	이전 빌드가 데이터 폴더에 남긴 항목(압축 해제된 소스, 컴파일된 오브젝트, 도구)을 삭제하여 다음 빌드에서 처음부터 모두 컴파일합니다. 세이브와 설정은 유지됩니다.
+Nothing to discard: no Bink movie has its MP4 yet.
+	삭제할 항목이 없습니다: 아직 MP4가 있는 Bink 동영상이 없습니다.
+Frees %.1f GB: the Bink movies that have their MP4.
+	%.1f GB 확보: MP4가 있는 Bink 동영상.
+Browse…
+	찾아보기…
+Game folder
+	게임 폴더
+The North America / Europe edition of the game.
+	북미/유럽판 게임입니다.
+The Asian edition of the game: Space confirms in menus (Enter does not), and it has Japanese voices only.
+	아시아판 게임입니다: 메뉴에서 Space로 결정하며(Enter 아님), 음성은 일본어만 있습니다.
+Requirements
+	요구 사항
+Check again
+	다시 확인
+Activity
+	작업 내역
+The options can be changed once the current task has finished.
+	현재 작업이 끝나면 옵션을 변경할 수 있습니다.
+Most apply at the next Build; Graphics and Memory the next time the game starts.
+	대부분 다음 빌드에 적용되며, 그래픽과 메모리는 다음 게임 시작 시 적용됩니다.
+Display
+	디스플레이
+Aspect Ratio:
+	화면비:
+16:10: the whole screen, the view taller than at 16:9 (movies keep thin bars)
+	16:10: 화면 전체 사용, 16:9보다 세로로 넓은 시야(동영상에는 얇은 여백 유지)
+21:9 and 32:9: the 3D drawn across the whole width
+	21:9 및 32:9: 3D를 가로 전체에 렌더링
+The game's own shape
+	게임 원래 비율
+Resolution:
+	해상도:
+Ultrawide: in the game, F5 / F6 widen / narrow the field of view, F7 resets it; no Build needed
+	울트라와이드: 게임 중 F5 / F6으로 시야 넓히기 / 좁히기, F7로 초기화. 빌드 필요 없음
+What the game renders at; the window can be resized; no Build needed
+	게임 렌더링 해상도. 창 크기 조절 가능. 빌드 필요 없음
+Lower is faster on the GPU, less sharp; the window can be resized; no Build needed
+	낮을수록 GPU 부담이 적고 덜 선명함. 창 크기 조절 가능. 빌드 필요 없음
+Higher costs GPU time; the window can be resized; no Build needed
+	높을수록 GPU 부담 증가. 창 크기 조절 가능. 빌드 필요 없음
+Window Scaling:
+	창 크기 조정:
+Fit (Default)
+	맞춤(기본값)
+Stretch
+	늘이기
+Fills the window; the picture is squeezed if the window is another shape
+	창을 가득 채움. 창 비율이 다르면 화면이 찌그러짐
+Keeps the picture's shape: black bars in a window of another shape
+	화면 비율 유지: 비율이 다른 창에서는 검은 여백 표시
+Graphics Driver:
+	그래픽 드라이버:
+The port's Vulkan renderer
+	이식판의 Vulkan 렌더러
+Graphics
+	그래픽
+Graphics:
+	그래픽:
+No shadows, no anti-aliasing: the fastest
+	그림자 없음, 안티앨리어싱 없음: 가장 빠름
+Low-resolution shadows, 2x FXAA
+	저해상도 그림자, 2x FXAA
+The game's shadows, 4x FXAA
+	게임 원래 그림자, 4x FXAA
+The sharpest shadows, 8x FXAA: costly on the GPU
+	가장 선명한 그림자, 8x FXAA: GPU 부담 큼
+Shadows and anti-aliasing as set below
+	아래 설정에 따른 그림자 및 안티앨리어싱
+Shadow Resolution:
+	그림자 해상도:
+Off (No Shadows)
+	끔(그림자 없음)
+1024 x 1024 (Default)
+	1024 x 1024(기본값)
+Sharper shadows cost GPU time; Off is the fastest
+	선명한 그림자일수록 GPU 부담 증가. 끔이 가장 빠름
+Anti-alias Method:
+	안티앨리어싱 방식:
+FXAA (Default)
+	FXAA(기본값)
+A cheap filter on the 3D image (not the HUD)
+	3D 화면(HUD 제외)에 적용하는 가벼운 필터
+Multisampling: costly on integrated GPUs
+	멀티샘플링: 내장 GPU에서는 부담 큼
+Anti-alias Quality:
+	안티앨리어싱 품질:
+1x (Off)
+	1x(끔)
+4x (Default)
+	4x(기본값)
+FXAA strength: higher smooths longer edges
+	FXAA 강도: 높을수록 긴 가장자리도 부드럽게
+Samples per pixel (up to what the GPU has)
+	픽셀당 샘플 수(GPU 지원 한도까지)
+Effects Resolution:
+	효과 해상도:
+Half (Default)
+	절반(기본값)
+Full
+	전체
+Effects as sharp as the rest; costly in battle on integrated GPUs
+	효과도 나머지와 같은 선명도. 내장 GPU에서는 전투 중 부담 큼
+Battle effects cost a quarter of the GPU time, a little softer; no Build needed
+	전투 효과의 GPU 부담이 4분의 1로 줄고 약간 부드럽게 표시. 빌드 필요 없음
+Anisotropic Filtering:
+	비등방성 필터링:
+16x: ground and walls stay sharp at a distance; no Build needed
+	16x: 멀리 있는 지면과 벽도 선명. 빌드 필요 없음
+The game's own texture filtering (blurrier at a distance); no Build needed
+	게임 원래 텍스처 필터링(멀리 있으면 흐림). 빌드 필요 없음
+Audio & Controls
+	오디오 및 조작
+Audio:
+	오디오:
+Music, sound and voices
+	음악, 효과음, 음성
+No audio work at all (play your own music)
+	오디오 처리 없음(직접 음악을 틀 때)
+Gamepad Scanning:
+	게임패드 검색:
+Every 2 seconds (Default)
+	2초마다(기본값)
+Once
+	한 번
+Only the controllers there at the start (plug one in: restart the game)
+	시작 시 연결된 컨트롤러만(새로 연결하면 게임 재시작 필요)
+A controller plugged in while playing is found within 2 seconds
+	플레이 중 연결한 컨트롤러를 2초 이내에 인식
+Cutscene Files:
+	컷신 파일:
+None found
+	찾을 수 없음
+No cutscene files: re-install the game fresh from Steam for cutscenes to work
+	컷신 파일 없음: 컷신을 재생하려면 Steam에서 게임을 새로 다시 설치하세요
+The game's own Bink 2 videos, no conversion; no Build needed
+	게임 원래 Bink 2 동영상, 변환 없음. 빌드 필요 없음
+The MP4s Convert Movies made; no Build needed
+	[동영상 변환]으로 만든 MP4. 빌드 필요 없음
+Cutscenes:
+	컷신:
+Play
+	재생
+Play if converted
+	변환된 경우 재생
+Auto-skip
+	자동 건너뛰기
+No cutscene files to play
+	재생할 컷신 파일 없음
+Hover for how cutscenes work
+	마우스를 올리면 컷신 작동 방식 표시
+Steam Integration:
+	Steam 연동:
+No achievements or cloud saves; Steam does not show the game as running
+	업적과 클라우드 세이브 없음. Steam에 게임이 실행 중으로 표시되지 않음
+Steam Cloud Saves:
+	Steam 클라우드 세이브:
+Needs Steam Integration
+	Steam 연동이 필요합니다
+The saves stay on this computer only; no Build needed
+	세이브는 이 컴퓨터에만 저장됩니다. 빌드 필요 없음
+Saves synced with your Steam Cloud (the original game's too) while Steam runs; no Build needed
+	Steam 실행 중 세이브를 Steam 클라우드와 동기화합니다(원작 게임의 세이브 포함). 빌드 필요 없음
+Performance
+	성능
+Pipeline Build Threads:
+	파이프라인 빌드 스레드:
+Threads preparing new graphics effects in the background; no Build needed
+	새 그래픽 효과를 백그라운드에서 준비하는 스레드. 빌드 필요 없음
+Memory:
+	메모리:
+4GB (Recommended)
+	4GB(권장)
+The 2 GB the original exe gets; no Build needed
+	원본 exe가 받는 2 GB. 빌드 필요 없음
+The address space a 4 GB-patched exe gets; no Build needed
+	4 GB 패치된 exe가 받는 주소 공간. 빌드 필요 없음
+No C compiler found
+	C 컴파일러를 찾을 수 없음
+Where to get one
+	받는 곳
+Optimization Level:
+	최적화 수준:
+Higher: a slower build, a faster game
+	높을수록 빌드는 느리고 게임은 빠름
+Profile-Guided Optimization:
+	프로필 기반 최적화:
+Off: the game built without the profile
+	끔: 프로필 없이 빌드된 게임
+On: optimized for how the game runs (a faster game)
+	켬: 게임 실행 방식에 맞춰 최적화(더 빠른 게임)
+Link-Time Optimization:
+	링크 타임 최적화:
+Off: a faster Build
+	끔: 더 빠른 빌드
+On: optimizes across files (a much slower Build)
+	켬: 파일 간 최적화(빌드가 훨씬 느림)
+Needs LLVM's linker (lld) beside Clang: not found
+	Clang 옆에 LLVM 링커(lld)가 필요함: 찾을 수 없음
+Experimental Optimizations:
+	실험적 최적화:
+On: less-tested speed-ups that may break things
+	켬: 충분히 테스트되지 않은 속도 향상, 문제가 생길 수 있음
+Off: only the tested ones
+	끔: 테스트된 것만
+Debug & Profile Tools:
+	디버그 및 프로필 도구:
+Logs, tracing, the profiler and an FPS counter (console window)
+	로그, 추적, 프로파일러, FPS 카운터(콘솔 창)
+Off: no console window, nothing printed
+	끔: 콘솔 창 없음, 출력 없음
+As AppImage:
+	AppImage로:
+On: Build makes one file, DAORecomp-<CPU>.AppImage, with the game and its settings inside, instead of the program and its .cfg. Off: the program, as before.
+	켬: [빌드] 시 프로그램과 .cfg 대신 게임과 설정이 들어 있는 단일 파일 DAORecomp-<CPU>.AppImage를 만듭니다. 끔: 이전처럼 프로그램을 만듭니다.
+Discard the old movies?
+	이전 동영상을 삭제하시겠습니까?
+The launcher was updated
+	런처가 업데이트되었습니다
+Clear Cache and Build
+	캐시 지우고 빌드
+Later
+	나중에
+A C compiler is needed
+	C 컴파일러가 필요합니다
+The launcher builds the game on your computer, and that needs a C compiler: Clang (the best: a faster game) or GCC. None was found. Install one, then press Check again.
+	런처는 사용자의 컴퓨터에서 게임을 빌드하므로 C 컴파일러가 필요합니다: Clang(최적: 더 빠른 게임) 또는 GCC. 찾지 못했습니다. 하나를 설치한 후 [다시 확인]을 누르세요.
+The launcher builds the game on your computer, and that needs Clang (the game is built with Clang only: GCC is not used). None was found. Install one, then press Check again -- or, if it is installed but not found, Choose it.
+	런처는 사용자의 컴퓨터에서 게임을 빌드하므로 Clang이 필요합니다(게임은 Clang으로만 빌드되며 GCC는 사용하지 않음). 찾지 못했습니다. 설치한 후 [다시 확인]을 누르세요. 설치했는데 찾지 못한 경우에는 [선택]으로 지정하세요.
+LLVM-MinGW (Clang)
+	LLVM-MinGW(Clang)
+MSYS2 (its clang64 Clang)
+	MSYS2(clang64 Clang)
+Tried: %s
+	시도함: %s
+Install it for me
+	자동 설치
+Choose clang.exe…
+	clang.exe 선택…
+Close
+	닫기
+Achievements and cloud saves while Steam runs (start it first); no Build needed
+	Steam 실행 중 업적 및 클라우드 세이브 사용(먼저 Steam 실행). 빌드 필요 없음
+Achievements and the overlay (Shift+Tab) while Steam runs; no Build needed
+	Steam 실행 중 업적 및 오버레이(Shift+Tab) 사용. 빌드 필요 없음
+Every movie already has its MP4s.
+	모든 동영상에 이미 MP4가 있습니다.
+Nothing to convert
+	변환할 항목 없음
+Converting through %s
+	%s을(를) 통해 변환 중
+Converting %d cutscenes (all of them: about 7 hours of video, English and Japanese; it can be cancelled and continued later)
+	컷신 %d개 변환 중(전체: 영어와 일본어 약 7시간 분량. 취소한 후 나중에 이어서 할 수 있습니다)
+Converting: 0 of %d
+	변환 중: 0 / %d
+Converting with %s threads
+	%s개 스레드로 변환 중
+Converting %s: cutscene %d of %d
+	%s 변환 중: 컷신 %d / %d
+Converting %s: cutscene %d of %d, frame %d of %d
+	%s 변환 중: 컷신 %d / %d, 프레임 %d / %d
+The converter failed.
+	변환기가 실패했습니다.
+Converted %d cutscenes
+	컷신 %d개 변환 완료
+Kept %s: %d of its %d cutscenes have no MP4 yet
+	%s 유지: 컷신 %d / %d개에 아직 MP4가 없습니다
+Discarding %s
+	%s 삭제 중
+Could not write %s.heads: %s kept
+	%s.heads를 쓸 수 없습니다: %s 유지됨
+Could not cut down %s: %v
+	%s을(를) 줄일 수 없습니다: %v
+Discarded %d old movies: %.1f GB freed%s
+	이전 동영상 %d개 삭제: %.1f GB 확보%s
+0 (Fastest)
+	0(가장 빠름)
+1 (Recommended)
+	1(권장)
+3 (Slowest)
+	3(가장 느림)
+Needs Clang (GCC cannot read the profile)
+	Clang 필요(GCC는 프로필을 읽을 수 없음)
+Ultrawide
+	울트라와이드
+Ultrafast (Worst Quality)
+	초고속(최저 품질)
+Fast
+	빠름
+Fancy (Default)
+	고품질(기본값)
+Ultrafancy
+	최고 품질
+Custom
+	사용자 지정
+Cancelled.
+	취소되었습니다.
+Could not start %s
+	%s을(를) 시작할 수 없습니다
+On
+	켬
+Off
+	끔
+Setting up Wine's folder for the converter (only the first time)
+	변환기용 Wine 폴더 설정 중(처음 한 번만)
+Wine could not set up its folder (%s; code %d).
+	Wine이 폴더를 설정하지 못했습니다(%s, 코드 %d).
+Wine cannot run the converter, a 32-bit Windows program.
+	Wine이 32비트 Windows 프로그램인 변환기를 실행할 수 없습니다.
+Use a Wine that runs 32-bit programs (Wine 9 or later, e.g. Homebrew's wine-stable); on an Apple silicon Mac it also needs Rosetta 2 (softwareupdate --install-rosetta).
+	32비트 프로그램을 실행할 수 있는 Wine을 사용하세요(Wine 9 이상, 예: Homebrew의 wine-stable). Apple 실리콘 Mac에서는 Rosetta 2도 필요합니다(softwareupdate --install-rosetta).
+This is a Proton's Wine (found in Steam). Install another Proton in Steam (Library > search Proton; e.g. Proton 9.0 or Proton - Experimental) and Check again, or install Wine itself.
+	Proton의 Wine입니다(Steam에서 발견). Steam에서 다른 Proton을 설치하고(라이브러리 > Proton 검색. 예: Proton 9.0 또는 Proton - Experimental) [다시 확인]을 누르거나, Wine 자체를 설치하세요.
+Install Wine's 32-bit support: Debian / Ubuntu wine32 (sudo dpkg --add-architecture i386; sudo apt install wine32:i386), Fedora wine (it brings it), Arch wine.
+	Wine의 32비트 지원을 설치하세요: Debian / Ubuntu는 wine32(sudo dpkg --add-architecture i386; sudo apt install wine32:i386), Fedora는 wine(함께 설치됨), Arch는 wine.
+Wine said: %s
+	Wine 메시지: %s
+Needs FFmpeg with its H.264 encoder (install it above).
+	H.264 인코더가 포함된 FFmpeg가 필요합니다(위에서 설치하세요).
+This launcher has no Windows FFmpeg to convert the movies with (only the x86-64 Linux and the macOS launchers do): convert them on another PC.
+	이 런처에는 동영상 변환용 Windows FFmpeg가 없습니다(x86-64 Linux 및 macOS 런처에만 포함): 다른 PC에서 변환하세요.
+Needs Wine (install it above): the converter is a Windows program.
+	Wine이 필요합니다(위에서 설치하세요): 변환기는 Windows 프로그램입니다.
+Cleared the cache (%d items deleted; the saves, settings and the Android key stay).
+	캐시를 지웠습니다(%d개 항목 삭제, 세이브, 설정, Android 키는 유지됨).
+Cleared the cache (%d items deleted; the saves and the Android key stay).
+	캐시를 지웠습니다(%d개 항목 삭제, 세이브와 Android 키는 유지됨).
+The settings were not this launcher version's own: they are back to the defaults.
+	설정이 이 버전의 런처 것이 아니어서 기본값으로 되돌렸습니다.
+The cache could not be cleared completely: close any program using its files and try again.
+	캐시를 완전히 지우지 못했습니다. 해당 파일을 사용하는 프로그램을 닫고 다시 시도하세요.
+Clearing: %s
+	지우는 중: %s
+Your game was built by an earlier version of this launcher. To get this version's fixes, its cache is cleared and the game is built again from scratch (a few minutes). Your saves are kept, and your settings if this version still has all of them.
+	게임이 이전 버전의 런처로 빌드되었습니다. 이 버전의 수정 사항을 반영하기 위해 캐시를 지우고 게임을 처음부터 다시 빌드합니다(몇 분 소요). 세이브는 유지되며, 설정도 이 버전이 모든 항목을 지원하면 유지됩니다.
+Profiler:
+	프로파일러:
+Off: F12 does nothing
+	끄기: F12는 아무 동작도 하지 않습니다
+On: F12 in the game starts and stops a capture; the report is saved beside the game
+	켜기: 게임 중 F12로 측정을 시작하고 멈춥니다. 보고서는 게임과 같은 폴더에 저장됩니다
+Force Console Buttons:
+	콘솔 버튼 강제:
+Auto
+	자동
+Keyboard
+	키보드
+Generic Buttons
+	일반 버튼
+PS Buttons
+	PS 버튼
+XB Buttons
+	XB 버튼
+By the controllers plugged in
+	연결된 컨트롤러에 따라
+Always the keyboard's keys
+	항상 키보드 키
+Always the game's own controller buttons
+	항상 게임 자체 컨트롤러 버튼
+Always these, whatever is plugged in
+	무엇이 연결되어 있든 항상 이것
+Import the mod above for these icons (else the game's own)
+	이 아이콘을 쓰려면 위에서 모드를 가져오세요 (없으면 게임 자체 아이콘)
+Uncapped (VSync)
+	제한 없음 (VSync)
+The display's refresh rate (VSync on)
+	디스플레이 주사율 (VSync 켜짐)
+Needs a display at least that fast (VSync on)
+	최소한 그만큼 빠른 디스플레이가 필요 (VSync 켜짐)
+Game Options
+	게임 옵션
+Build Options
+	빌드 옵션
+The game reads these as it starts: no Build needed.
+	게임이 시작할 때 읽습니다. 빌드가 필요 없습니다.
+The game was built with other Build Options: Build again to use these (Run does it first).
+	게임이 다른 빌드 옵션으로 빌드되었습니다. 이 옵션을 쓰려면 다시 빌드하세요(실행하면 먼저 빌드합니다).
+DLSS is compiled into the game: Build again to add it (Run does it first).
+	DLSS는 게임에 컴파일되어 들어갑니다. 추가하려면 다시 빌드하세요(실행하면 먼저 빌드합니다).
+Compiled into the game: a change here needs a Build (Run does it first).
+	게임에 컴파일되어 들어갑니다. 여기를 바꾸면 빌드가 필요합니다(실행하면 먼저 빌드합니다).
+Build to Run
+	빌드 후 실행
+A Build Option changed since the game was built (or DLSS was picked, which is compiled in): the game is built again with it, then started.
+	게임을 빌드한 뒤 빌드 옵션이 바뀌었습니다(또는 컴파일이 필요한 DLSS를 골랐습니다). 바뀐 옵션으로 게임을 다시 빌드한 뒤 시작합니다.
+NVIDIA DLSS 4.5 at native resolution (RTX GPUs; compiled in: the next Build downloads NVIDIA's files; TAA elsewhere)
+	네이티브 해상도의 NVIDIA DLSS 4.5 (RTX GPU, 컴파일 포함: 다음 빌드에서 NVIDIA 파일을 내려받음, 다른 GPU는 TAA)
+AMD FSR 4.1 at native resolution (Radeon RX 6000 / 7000 / 9000; FSR 4.1 Lite on Ryzen AI and handheld APUs; AMD's files downloaded once; FSR 3.1 on other GPUs)
+	네이티브 해상도의 AMD FSR 4.1 (Radeon RX 6000 / 7000 / 9000, Ryzen AI 및 휴대용 기기 APU에서는 FSR 4.1 Lite, AMD 파일은 한 번만 다운로드, 다른 GPU에서는 FSR 3.1)
+Builds the game with the Build Options (the Game Options need no Build).
+	빌드 옵션으로 게임을 빌드합니다(게임 옵션은 빌드가 필요 없습니다).
+Builds the game for another kind of computer, with the Game Options and Build Options. It runs there, not here.
+	게임 옵션과 빌드 옵션으로 다른 종류의 컴퓨터용 게임을 빌드합니다. 여기서가 아니라 그 컴퓨터에서 실행됩니다.
+Sets the Game Options and Build Options for a phone: 960x540, 60 fps, 512 shadows, anti-aliasing off, half-resolution effects, 4 GB memory, -O1, 2 pipeline threads. Builds for this computer use them too.
+	게임 옵션과 빌드 옵션을 휴대폰용으로 설정: 960x540, 60 fps, 그림자 512, 안티에일리어싱 끔, 절반 해상도 효과, 4 GB 메모리, -O1, 파이프라인 스레드 2개. 이 컴퓨터용 빌드에도 쓰입니다.
+Sets the options: 960x540, 60 fps, light graphics
+	옵션 설정: 960x540, 60 fps, 가벼운 그래픽
+Mouse Sensitivity:
+	마우스 감도:
+The camera's speed with a mouse (Android: the right side of the touch screen)
+	마우스 사용 시 카메라 속도 (Android: 터치 화면의 오른쪽)
+Vibration:
+	진동:
+The controller vibrates when the party is hit and when its attacks land
+	파티가 공격받을 때와 공격이 적중할 때 컨트롤러가 진동합니다
+No controller vibration
+	컨트롤러 진동 없음
+Cutscene Blur:
+	컷신 흐림 효과:
+Cutscenes blur their backgrounds as the game made them
+	컷신이 원래대로 배경을 흐리게 표시합니다
+Cutscenes are drawn sharp: no depth of field or blur
+	컷신을 선명하게 표시합니다(피사계 심도·흐림 없음)
+GUI Scale:
+	UI 크기:
+The battle HUD and menus, and the field's centred menus and button prompts
+	전투 HUD와 메뉴, 필드 가운데의 메뉴와 버튼 안내
+Uninstall
+	제거
+A stopped import's files are kept: Import ZIP… goes on from them, Uninstall deletes them
+	중단된 가져오기의 파일이 남아 있습니다: [ZIP 가져오기…]는 이어서 진행하고, [제거]는 삭제합니다
+Uninstall the HD Project?
+	HD Project를 제거하시겠습니까?
+Everything the HD Project's import made is deleted (%.1f GB): its archives, the files it unpacked from the ZIP and its log. An import after this starts from nothing, as the first one did. The mod's ZIP itself is not touched.
+	HD Project 가져오기로 만든 모든 것이 삭제됩니다(%.1f GB): 아카이브, ZIP에서 푼 파일과 로그. 이후의 가져오기는 처음과 같이 처음부터 시작합니다. 모드의 ZIP 자체는 그대로 둡니다.
+The HD Fonts & GUI textures stay.
+	HD Fonts & GUI 텍스처는 남습니다.
+The game's original archives were discarded: until you verify the game's files in Steam (Properties > Installed Files > Verify integrity of game files), the game cannot start.
+	게임의 원본 아카이브가 삭제되었습니다: Steam에서 게임 파일을 확인하기 전까지는(속성 > 설치된 파일 > 게임 파일 무결성 확인) 게임을 시작할 수 없습니다.
+Keep it
+	유지
+Uninstall HD Project
+	HD Project 제거
+Uninstalled
+	제거됨
+The HD Project is uninstalled: as if it had never been imported.
+	HD Project가 제거되었습니다: 가져온 적이 없는 상태입니다.
+The HD Fonts & GUI textures were kept.
+	HD Fonts & GUI 텍스처는 유지했습니다.
+HD Textures is Off.
+	HD 텍스처가 꺼져 있습니다.
+The game's original archives were discarded before: verify the game's files in Steam (Properties > Installed Files > Verify integrity of game files) to get them back -- the game needs them, and so does an Import.
+	게임의 원본 아카이브가 이전에 삭제되었습니다: Steam에서 게임 파일을 확인하여(속성 > 설치된 파일 > 게임 파일 무결성 확인) 되돌리세요. 게임에도, 가져오기에도 필요합니다.
+Some files could not be deleted (see above): close the game and Uninstall again.
+	일부 파일을 삭제하지 못했습니다(위 참조): 게임을 닫고 다시 제거하세요.
+There is nothing of the HD Project to uninstall.
+	제거할 HD Project 파일이 없습니다.
+that folder has no DAOrigins.exe
+	해당 폴더에 DAOrigins.exe가 없음
+4:3: the whole screen, the view taller than at 16:9 (the HUD keeps its 16:9 shape; movies letterboxed)
+	4:3: 화면 전체 사용, 16:9보다 세로로 넓은 시야(HUD는 16:9 모양 유지, 동영상은 위아래 검은 띠)
+Start Fullscreen:
+	시작 시 전체 화면:
+Borderless fullscreen from the start; F11 in the game switches to a window; no Build needed
+	처음부터 테두리 없는 전체 화면. 게임 중 F11로 창 모드 전환. 빌드 필요 없음
+A window to begin with; F11 in the game switches to fullscreen
+	처음에는 창 모드. 게임 중 F11로 전체 화면 전환
+HDR10 when the display is in HDR (Windows: Settings > Display > Use HDR); else SDR as always; no Build needed
+	디스플레이가 HDR일 때 HDR10(Windows: 설정 > 디스플레이 > HDR 사용). 그 외에는 평소처럼 SDR. 빌드 필요 없음
+The game's own SDR picture
+	게임 본래의 SDR 화면
+Peak Brightness:
+	최대 밝기:
+Your display's brightest (nits): highlights reach it
+	디스플레이의 최대 밝기(nit): 하이라이트가 여기까지 도달
+Paper White:
+	페이퍼 화이트:
+How bright the game's white and the HUD are (nits)
+	게임의 흰색과 HUD의 밝기(nit)
+AMD FSR 3.1 at native resolution (temporal; AMD's DLL)
+	네이티브 해상도의 AMD FSR 3.1(템포럴, AMD의 DLL)
+AMD FSR 3.1 at native resolution (temporal)
+	네이티브 해상도의 AMD FSR 3.1(템포럴)
+Temporal: smooth edges and less shimmer, a little softer
+	템포럴: 매끄러운 윤곽과 적은 깜빡임, 약간 부드러움
+Download FSR 4
+	FSR 4 다운로드
+Downloading AMD FSR 4
+	AMD FSR 4 다운로드 중
+FSR 4 ready
+	FSR 4 준비 완료
+21:9 and 32:9: the 3D across the whole width; the menus, HUD and movies keep their 16:9 shape in the middle
+	21:9 및 32:9: 3D를 가로 전체에 렌더링. 메뉴, HUD, 동영상은 가운데에서 16:9 비율 유지
+The whole screen, the view taller than at 16:9; the menus, HUD and movies keep their 16:9 shape
+	화면 전체 사용, 16:9보다 세로로 넓은 시야. 메뉴, HUD, 동영상은 16:9 비율 유지
+The game's Settings (Default)
+	게임 설정(기본값)
+What the game's own Settings menu picks (1280 x 720 until changed there); no Build needed
+	게임 자체 설정 메뉴에서 고른 해상도(거기서 바꾸기 전까지 1280 x 720). 빌드 필요 없음
+In place of the game's Settings menu; lower is faster on the GPU, less sharp; no Build needed
+	게임 설정 메뉴 대신 사용. 낮을수록 GPU 부담이 적고 덜 선명함. 빌드 필요 없음
+In place of the game's Settings menu; higher costs GPU time; no Build needed
+	게임 설정 메뉴 대신 사용. 높을수록 GPU 부담 증가. 빌드 필요 없음
+Button Prompts:
+	버튼 표시:
+Controller
+	컨트롤러
+Game's Setting
+	게임 설정
+The controller vibrates when Lightning is hit
+	라이트닝이 공격받으면 컨트롤러가 진동합니다
+Keyboard keys or controller buttons, whichever you used last
+	마지막으로 사용한 키보드 키 또는 컨트롤러 버튼
+Always the controller's buttons
+	항상 컨트롤러 버튼
+As the game's own option says
+	게임 자체 설정을 따름
+Outerworld
+	아우터월드
+Outerworld (Offline):
+	아우터월드 (오프라인):
+Main Menu > Outerworld: the snapshot camera saves photos to Pictures\Dragon Age: Origins Outerworld
+	메인 메뉴 > 아우터월드: 카메라 사진이 Pictures\Dragon Age: Origins Outerworld에 저장됩니다
+Off: no Outerworld in the main menu, as in the PC game
+	끔: PC판처럼 메인 메뉴에 아우터월드가 없습니다
+Import Again…
+	다시 가져오기…
+Import the mod first
+	먼저 모드를 가져오세요
+Remove HD Textures
+	HD 텍스처 제거
+Could not delete the HD textures (a file in use?).
+	HD 텍스처를 삭제할 수 없습니다(사용 중인 파일?).
+HD Fonts and GUI removed: the game's own textures. HD Textures is Off.
+	HD Fonts and GUI 제거됨: 게임 원래 텍스처. HD 텍스처 꺼짐.
+Get opens the mod's page (Nexus Mods: download its MANUAL INSTALL ZIP); Import ZIP… unpacks its textures (about 0.7 GB) beside the game's
+	받기: 모드 페이지 열기(Nexus Mods: MANUAL INSTALL ZIP 다운로드). ZIP 가져오기…: 텍스처(약 0.7 GB)를 게임 옆에 풀기
+Imported from %s (%s files): sharper fonts, menus, maps and portraits; the game's own files are unchanged
+	%s에서 가져옴(%s개 파일): 더 선명한 글꼴, 메뉴, 지도, 초상화. 게임 원래 파일은 그대로
+The game is running: import once it has closed
+	게임 실행 중: 종료한 뒤 가져오세요
+The game uses the HD Fonts & GUI textures (the next time it starts)
+	게임이 HD Fonts & GUI 텍스처를 사용합니다(다음 실행부터)
+%s is not a mod this launcher imports: for Dragon Age: Origins, the HD Fonts and GUI mod's archive (Get, %s) or a translation pack.
+	%s은(는) 이 런처가 가져오는 모드가 아닙니다. Dragon Age: Origins용: HD Fonts and GUI 모드 압축 파일(받기, %s) 또는 번역 팩.
+Optional: the cutscenes play from the game's own Bink 2 files without it. Converts the %d cutscenes that have no MP4 yet, for a slow computer (it can be cancelled and continued later).
+	선택 사항입니다. 변환하지 않아도 컷신은 게임 자체의 Bink 2 파일로 재생됩니다. 아직 MP4가 없는 컷신 %d개를 변환합니다. 느린 컴퓨터용입니다(취소했다가 나중에 이어서 할 수 있습니다).
+The install's log (send it with a bug report):
+	설치 로그 (버그를 신고할 때 함께 보내 주세요):
+Download LLVM-MinGW (Clang)
+	LLVM-MinGW (Clang) 다운로드
+LLVM-MinGW was unpacked, but its Clang does not work: %s
+	LLVM-MinGW의 압축을 풀었지만 Clang이 작동하지 않습니다: %s
+Checking the download
+	다운로드한 파일 확인 중
+Downloading LLVM-MinGW (%.0f%% of %d MB)
+	LLVM-MinGW 다운로드 중 (%.0f%% / %d MB)
+LLVM-MinGW is already unpacked: %s
+	LLVM-MinGW의 압축이 이미 풀려 있습니다: %s
+Cannot make the folder %s.
+	%s 폴더를 만들 수 없습니다.
+Not enough free disk space for LLVM-MinGW: it needs about %d MB on the disk of %s.
+	LLVM-MinGW를 위한 여유 공간이 부족합니다: %d MB 정도가 필요합니다(%s의 디스크).
+This Windows has no curl to download LLVM-MinGW with (Windows 10 1803 and later have it). Download it yourself (below).
+	이 Windows에는 LLVM-MinGW를 다운로드할 curl이 없습니다(Windows 10 1803 이상에 포함). 직접 다운로드하세요(아래).
+Downloading %s (%d MB) to %s
+	%s (%d MB)을(를) %s(으)로 다운로드 중
+Downloading LLVM-MinGW
+	LLVM-MinGW 다운로드 중
+curl could not be started to download LLVM-MinGW.
+	LLVM-MinGW를 다운로드할 curl을 시작할 수 없습니다.
+curl ended with code %d.
+	curl이 코드 %d(으)로 종료되었습니다.
+Downloading LLVM-MinGW failed (curl code %d): no internet connection, or a firewall, proxy or antivirus blocked it. Try again, or download it yourself (below).
+	LLVM-MinGW 다운로드에 실패했습니다(curl 코드 %d): 인터넷에 연결되어 있지 않거나 방화벽, 프록시 또는 백신 프로그램이 차단했습니다. 다시 시도하거나 직접 다운로드하세요(아래).
+The download is not the LLVM-MinGW file expected (its size or SHA-256 differs): it was not used. Try again, or download it yourself (below).
+	다운로드한 파일이 예상한 LLVM-MinGW 파일이 아닙니다(크기 또는 SHA-256이 다름): 사용하지 않았습니다. 다시 시도하거나 직접 다운로드하세요(아래).
+Downloaded; its SHA-256 is the one expected.
+	다운로드 완료. SHA-256이 예상과 일치합니다.
+The LLVM-MinGW ZIP cannot be read: it was deleted. Try again.
+	LLVM-MinGW ZIP을 읽을 수 없어 삭제했습니다. 다시 시도하세요.
+Unpacking it into %s
+	%s에 압축 푸는 중
+Unpacking LLVM-MinGW
+	LLVM-MinGW 압축 푸는 중
+The LLVM-MinGW ZIP holds an unexpected path (%s): not unpacked.
+	LLVM-MinGW ZIP에 예상치 못한 경로(%s)가 있습니다: 압축을 풀지 않았습니다.
+Unpacking %s failed: %s
+	%s 압축 풀기 실패: %s
+The LLVM-MinGW ZIP has no %s.
+	LLVM-MinGW ZIP에 %s이(가) 없습니다.
+Unpacked: %s
+	압축 풀기 완료: %s
+1. Download LLVM-MinGW's ZIP (the link below starts it).
+	1. LLVM-MinGW의 ZIP을 다운로드합니다(아래 링크를 누르면 다운로드가 시작됩니다).
+Download
+	다운로드
+the ZIP: unzip it, then Choose its bin\clang.exe
+	ZIP: 압축을 푼 다음 'clang.exe 선택…'으로 그 안의 bin\clang.exe를 고르세요
+winget says it is installed, but its files are not there: installing it again (--force).
+	winget은 설치되어 있다고 하지만 파일이 없습니다: 다시 설치합니다(--force).
+Still not there: removing winget's record of it, then installing it again.
+	여전히 없습니다: winget의 기록을 지우고 다시 설치합니다.
+NVIDIA DLSS 4.0 (its first transformer model, lighter on RTX 20 and 30 GPUs) at native resolution; the same files as DLSS 4.5
+	네이티브 해상도의 NVIDIA DLSS 4.0 (첫 트랜스포머 모델, RTX 20·30 GPU에서 더 가벼움); DLSS 4.5와 같은 파일
+it makes Windows Store (UWP) apps, not desktop programs: choose x86_64-w64-mingw32-clang.exe in the same folder
+	데스크톱 프로그램이 아닌 Windows 스토어(UWP) 앱을 만듭니다: 같은 폴더의 x86_64-w64-mingw32-clang.exe를 선택하세요
+%s, packed by mksquashfs
+	%s, mksquashfs로 패킹됨
+%s cannot be used: %s.
+	%s을(를) 사용할 수 없습니다: %s.
+%s system files: %s (%d files changed)
+	%s 시스템 파일: %s (%d개 파일 변경됨)
+FSR 4: AMD FidelityFX SDK %s DLLs in %s (AMD's license: license.md there)
+	FSR 4: AMD FidelityFX SDK %s DLL, 위치 %s (AMD 라이선스: 같은 폴더의 license.md)
+FSR 4: AMD's files could not be fetched: FSR 3.1 instead -- Build again to retry.
+	FSR 4: AMD 파일을 가져오지 못했습니다: 대신 FSR 3.1 사용 -- 다시 빌드하면 재시도합니다.
+DLSS: not in this build: %s (TAA instead).
+	DLSS: 이 빌드에 포함되지 않음: %s (대신 TAA).
+DLSS: not in this build (TAA instead): NVIDIA's files could not be fetched -- Build again to retry.
+	DLSS: 이 빌드에 포함되지 않음(대신 TAA): NVIDIA 파일을 가져오지 못했습니다 -- 다시 빌드하면 재시도합니다.
+DLSS: NVIDIA DLSS %s in this build (NVIDIA's license: %s)
+	DLSS: 이 빌드에 NVIDIA DLSS %s 포함 (NVIDIA 라이선스: %s)
+%s does not compile:
+	%s이(가) 컴파일되지 않습니다:
+Cannot write %s (%s): the link needs it. Is the disk full, or the folder blocked by an antivirus?
+	%s을(를) 쓸 수 없습니다(%s): 링크에 필요합니다. 디스크가 가득 찼거나 백신 프로그램이 폴더를 차단하고 있나요?
+Cleared the cache (%d items deleted; the saves, settings, imported Button Icons / Hard Mode files and the Android key stay).
+	캐시를 지웠습니다(%d개 항목 삭제, 세이브, 설정, 가져온 버튼 아이콘 / 하드 모드 파일, Android 키는 유지됨).
+Cleared the cache (%d items deleted; the saves, imported Button Icons / Hard Mode files and the Android key stay).
+	캐시를 지웠습니다(%d개 항목 삭제, 세이브, 가져온 버튼 아이콘 / 하드 모드 파일, Android 키는 유지됨).
+%s's system.win32.%s is %d bytes, not %d: not the version this launcher knows (v2.0). Get it with Get.
+	%s의 system.win32.%s 크기가 %d바이트입니다(%d바이트가 아님): 이 런처가 아는 버전(v2.0)이 아닙니다. [받기]로 받으세요.
+Cannot unpack %s from the ZIP: %s.
+	ZIP에서 %s을(를) 압축 해제할 수 없습니다: %s.
+system.win32.%s does not hold button icons where the launcher expects them.
+	system.win32.%s에서 런처가 예상한 위치에 버튼 아이콘이 없습니다.
+%s: the %s icons
+	%s: %s 아이콘
+Better Button Icons imported into %s. It is On: with no controller the game shows the keyboard's keys, with a PlayStation controller its buttons, with any other the Xbox 360 ones.
+	개선된 버튼 아이콘을 %s에 가져왔습니다. 켜져 있습니다: 컨트롤러가 없으면 키보드 키, PlayStation 컨트롤러는 그 버튼, 그 외 컨트롤러는 Xbox 360 버튼이 표시됩니다.
+Cross-Compile Settings
+	크로스 컴파일 설정
+Beside the launcher: %s
+	런처 옆: %s
+Chosen: %s
+	선택됨: %s
+From an earlier version: %s (Change... moves it)
+	이전 버전에서: %s ([변경...]으로 옮길 수 있음)
+The launcher's folder cannot be written, so: %s
+	런처 폴더에 쓸 수 없으므로: %s
+RecompLauncher's: %s
+	RecompLauncher 지정: %s
+Move Data Folder
+	데이터 폴더 이동
+Cannot read %s (%s).
+	%s을(를) 읽을 수 없습니다(%s).
+Cannot make the link %s again (-> %s): skipped.
+	링크 %s을(를) 다시 만들 수 없습니다(-> %s): 건너뜀.
+Cannot copy %s to %s (%s).
+	%s을(를) %s에 복사할 수 없습니다(%s).
+Copying: %.1f of %.1f GB
+	복사 중: %.1f / %.1f GB
+The data folder could not be moved.
+	데이터 폴더를 옮길 수 없습니다.
+Close the game first: it uses the data folder (its saves).
+	먼저 게임을 종료하세요: 게임이 데이터 폴더(세이브)를 사용 중입니다.
+RecompLauncher chooses this folder: change it there.
+	RecompLauncher가 이 폴더를 선택합니다: 그곳에서 변경하세요.
+The data folder is already %s.
+	데이터 폴더가 이미 %s입니다.
+Nothing to move
+	옮길 항목 없음
+%s is inside the data folder itself: choose a folder outside %s.
+	%s은(는) 데이터 폴더 안에 있습니다: %s 밖의 폴더를 선택하세요.
+%s is not empty: choose an empty folder, or one to put a new %s folder in.
+	%s이(가) 비어 있지 않습니다: 빈 폴더나 새 %s 폴더를 만들 폴더를 선택하세요.
+Cannot write in %s (no permission there?).
+	%s에 쓸 수 없습니다(권한이 없나요?).
+Moving the data folder (%d files, %.1f GB) from %s to %s.
+	데이터 폴더 이동 중(파일 %d개, %.1f GB): %s -> %s.
+Moved (renamed).
+	이동됨(이름 변경).
+The data folder stays at %s.
+	데이터 폴더는 %s에 그대로 있습니다.
+Cancelled: the data folder stays at %s.
+	취소됨: 데이터 폴더는 %s에 그대로 있습니다.
+The copy does not match (%d files, %d bytes; the folder has %d, %d): the data folder stays at %s.
+	복사본이 일치하지 않습니다(파일 %d개, %d바이트, 폴더에는 %d, %d): 데이터 폴더는 %s에 그대로 있습니다.
+Copied %d files (%.1f GB) and checked them.
+	파일 %d개(%.1f GB)를 복사하고 확인했습니다.
+Could not write %s beside the launcher (or in %s): the launcher would not find the new folder. Moving back.
+	%s을(를) 런처 옆(또는 %s)에 쓸 수 없습니다: 런처가 새 폴더를 찾지 못하게 됩니다. 원래 위치로 되돌립니다.
+%d settings that named files in it now name the new place.
+	이 폴더를 가리키던 설정 %d개가 이제 새 위치를 가리킵니다.
+%s rewritten: the game finds its saves and imports in the new place.
+	%s 다시 작성됨: 게임이 새 위치에서 세이브와 가져온 파일을 찾습니다.
+Could not rewrite %s: Build once to update it.
+	%s을(를) 다시 쓸 수 없습니다: 한 번 [빌드]하면 업데이트됩니다.
+The old folder %s could not be deleted entirely (a file in use?): delete it yourself once the game runs fine. The launcher uses the new one.
+	이전 폴더 %s을(를) 완전히 삭제하지 못했습니다(사용 중인 파일?): 게임이 정상적으로 실행되면 직접 삭제하세요. 런처는 새 폴더를 사용합니다.
+The old folder %s is deleted.
+	이전 폴더 %s을(를) 삭제했습니다.
+The data folder is now %s.
+	데이터 폴더가 이제 %s입니다.
+Data folder moved
+	데이터 폴더 이동됨
+the host address 7fff0000 is taken
+	호스트 주소 7fff0000이 이미 사용 중임
+%s: GCC (the game is built with Clang here)
+	%s: GCC(여기서는 게임을 Clang으로 빌드함)
+%s (it has no H.264 encoder: it cannot convert the movies)
+	%s(H.264 인코더가 없어 동영상을 변환할 수 없음)
+Running: %s
+	실행 중: %s
+(it asks for administrator permission first: answer that prompt -- it may be behind this window)
+	(먼저 관리자 권한을 요청합니다: 그 요청에 응답하세요 -- 이 창 뒤에 있을 수 있습니다)
+(this can take several minutes: the download is large. Cancel stops it.)
+	(몇 분 걸릴 수 있습니다: 다운로드 용량이 큽니다. [취소]로 중지할 수 있습니다.)
+Administrator permission was not given, so nothing was installed.
+	관리자 권한이 주어지지 않아 아무것도 설치되지 않았습니다.
+%s could not be started.
+	%s을(를) 시작할 수 없습니다.
+The install failed: %s
+	설치 실패: %s
+It is already installed: looking for it again.
+	이미 설치되어 있습니다: 다시 찾는 중입니다.
+It is there anyway: found it.
+	어쨌든 설치되어 있습니다: 찾았습니다.
+The install finished, but the launcher still cannot find a working %s.
+	설치는 끝났지만 런처가 아직 작동하는 %s을(를) 찾을 수 없습니다.
+%s It found: %s
+	%s 찾은 항목: %s
+(this winget is older: trying again without --disable-interactivity)
+	(이 winget은 이전 버전입니다: --disable-interactivity 없이 다시 시도합니다)
+%s did not finish in time and was stopped (no internet connection, a very slow download, or it waited for something). Try again, or install it yourself.
+	%s이(가) 제시간에 끝나지 않아 중지되었습니다(인터넷 연결이 없거나, 다운로드가 매우 느리거나, 무언가를 기다리고 있었음). 다시 시도하거나 직접 설치하세요.
+The disk is full: free some space (the compiler needs about 1 GB), then try again.
+	디스크가 가득 찼습니다: 공간을 확보한 후(컴파일러에 약 1 GB 필요) 다시 시도하세요.
+The download failed: no internet connection, or a firewall, proxy or antivirus blocked it. Check the connection, then try again.
+	다운로드 실패: 인터넷 연결이 없거나 방화벽, 프록시, 백신이 차단했습니다. 연결을 확인한 후 다시 시도하세요.
+winget could not download LLVM-MinGW (no internet connection, or a firewall, proxy or antivirus blocked it). Try again, or install it yourself.
+	winget이 LLVM-MinGW를 다운로드하지 못했습니다(인터넷 연결이 없거나 방화벽, 프록시, 백신이 차단함). 다시 시도하거나 직접 설치하세요.
+The downloaded file was damaged or changed on the way (its checksum is wrong) -- often an antivirus or proxy. Try again, or install it yourself.
+	다운로드한 파일이 손상되었거나 도중에 변경되었습니다(체크섬 불일치) -- 대개 백신이나 프록시 때문입니다. 다시 시도하거나 직접 설치하세요.
+winget could not find the LLVM-MinGW package. Its package list may be out of date: in a terminal run  winget source update  then try again, or install it yourself.
+	winget이 LLVM-MinGW 패키지를 찾지 못했습니다. 패키지 목록이 오래되었을 수 있습니다: 터미널에서  winget source update  를 실행한 후 다시 시도하거나 직접 설치하세요.
+winget's package sources are missing or broken. In a terminal run  winget source reset --force  (as administrator), then try again, or install it yourself.
+	winget의 패키지 소스가 없거나 손상되었습니다. 터미널에서(관리자 권한으로)  winget source reset --force  를 실행한 후 다시 시도하거나 직접 설치하세요.
+winget found no LLVM-MinGW download for this computer. Install it yourself.
+	winget에서 이 컴퓨터용 LLVM-MinGW 다운로드를 찾지 못했습니다. 직접 설치하세요.
+The install was interrupted.
+	설치가 중단되었습니다.
+winget failed (code 0x%08X). Updating App Installer from the Microsoft Store often fixes winget; or install LLVM-MinGW yourself.
+	winget 실패(코드 0x%08X). Microsoft Store에서 앱 설치 관리자를 업데이트하면 대개 winget 문제가 해결됩니다. 또는 LLVM-MinGW를 직접 설치하세요.
+Access was denied while installing (an antivirus, or a folder the account cannot write). Install it yourself.
+	설치 중 액세스가 거부되었습니다(백신 또는 이 계정이 쓸 수 없는 폴더). 직접 설치하세요.
+winget failed (code 0x%08X: see the log above for what it said). Install it yourself.
+	winget 실패(코드 0x%08X: 출력 내용은 위의 로그 참고). 직접 설치하세요.
+%s could not run (%s).
+	%s을(를) 실행할 수 없습니다(%s).
+Administrator permission was not given (the password prompt was cancelled or the password was wrong), so nothing was installed.
+	관리자 권한이 주어지지 않아(암호 입력이 취소되었거나 암호가 틀림) 아무것도 설치되지 않았습니다.
+Another program is installing software right now (Software Updater, Discover, or automatic updates) and holds the package manager's lock. Wait for it to finish (or restart the computer), then try again.
+	다른 프로그램(소프트웨어 업데이트, Discover 또는 자동 업데이트)이 지금 소프트웨어를 설치하고 있어 패키지 관리자가 잠겨 있습니다. 끝날 때까지 기다린 후(또는 컴퓨터를 다시 시작한 후) 다시 시도하세요.
+An earlier install was interrupted. In a terminal run  sudo dpkg --configure -a  then try again.
+	이전 설치가 중단되었습니다. 터미널에서  sudo dpkg --configure -a  를 실행한 후 다시 시도하세요.
+The package manager does not know the package (its package lists are old, or a needed repository -- e.g. universe on Ubuntu -- is off). Enable it, run  sudo apt update , then try again.
+	패키지 관리자가 이 패키지를 모릅니다(패키지 목록이 오래되었거나, 필요한 저장소 -- 예: Ubuntu의 universe -- 가 꺼져 있음). 저장소를 켜고  sudo apt update  를 실행한 후 다시 시도하세요.
+pacman's database is locked: another pacman is running, or an earlier one left /var/lib/pacman/db.lck behind. Wait for it (or remove that file if nothing is installing), then try again.
+	pacman 데이터베이스가 잠겨 있습니다: 다른 pacman이 실행 중이거나, 이전 실행이 /var/lib/pacman/db.lck를 남겼습니다. 끝날 때까지 기다린 후(설치 중인 것이 없으면 그 파일을 삭제한 후) 다시 시도하세요.
+The packages' signatures could not be checked (pacman's keyring is out of date). In a terminal run  sudo pacman -Sy archlinux-keyring  then try again.
+	패키지 서명을 확인할 수 없습니다(pacman 키링이 오래됨). 터미널에서  sudo pacman -Sy archlinux-keyring  을 실행한 후 다시 시도하세요.
+The system's files are read-only (SteamOS: steamos-readonly). Install it yourself in Desktop Mode's Konsole.
+	시스템 파일이 읽기 전용입니다(SteamOS: steamos-readonly). 데스크톱 모드의 Konsole에서 직접 설치하세요.
+%s ended with code %d. What it printed is in the log above.
+	%s이(가) 코드 %d(으)로 종료되었습니다. 출력 내용은 위의 로그에 있습니다.
+Contents
+	내용물
+the launcher's Wine needs Rosetta 2 (Apple's, for Intel programs), which is not installed
+	런처의 Wine에는 Rosetta 2(Intel 프로그램용 Apple 구성 요소)가 필요한데 설치되어 있지 않습니다
+Install Rosetta 2
+	Rosetta 2 설치
+DLSS is for Windows and Linux on x86-64
+	DLSS는 x86-64의 Windows와 Linux 전용입니다
+DLSS is for the game built for this computer only
+	DLSS는 이 컴퓨터용으로 빌드한 게임에서만 사용할 수 있습니다
+it needs LLVM's linker (lld) beside Clang, and there is none
+	Clang 옆에 LLVM 링커(lld)가 필요한데 없습니다
+DLSS: no curl on this computer to download NVIDIA's files with%s.
+	DLSS: 이 컴퓨터에 NVIDIA 파일을 다운로드할 curl이 없습니다%s.
+Downloading NVIDIA DLSS
+	NVIDIA DLSS 다운로드 중
+DLSS: downloading NVIDIA's DLSS %s files (about %d MB, once) from github.com/NVIDIA/DLSS -- NVIDIA's license: %s
+	DLSS: github.com/NVIDIA/DLSS에서 NVIDIA DLSS %s 파일 다운로드 중(약 %d MB, 한 번만) -- NVIDIA 라이선스: %s
+DLSS: downloading %s failed.
+	DLSS: %s 다운로드 실패.
+DLSS: %s is not the file expected (its size or SHA-256 differs): not used.
+	DLSS: %s이(가) 예상한 파일이 아닙니다(크기 또는 SHA-256이 다름): 사용하지 않습니다.
+DLSS: cannot write %s.
+	DLSS: %s을(를) 쓸 수 없습니다.
+DLSS: cannot read %s.
+	DLSS: %s을(를) 읽을 수 없습니다.
+Game speed: 1x to 8x in steps of 0.25x (F1 opens the menu, F1 again picks the slider, Left / Right change it)
+	게임 속도: 1x~8x, 0.25x 단위 (F1로 메뉴 열기, F1을 다시 누르면 슬라이더 선택, 왼쪽 / 오른쪽으로 변경)
+In the F1 menu: the Doomsday clock's speed, 0x to 4x in steps of 0.25x; 0x stops it with no Chronostasis effect
+	F1 메뉴에서: 종말 시계의 속도, 0x~4x, 0.25x 단위. 0x는 크로노스타시스 효과 없이 시계를 멈춥니다
+Max stats on / off: Lightning's HP, Strength and Magic at the game's caps; your own come back when off
+	최대 능력치 켬 / 끔: 라이트닝의 HP, 물리 공격력, 마법 공격력을 게임 상한으로. 끄면 원래 값으로 돌아옵니다
+Max gil on / off: 999,999,999 gil; your own gil comes back when off
+	최대 길 켬 / 끔: 999,999,999 길. 끄면 원래 길로 돌아옵니다
+One-hit kills on / off
+	한 방 처치 켬 / 끔
+Max EP on / off: EP always full, abilities cost nothing; your own EP comes back when off
+	최대 EP 켬 / 끔: EP가 항상 가득 차고 어빌리티 비용 없음. 끄면 원래 EP로 돌아옵니다
+Quest rewards: the stat bonuses quests give (HP, Strength, Magic, ATB, EP) 1x, 2x, 4x, 8x, then back to 1x
+	퀘스트 보상: 퀘스트로 얻는 능력치 보너스(HP, 물리 공격력, 마법 공격력, ATB, EP) 1x, 2x, 4x, 8x, 그다음 다시 1x
+Invincible on / off: Lightning takes no damage in battle
+	무적 켬 / 끔: 라이트닝이 전투에서 피해를 받지 않음
+The Translation's below
+	아래의 번역이 적용됩니다
+Translation:
+	번역:
+%d .dat files
+	.dat 파일 %d개
+Folders with save files (.dat) for the game to take in too; the newest copy of each save wins
+	게임이 함께 불러올 세이브 파일(.dat)이 있는 폴더. 각 세이브는 가장 최신 사본이 사용됩니다
+Import
+	가져오기
+Boosters
+	부스터
+Boosters:
+	부스터:
+In the game these keys turn each one on and off (all start off; the state shows at the top left; saves keep your real values):
+	게임 중 다음 키로 각각 켜고 끕니다(모두 꺼진 상태로 시작, 상태는 왼쪽 위에 표시, 세이브에는 원래 값이 저장됨):
+Off: F2-F4 and F8-F10 do what the game makes them do
+	끔: F2-F4 및 F8-F10은 게임 원래 기능대로 작동
+not an encrypted file list
+	암호화된 파일 목록이 아님
+a damaged file list (its size)
+	손상된 파일 목록(크기)
+a file list that does not decrypt (another game version?)
+	복호화되지 않는 파일 목록(다른 게임 버전?)
+a damaged file list
+	손상된 파일 목록
+a damaged file list (its header)
+	손상된 파일 목록(헤더)
+a damaged file list (its chunk table)
+	손상된 파일 목록(청크 테이블)
+a damaged file list (a chunk)
+	손상된 파일 목록(청크)
+a damaged file list (a chunk does not decompress)
+	손상된 파일 목록(청크 압축 해제 실패)
+a damaged file list (an entry)
+	손상된 파일 목록(항목)
+a damaged file list (entry '%s')
+	손상된 파일 목록(항목 '%s')
+a file list chunk would be too big
+	파일 목록 청크가 너무 커짐
+Choose a mod's archive (a translation's .zip)
+	모드 아카이브 선택(번역의 .zip)
+Choose a folder for the game's text (Export Text: a translation pack to start from)
+	게임 텍스트용 폴더 선택([텍스트 내보내기]: 번역 팩의 출발점)
+Choose where the launcher's data folder goes (an empty folder, or one to make it in)
+	런처 데이터 폴더의 위치를 선택하세요(빈 폴더 또는 데이터 폴더를 만들 폴더)
+%d .dat file%s in this folder.
+	이 폴더에 .dat 파일 %d개%s.
+FSR 4: AMD's files could not be fetched: FSR 3.1 instead -- pick FSR 4 again to retry.
+	FSR 4: AMD 파일을 가져오지 못했습니다: 대신 FSR 3.1 사용 -- 다시 시도하려면 FSR 4를 다시 선택하세요.
+FSR 4: no curl on this computer to download AMD's files with.
+	FSR 4: 이 컴퓨터에 AMD 파일을 다운로드할 curl이 없습니다.
+FSR 4: downloading AMD's FidelityFX SDK %s Vulkan DLLs (about 36 MB, once) from github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK -- AMD's license: %s
+	FSR 4: github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK에서 AMD FidelityFX SDK %s Vulkan DLL 다운로드 중(약 36 MB, 한 번만) -- AMD 라이선스: %s
+FSR 4: downloading %s failed.
+	FSR 4: %s 다운로드 실패.
+FSR 4: %s is not the file expected (its size or SHA-256 differs): not used.
+	FSR 4: %s이(가) 예상한 파일이 아닙니다(크기 또는 SHA-256이 다름): 사용하지 않습니다.
+FSR 4: cannot write %s.
+	FSR 4: %s을(를) 쓸 수 없습니다.
+a different version of the game or a modified copy, SHA-256 %s…. This launcher needs the Steam release's own %s: in Steam, Properties > Installed Files > Verify integrity of game files
+	다른 버전의 게임 또는 수정된 사본, SHA-256 %s…. 이 런처에는 Steam판 원본 %s이(가) 필요합니다: Steam에서 속성 > 설치된 파일 > 게임 파일 무결성 확인
+%s could not start: %s
+	%s을(를) 시작할 수 없습니다: %s
+This Mac/PC's graphics driver (Vulkan; on macOS MoltenVK) refused what the launcher needs. Please report it with this text (also in %s).
+	이 Mac/PC의 그래픽 드라이버(Vulkan, macOS에서는 MoltenVK)가 런처에 필요한 기능을 거부했습니다. 이 텍스트와 함께 보고해 주세요(%s에도 있음).
+(MANUAL INSTALL)
+	(수동 설치)
+cannot unpack
+	압축 해제할 수 없음
+unknown error
+	알 수 없는 오류
+Unpacking the ZIP
+	ZIP 압축 해제 중
+%s: %d of %d files (%.1f of %.1f GB)
+	%s: %d / %d개 파일(%.1f / %.1f GB)
+the ZIP ends early (at %d of the %d bytes needed): it is not whole -- download it again
+	ZIP이 일찍 끝납니다(%d / 필요한 %d바이트): 파일이 온전하지 않습니다 -- 다시 다운로드하세요
+the ZIP cannot be read at byte %d (%v): is the disk or drive it is on still there?
+	ZIP의 %d바이트 위치를 읽을 수 없습니다(%v): ZIP이 있는 디스크나 드라이브가 아직 연결되어 있나요?
+cannot make the folder %s
+	%s 폴더를 만들 수 없음
+cannot write %s (%v)
+	%s을(를) 쓸 수 없음(%v)
+cannot write %s (%v): is the disk full?
+	%s을(를) 쓸 수 없음(%v): 디스크가 가득 찼나요?
+its contents do not match the ZIP's checksum: the ZIP is damaged -- download it again
+	내용이 ZIP의 체크섬과 일치하지 않습니다: ZIP이 손상되었습니다 -- 다시 다운로드하세요
+cannot rename %s (%v)
+	%s의 이름을 바꿀 수 없음(%v)
+it is compressed in a way this launcher does not read (method %d): make the ZIP again with plain ZIP compression
+	이 런처가 읽을 수 없는 방식으로 압축되어 있습니다(방식 %d): 일반 ZIP 압축으로 ZIP을 다시 만드세요
+the ZIP is damaged where this file starts -- download it again
+	이 파일이 시작되는 위치에서 ZIP이 손상되었습니다 -- 다시 다운로드하세요
+it is too big to unpack compressed (%d MB): make the ZIP again storing the big files uncompressed
+	압축된 상태로 풀기에는 너무 큽니다(%d MB): 큰 파일은 압축하지 않고 저장하여 ZIP을 다시 만드세요
+it cannot be decompressed: the ZIP is damaged -- download it again
+	압축을 풀 수 없습니다: ZIP이 손상되었습니다 -- 다시 다운로드하세요
+the ZIP's sizes for it do not agree: the ZIP is damaged -- download it again
+	이 파일에 대한 ZIP의 크기 정보가 일치하지 않습니다: ZIP이 손상되었습니다 -- 다시 다운로드하세요
+%s(exit %d)
+	%s(종료 코드 %d)
+%s is not a ZIP file (or it is damaged).
+	%s은(는) ZIP 파일이 아닙니다(또는 손상되었습니다).
+%s is not the FF XIII HD Project's ZIP (it has no %s). Get it with Get, from %s.
+	%s은(는) FF XIII HD Project의 ZIP이 아닙니다(%s 없음). %s에서 [받기]로 받으세요.
+Not enough room: the import needs about %.0f GB free on the disk of %s while it runs, and there are %.1f GB. Free some space and Import again.
+	공간이 부족합니다: 가져오는 동안 약 %.0f GB의 여유 공간이 %s의 디스크에 필요하지만 %.1f GB만 있습니다. 공간을 확보한 후 다시 가져오세요.
+The files unpacked from the ZIP were kept in %s: the next Import goes on from them (delete that folder to free the space).
+	ZIP에서 푼 파일은 %s에 보관되었습니다: 다음 가져오기는 여기서 이어집니다(공간을 확보하려면 이 폴더를 삭제하세요).
+The ZIP has a file outside its folder (%s): not the mod's ZIP.
+	ZIP에 폴더 밖의 파일이 있습니다(%s): 해당 모드의 ZIP이 아닙니다.
+Unpacked the ZIP: %d files (%.1f GB)
+	ZIP 압축 해제 완료: 파일 %d개(%.1f GB)
+Unpacked the ZIP: %d files.
+	ZIP 압축 해제 완료: 파일 %d개.
+%d of the ZIP's %d files were already unpacked (an earlier import's): kept.
+	ZIP의 파일 %d / %d개가 이미 압축 해제되어 있었습니다(이전 가져오기에서): 유지합니다.
+ZIP: %d files, %d unpacked before
+	ZIP: 파일 %d개, 이전에 %d개 압축 해제됨
+Checking that the mod's tools run%s
+	모드 도구가 실행되는지 확인 중%s
+What it said: %s
+	출력 내용: %s
+%.1f GB freed
+	%.1f GB 확보
+%d of the game's original archives that the HD Project's copies replace are deleted%s, freeing %.1f GB. The game then uses the HD textures only (HD Textures stays On), and the original game cannot start without them. To get them back, verify the game's files in Steam (Properties > Installed Files > Verify integrity of game files).
+	HD Project의 사본으로 대체되는 게임 원본 아카이브 %d개%s이(가) 삭제되어 %.1f GB가 확보됩니다. 이후 게임은 HD 텍스처만 사용하며(HD 텍스처는 켜진 상태로 유지), 이 아카이브 없이는 원래 게임을 시작할 수 없습니다. 되돌리려면 Steam에서 게임 파일을 확인하세요(속성 > 설치된 파일 > 게임 파일 무결성 확인).
+%s is a RAR archive this launcher cannot read (encrypted, multi-part, or damaged).
+	%s은(는) 이 런처가 읽을 수 없는 RAR 아카이브입니다(암호화, 분할 압축 또는 손상).
+%s is an old RAR (RAR 4) archive: unpack it with 7-Zip or WinRAR and make a ZIP of it, or get the mod again.
+	%s은(는) 오래된 RAR(RAR 4) 아카이브입니다: 7-Zip이나 WinRAR로 압축을 풀어 ZIP으로 만들거나, 모드를 다시 받으세요.
+%s is not the HD Fonts and GUI mod (it has no hd_textures/hash_database.txt). Get it with Get, from %s.
+	%s은(는) HD Fonts and GUI 모드가 아닙니다(hd_textures/hash_database.txt 없음). %s에서 [받기]로 받으세요.
+Not enough room: the textures need about %.1f GB free on the disk of %s, and there are %.1f GB.
+	공간이 부족합니다: 텍스처에는 약 %.1f GB의 여유 공간이 %s의 디스크에 필요하지만 %.1f GB만 있습니다.
+The files unpacked so far were kept in %s: the next Import goes on from them.
+	지금까지 푼 파일은 %s에 보관되었습니다: 다음 가져오기는 여기서 이어집니다.
+Unpacking
+	압축 해제 중
+Cannot write %s: %s.
+	%s을(를) 쓸 수 없습니다: %s.
+Unpacked %d files (%.1f GB)
+	파일 %d개 압축 해제 완료(%.1f GB)
+%d of the %d files were already unpacked (an earlier import's): kept.
+	파일 %d / %d개가 이미 압축 해제되어 있었습니다(이전 가져오기에서): 유지합니다.
+Cannot read %s: %v
+	%s을(를) 읽을 수 없습니다: %v
+Could not delete %s (is the game running?).
+	%s을(를) 삭제할 수 없습니다(게임이 실행 중인가요?).
+Uninstall stopped: Uninstall again to delete the rest.
+	제거가 중단되었습니다: 나머지를 삭제하려면 다시 제거하세요.
+Deleted the HD Project's files in %s (its HD Fonts & GUI textures kept)
+	%s의 HD Project 파일을 삭제했습니다(HD Fonts & GUI 텍스처는 유지)
+Left:
+	남음:
+Deleted:
+	삭제됨:
+High Quality
+	고품질
+Ultimate
+	얼티밋
+Costume Weapons
+	코스튬 무기
+Lightning
+	라이트닝
+High Quality, Normal Hair
+	고품질, 일반 머리
+Ultimate, Normal Hair
+	얼티밋, 일반 머리
+Serah Farron
+	세라 파론
+Lebreau
+	레브로
+Rygdea
+	릭디어
+Jihl Nabaat
+	질 나바트
+Snow
+	스노우
+Bandaged (Estheim Residence)
+	붕대 감은 모습(에스트하임 저택)
+Bare Chest
+	상의 탈의
+Fang's Ragnarok
+	팡의 라그나로크
+Cid Raines
+	시드 레인즈
+Yaag Rosch
+	야그 로슈
+Sazh
+	삿즈
+Gadot
+	가도
+Hope
+	호프
+Deportee Robe
+	추방자 로브
+Maqui
+	마키
+Vanille
+	바닐라
+Nora Estheim
+	노라 에스트하임
+Fang
+	팡
+Amodar
+	아모다
+Bartholomew Estheim
+	바르톨로메이 에스트하임
+Yuj
+	유쥬
+, weapon hidden
+	, 무기 숨김
+, weapon shown
+	, 무기 표시
+Importing %s
+	%s 가져오는 중
+Unpacking %s
+	%s 압축 해제 중
+%s has no Data/%s: not the HD Models+ version this launcher knows (4.1.7).
+	%s에 Data/%s이(가) 없습니다: 이 런처가 아는 HD Models+ 버전(4.1.7)이 아닙니다.
+%s has no SupportFiles/FF XIII HD Models.exe.
+	%s에 SupportFiles/FF XIII HD Models.exe가 없습니다.
+HD Models+ imported. Pick each character's model on Features & Mods, then Apply HD Models.
+	HD Models+를 가져왔습니다. [기능 및 모드]에서 캐릭터별 모델을 고른 후 [HD 모델 적용]을 누르세요.
+HD Models+ imported
+	HD Models+ 가져오기 완료
+Import HD Models+'s ZIP first.
+	먼저 HD Models+의 ZIP을 가져오세요.
+Copying the mod's files
+	모드 파일 복사 중
+Reading the game's models
+	게임 모델 읽는 중
+Cannot read the game's weiss_data/sys/filelist_scr%s.win32.bin.
+	게임의 weiss_data/sys/filelist_scr%s.win32.bin을 읽을 수 없습니다.
+Cannot open the game's white_scr%s.win32.bin.
+	게임의 white_scr%s.win32.bin을 열 수 없습니다.
+Cannot read %s from the game's white_scr%s.
+	%s을(를) 게임의 white_scr%s에서 읽을 수 없습니다.
+Reading the game's models (%d)
+	게임 모델 읽는 중(%d)
+The game's %s is not the original one (another mod's model, put into the game's files?). HD Models+ starts from the original models: restore the game's files (Steam: Verify integrity of game files) and Apply again.
+	게임의 %s이(가) 원본이 아닙니다(다른 모드의 모델이 게임 파일에 들어갔나요?). HD Models+는 원본 모델에서 시작합니다: 게임 파일을 복원한 후(Steam: 게임 파일 무결성 확인) 다시 적용하세요.
+The models tool is a Windows program: install Wine (Home tab: Check) and Apply again.
+	모델 도구는 Windows 프로그램입니다: Wine을 설치하고(홈 탭: [다시 확인]) 다시 적용하세요.
+The mod's Data/%s is missing: import its ZIP again.
+	모드의 Data/%s이(가) 없습니다: ZIP을 다시 가져오세요.
+The models tool could not make %s's %s model (Data\%s: exit %d). Log: %s
+	모델 도구가 %s의 %s 모델을 만들지 못했습니다(Data\%s: 종료 코드 %d). 로그: %s
+The models tool made no %s for %s. Log: %s
+	모델 도구가 %s을(를) 만들지 않았습니다(대상: %s). 로그: %s
+Every character is Original: the game's own models are used.
+	모든 캐릭터가 원본입니다: 게임 원래 모델을 사용합니다.
+HD Models+ applied to %d characters. The game uses them the next time it starts.
+	HD Models+를 캐릭터 %d명에 적용했습니다. 다음 게임 시작 시 사용됩니다.
+HD Models+ applied
+	HD Models+ 적용 완료
+Cannot copy %s (is there room?).
+	%s을(를) 복사할 수 없습니다(공간이 충분한가요?).
+Compiler
+	컴파일러
+Optimization
+	최적화
+Debugging
+	디버깅
+Graphics Driver
+	그래픽 드라이버
+Button Icons
+	버튼 아이콘
+Hard Mode
+	Hard Mode (하드 모드)
+Console DLC
+	콘솔 DLC
+A (Cross)
+	A (크로스)
+B (Circle)
+	B (서클)
+X (Square)
+	X (스퀘어)
+Y (Triangle)
+	Y (트라이앵글)
+Left Stick Click (L3)
+	왼쪽 스틱 클릭 (L3)
+Right Stick Click (R3)
+	오른쪽 스틱 클릭 (R3)
+D-Pad Up
+	방향키 위
+D-Pad Down
+	방향키 아래
+D-Pad Left
+	방향키 왼쪽
+D-Pad Right
+	방향키 오른쪽
+Key %d
+	키 %d
+Each of the game's buttons, and the button on your controller that presses it
+	게임의 각 버튼과 그 버튼을 누르는 컨트롤러 버튼
+Each of the game's buttons, and the button on your controller that presses it (no controller connected now)
+	게임의 각 버튼과 그 버튼을 누르는 컨트롤러 버튼(현재 연결된 컨트롤러 없음)
+Reset Controller
+	컨트롤러 초기화
+The game's prompts keep showing its own buttons. Two inputs never share a button: picking one that's taken swaps them.
+	게임의 버튼 안내에는 원래 버튼이 계속 표시됩니다. 두 입력이 한 버튼을 공유하지 않습니다: 이미 쓰인 버튼을 고르면 서로 바뀝니다.
+Keys that act as other keys of the game
+	게임의 다른 키로 동작하는 키
+acts as
+	→
+Undo
+	실행 취소
+Remap a Key…
+	키 다시 매핑…
+No keys remapped: every key is the game's own
+	다시 매핑된 키 없음: 모든 키가 게임 원래 키입니다
+Press a key, then the key of the game it is to act as
+	키를 누른 다음, 그 키가 대신할 게임 키를 누르세요
+Press the key to change…
+	바꿀 키를 누르세요…
+Now press the key of the game that %s is to act as…
+	이제 %s이(가) 대신할 게임 키를 누르세요…
+Reset Keyboard
+	키보드 초기화
+The game's prompts keep showing its own keys. The Boosters' F-keys, F11 (fullscreen) and F12 stay where they are.
+	게임의 키 안내에는 원래 키가 계속 표시됩니다. 부스터의 F 키, F11(전체 화면), F12는 그대로입니다.
+Scan Saves
+	세이브 검색
+Import Saves
+	세이브 가져오기
+Install
+	설치
+Export Text
+	텍스트 내보내기
+Translation
+	번역
+%s written
+	%s 작성 완료
+no renderer works on this computer
+	이 컴퓨터에서 작동하는 렌더러가 없음
+its fonts could not be made (the renderer makes no textures)
+	글꼴을 만들 수 없음(렌더러가 텍스처를 만들지 못함)
+Input Map
+	입력 매핑
+Show the menu as icons only
+	메뉴를 아이콘으로만 표시
+Show the menu with its names
+	메뉴를 이름과 함께 표시
+Game Recompilation & Modernization Suite
+	게임 리컴파일 및 현대화 도구 모음
+Running
+	실행 중
+Built; a Build Option changed since: Build to Run builds it again
+	빌드 완료. 이후 빌드 옵션이 바뀜: [빌드 후 실행]으로 다시 빌드합니다
+Built by another version of this launcher: Build it again
+	다른 버전의 런처로 빌드됨: 다시 빌드하세요
+Build the game first.
+	먼저 게임을 빌드하세요.
+%s (asks for admin)
+	%s (관리자 권한 요청)
+%s   (%d:%02d on this step)
+	%s   (이 단계 %d:%02d)
+Dragon Age: Origins's cutscenes are Bink 2 videos (in the movie archives of weiss_data/movie, and maybe a few in weiss_data/zone).
+	Dragon Age: Origins의 컷신은 Bink 2 동영상입니다(weiss_data/movie의 동영상 아카이브에 있으며, 일부는 weiss_data/zone에 있을 수 있음).
+Bink2: the game's own videos, played by its own Bink library (translated along with the game): nothing to convert, the original picture and sound.
+	Bink2: 게임 원래 동영상을 게임 자체 Bink 라이브러리(게임과 함께 재컴파일됨)로 재생: 변환할 필요 없음, 원본 화질과 사운드.
+MP4: optional. Convert Movies on the Home tab makes them, once (it uses the game's Bink library on Windows, or through Wine); FFmpeg plays them (the system's decoder on Android), which is lighter for a slow computer. Discard Movies cuts the movie archives down afterwards to free their space; those cutscenes then play only from their MP4s.
+	MP4: 선택 사항. 홈 탭의 [동영상 변환]으로 한 번 만듭니다(Windows에서는 게임의 Bink 라이브러리를 사용하고, 그 외에는 Wine을 통해 사용). FFmpeg로 재생하며(Android에서는 시스템 디코더) 느린 컴퓨터에서 더 가볍습니다. 그 후 [동영상 삭제]로 동영상 아카이브를 줄여 공간을 확보할 수 있으며, 해당 컷신은 이후 MP4로만 재생됩니다.
+Movie archives discarded without their MP4s: have Steam verify the game's files to get them back.
+	MP4 없이 동영상 아카이브가 삭제되었습니다: Steam에서 게임 파일을 확인하여 되돌리세요.
+Saves
+	세이브
+Original Game's Saves:
+	원래 게임의 세이브:
+Close the game first: it uses its save folder.
+	먼저 게임을 종료하세요: 게임이 세이브 폴더를 사용 중입니다.
+Scan Saves counts the saves of the original game: Steam Cloud's and those in its own save folder. Import Saves copies them into this game's save folder; the originals are not changed. A save already here with the same name and contents is skipped; a newer one replaces this game's (kept first in a backup folder).
+	[세이브 검색]은 원래 게임의 세이브(Steam Cloud 및 자체 세이브 폴더)를 셉니다. [세이브 가져오기]는 이를 이 게임의 세이브 폴더로 복사하며, 원본은 변경되지 않습니다. 이름과 내용이 같은 세이브가 이미 있으면 건너뛰고, 더 최신 세이브는 이 게임의 세이브를 대체합니다(기존 세이브는 먼저 백업 폴더에 보관).
+This Game's Saves:
+	이 게임의 세이브:
+Open Save Folder
+	세이브 폴더 열기
+1 save, in the data folder
+	세이브 1개, 데이터 폴더에 있음
+%d saves, in the data folder
+	세이브 %d개, 데이터 폴더에 있음
+The only save folder the game reads and writes (in the data folder: Options > Launcher > Data Folder).
+	게임이 읽고 쓰는 유일한 세이브 폴더(데이터 폴더 안: 옵션 > 런처 > 데이터 폴더).
+%d x %d (Default)
+	%d x %d (기본값)
+%d nits
+	%d 니트
+This %s GPU, whatever the scores; no Build needed
+	이 %s GPU 사용(점수와 무관). 빌드 필요 없음
+That GPU is not in this computer now: the game takes the best one
+	해당 GPU가 현재 이 컴퓨터에 없습니다: 게임이 가장 좋은 GPU를 사용합니다
+The best GPU: a dedicated one first, then the one with the most features; no Build needed
+	최적의 GPU: 외장 GPU 우선, 그다음 기능이 가장 많은 GPU. 빌드 필요 없음
+%s; no Build needed
+	%s. 빌드 필요 없음
+Music:
+	음악:
+The soundtrack (and a cutscene's music and effects)
+	배경음악(및 컷신의 음악과 효과음)
+Sound Effects:
+	효과음:
+Effects, menus, footsteps and surroundings
+	효과, 메뉴, 발소리, 주변음
+Voices:
+	음성:
+Speech: battle calls, field talk and cutscene dialogue
+	대사: 전투 중 외침, 필드 대화, 컷신 대사
+Not converted
+	변환되지 않음
+Run Convert Movies (Home tab) for the cutscenes: LR's own Bink 2 files can't be played
+	컷신을 보려면 [동영상 변환](홈 탭)을 실행하세요: LR의 원본 Bink 2 파일은 재생할 수 없습니다
+%d (Best)
+	%d(최적)
+Launcher
+	런처
+Data Folder:
+	데이터 폴더:
+Change…
+	변경…
+Open
+	열기
+RecompLauncher chooses this folder.
+	RecompLauncher가 이 폴더를 선택합니다.
+Close the game first: it uses this folder (its saves).
+	먼저 게임을 종료하세요: 게임이 이 폴더(세이브)를 사용 중입니다.
+The launcher's own files: unpacked sources and compiled objects, tools, imported mods, and the game's saves and settings. Change… moves all of it to another folder.
+	런처 자체 파일: 압축 해제된 소스와 컴파일된 오브젝트, 도구, 가져온 모드, 게임 세이브와 설정. [변경…]으로 전부 다른 폴더로 옮깁니다.
+%s (Clang makes a faster game; no PGO with GCC)
+	%s (Clang이 더 빠른 게임을 만듦. GCC는 PGO 없음)
+%d Bink movie archives (weiss_data/movie) whose cutscenes all have their MP4 are cut down to their header, freeing %.1f GB. The game keeps playing the MP4s; to get the originals back, verify the game's files in Steam.
+	MP4가 모두 있는 컷신의 Bink 동영상 아카이브 %d개(weiss_data/movie)를 헤더만 남기고 줄여 %.1f GB를 확보합니다. 게임은 계속 MP4를 재생합니다. 원본을 되돌리려면 Steam에서 게임 파일을 확인하세요.
+%s %d movies without an MP4 are kept whole.
+	%s MP4가 없는 동영상 %d개는 그대로 유지됩니다.
+2. Unzip it to a folder of your own, for example C:\llvm-mingw.
+	2. 원하는 폴더에 압축을 푸세요. 예: C:\llvm-mingw
+3. Press Choose clang.exe… and pick bin\clang.exe in that folder (clang.exe, not clang++.exe).
+	3. [clang.exe 선택…]을 누르고 그 폴더의 bin\clang.exe를 고르세요(clang++.exe가 아닌 clang.exe).
+Open Terminal and run:  xcode-select --install  and follow Apple's installer. Or download "Command Line Tools for Xcode" from Apple's page (below; it needs an Apple account) and install it. Then press Check again.
+	터미널을 열고  xcode-select --install  을 실행한 후 Apple 설치 프로그램을 따르세요. 또는 Apple 페이지(아래, Apple 계정 필요)에서 "Command Line Tools for Xcode"를 다운로드하여 설치하세요. 그런 다음 [다시 확인]을 누르세요.
+Install it in a terminal, then press Check again:
+	터미널에서 설치한 후 [다시 확인]을 누르세요:
+Install Homebrew (brew.sh), then in Terminal:  brew install ffmpeg  -- then press Check again.
+	Homebrew(brew.sh)를 설치한 후 터미널에서:  brew install ffmpeg  -- 그런 다음 [다시 확인]을 누르세요.
+Download a Windows build from the page below, unzip it, and put its bin folder on your PATH. Then press Check again.
+	아래 페이지에서 Windows 빌드를 다운로드하여 압축을 풀고 bin 폴더를 PATH에 추가하세요. 그런 다음 [다시 확인]을 누르세요.
+Install it in a terminal (e.g.  sudo apt install ffmpeg  or  sudo dnf install ffmpeg-free ), then press Check again.
+	터미널에서 설치한 후(예:  sudo apt install ffmpeg  또는  sudo dnf install ffmpeg-free ) [다시 확인]을 누르세요.
+Install Wine from the page below (the macOS builds), or with Homebrew:  brew install --cask wine-stable  -- then press Check again.
+	아래 페이지(macOS 빌드) 또는 Homebrew로 Wine을 설치하세요:  brew install --cask wine-stable  -- 그런 다음 [다시 확인]을 누르세요.
+Install Wine from your system's package manager or the page below, then press Check again. (Only Convert Movies needs it.)
+	시스템 패키지 관리자나 아래 페이지에서 Wine을 설치한 후 [다시 확인]을 누르세요. ([동영상 변환]에만 필요합니다.)
+%s could not be installed automatically
+	%s을(를) 자동으로 설치할 수 없습니다
+Install it yourself instead
+	대신 직접 설치
+Download Page
+	다운로드 페이지
+Faster Enemy ATB:
+	적 ATB 가속:
+Enemies' ATB gauges fill faster: they act more often
+	적의 ATB 게이지가 더 빨리 차서 더 자주 행동합니다
+Chain Bonus Limit:
+	체인 보너스 한계:
+The chain gauge stops at 600% (not 999.9%); a stagger adds 60% (not 100%)
+	체인 게이지가 600%에서 멈춤(999.9%가 아님). 브레이크 시 60% 추가(100%가 아님)
+Enemy HP:
+	적 HP:
++50% (Option 1)
+	+50% (옵션 1)
++75% (Option 2)
+	+75% (옵션 2)
+Mostly weak enemies (+50% / +75% under 100,000 HP); option 2 also +25% at 100,000, +10% from 1,000,000
+	주로 약한 적(HP 100,000 미만은 +50% / +75%). 옵션 2는 100,000에서도 +25%, 1,000,000부터 +10%
+Enemy Strength & Magic:
+	적 물리·마법 공격력:
++20% (Option 1)
+	+20% (옵션 1)
++35% (Option 2)
+	+35% (옵션 2)
+Each enemy's favored stat (balanced ones: both, +15% / +25%)
+	적마다 주력 능력치(균형형은 둘 다, +15% / +25%)
+Enemy Stagger Gauge:
+	적 브레이크 게이지:
+Half Gain
+	절반 증가
+Each attack fills an enemy's stagger gauge half as much: staggers take longer
+	공격이 적의 브레이크 게이지를 절반만 채웁니다: 브레이크까지 더 오래 걸림
+Stagger Time:
+	브레이크 시간:
+A stagger lasts at most 33.75 s (not 45)
+	브레이크가 최대 33.75초 지속(45초가 아님)
+Vercingetorix Poison:
+	베르킨게토릭스 독:
+More Resistant
+	저항 증가
+Mission 64's Vercingetorix resists Poison more (not immune)
+	미션 64의 베르킨게토릭스가 독에 더 강하게 저항(면역은 아님)
+Fewer Character HP:
+	캐릭터 HP 감소:
+About 20% less HP from Crystarium levels 1-8 (about 10% less by the end)
+	크리스타리움 레벨 1-8의 HP가 약 20% 감소(최종적으로 약 10% 감소)
+Harder Normal
+	어려운 노멀
+Easy Hard
+	쉬운 하드
+Hard
+	하드
+Everything
+	모두
+%s has no %s: not the Hard Mode version this launcher knows (1.16).
+	%s에 %s이(가) 없습니다: 이 런처가 아는 Hard Mode 버전(1.16)이 아닙니다.
+Hard Mode: %d files imported. Pick its options on Features & Mods; they apply the next time the game starts.
+	Hard Mode: 파일 %d개를 가져왔습니다. [기능 및 모드]에서 옵션을 고르세요. 다음 게임 시작 시 적용됩니다.
+Hard Mode imported
+	Hard Mode 가져오기 완료
+Looking for cutscenes in %s (%d%%)
+	%s에서 컷신 찾는 중(%d%%)
+Looking for cutscenes in %d zone archives (%.1f GB, once)
+	구역 아카이브 %d개에서 컷신 찾는 중(%.1f GB, 한 번만)
+Could not read %s: skipped
+	%s을(를) 읽을 수 없습니다: 건너뜀
+Found %d cutscenes in the zone archives
+	구역 아카이브에서 컷신 %d개를 찾았습니다
+%d movies were discarded by an older launcher, which converted only the first of the cutscenes a movie file can hold: the others are gone from them. To get them back, have Steam verify the game's files (Properties > Installed Files > Verify integrity), then Convert Movies again.
+	동영상 %d개가 이전 런처에 의해 삭제되었습니다. 이전 런처는 동영상 파일 하나에 담길 수 있는 컷신 중 첫 번째만 변환했으므로 나머지 컷신은 사라졌습니다. 되돌리려면 Steam에서 게임 파일을 확인한 후(속성 > 설치된 파일 > 무결성 확인) 다시 [동영상 변환]을 실행하세요.
+Could not write %s
+	%s을(를) 쓸 수 없습니다
+Converting %d cutscenes (all of them, English and Japanese voices; it can be cancelled and continued later)
+	컷신 %d개 변환 중(전체, 영어와 일본어 음성. 취소한 후 나중에 이어서 할 수 있습니다)
+DAORecomp needs SDL2 for its window, and SDL2 is not installed.
+	DAORecomp의 창에는 SDL2가 필요하지만 SDL2가 설치되어 있지 않습니다.
+Install it now with %s? You will be asked for your password.
+	지금 %s(으)로 설치하시겠습니까? 암호를 묻습니다.
+Install SDL2
+	SDL2 설치
+Installing SDL2 failed (%s exited with %d).
+	SDL2 설치에 실패했습니다(%s이(가) %d(으)로 종료됨).
+Install it yourself, then start DAORecomp again:
+	직접 설치한 후 DAORecomp를 다시 시작하세요:
+SDL2 is not installed. Install it, then start DAORecomp again:
+	SDL2가 설치되어 있지 않습니다. 설치한 후 DAORecomp를 다시 시작하세요:
+DAORecomp could not open its window.
+	DAORecomp가 창을 열 수 없습니다.
+Quit
+	종료
+narrower than 16:9
+	16:9보다 좁음
+A newer version is available
+	새 버전이 있습니다
+%s is out on GitHub (this launcher is %s). Download the new launcher from the releases page, then Build again with it.
+	GitHub에 %s이(가) 나왔습니다(이 런처는 %s). 릴리스 페이지에서 새 런처를 다운로드한 후 그 런처로 다시 [빌드]하세요.
+Open Releases Page
+	릴리스 페이지 열기
+Not scanned yet: Scan Saves looks for the original game's saves (Steam Cloud's and its own save folder)
+	아직 검색하지 않음: [세이브 검색]으로 원래 게임의 세이브(Steam Cloud 및 자체 세이브 폴더)를 찾습니다
+No saves of the original game found (Steam Cloud's folders and its own save folder)
+	원래 게임의 세이브를 찾을 수 없음(Steam Cloud 폴더 및 자체 세이브 폴더)
+Found %d saves: %d files in Steam Cloud's folders, %d in the original game's save folder
+	세이브 %d개를 찾았습니다: Steam Cloud 폴더에 파일 %d개, 원래 게임의 세이브 폴더에 %d개
+Cannot copy %s (%s).
+	%s을(를) 복사할 수 없습니다(%s).
+The copy of %s does not match it: not imported.
+	%s의 사본이 원본과 일치하지 않습니다: 가져오지 않음.
+Cannot put %s in place (%s).
+	%s을(를) 제자리에 놓을 수 없습니다(%s).
+Cannot make the game's save folder %s.
+	게임의 세이브 폴더 %s을(를) 만들 수 없습니다.
+The game's save folder: %s
+	게임의 세이브 폴더: %s
+No saves of the original game found.
+	원래 게임의 세이브를 찾을 수 없습니다.
+No saves to import
+	가져올 세이브 없음
+No saves of the original game found
+	원래 게임의 세이브를 찾을 수 없음
+Importing saves: %d of %d
+	세이브 가져오는 중: %d / %d
+the original game's save folder
+	원래 게임의 세이브 폴더
+%s: an older copy (%s, %s) skipped: a newer one was just imported.
+	%s: 이전 사본(%s, %s) 건너뜀: 더 최신 사본을 방금 가져왔습니다.
+%s: the game's is newer than %s's (%s): kept.
+	%s: 게임 쪽이 %s의 것보다 최신입니다(%s): 유지.
+%s: cannot keep the game's copy in %s first: not replaced.
+	%s: 먼저 게임 사본을 %s에 보관할 수 없습니다: 교체하지 않음.
+%s: replaced by %s's newer one (%s); the game's earlier one kept as %s.
+	%s: %s의 최신 사본(%s)으로 교체됨. 게임의 이전 사본은 %s(으)로 보관됨.
+%s: imported from %s (%s).
+	%s: %s에서 가져옴(%s).
+%d imported, %d replaced by newer ones, %d already here, %d kept (the game's newer), %d failed.
+	%d개 가져옴, %d개 최신 사본으로 교체, %d개 이미 있음, %d개 유지(게임 쪽이 최신), %d개 실패.
+Last import: %d imported, %d replaced, %d already here, %d kept, %d failed
+	마지막 가져오기: %d개 가져옴, %d개 교체, %d개 이미 있음, %d개 유지, %d개 실패
+Some saves could not be imported
+	일부 세이브를 가져올 수 없습니다
+Saves imported
+	세이브 가져오기 완료
+%s (%d folders looked in).
+	%s(폴더 %d곳 확인).
+Saves scanned
+	세이브 검색 완료
+Saves of the original game found
+	원래 게임의 세이브를 찾았습니다
+%d saves: %d files in Steam Cloud's folders, %d in the original game's save folder.
+	세이브 %d개: Steam Cloud 폴더에 파일 %d개, 원래 게임의 세이브 폴더에 %d개.
+This game only uses its own save folder. Import copies these saves into it (the originals are not changed). You can import later too: Options > Saves.
+	이 게임은 자체 세이브 폴더만 사용합니다. [가져오기]는 이 세이브들을 그 폴더로 복사합니다(원본은 변경되지 않음). 나중에 가져올 수도 있습니다: 옵션 > 세이브.
+Not Now
+	지금은 안 함
+The data folder was not moved
+	데이터 폴더를 옮기지 않았습니다
+It stays where it was: %s
+	원래 위치에 그대로 있습니다: %s
+Normal Hair
+	일반 머리
+1 (Smaller)
+	1 (작게)
+5 (As Is)
+	5 (그대로)
+9 (Larger)
+	9 (크게)
+1 (Shorter)
+	1 (짧게)
+9 (Longer)
+	9 (길게)
+Red
+	빨강
+Violet
+	바이올렛
+Green
+	초록
+Pink
+	분홍
+Blue (As Is)
+	파랑 (그대로)
+Cyan
+	청록
+Purple
+	보라
+Grey
+	회색
+Silver
+	은색
+White
+	흰색
+Light Natural
+	밝은 자연색
+Lighter Natural
+	더 밝은 자연색
+Natural (As Is)
+	자연색 (그대로)
+Darker Natural
+	더 어두운 자연색
+Dark Natural
+	어두운 자연색
+Black
+	검정
+Hips
+	골반
+Legs
+	다리
+Waist
+	허리
+Butt
+	엉덩이
+Bust
+	가슴
+Biceps
+	이두근
+Arms
+	팔
+Neck
+	목
+Skirt
+	치마
+Sari Color
+	사리 색
+Fur Color
+	털 색
+%s has no %s: not the Body Sculpting version this launcher knows (4.0.5).
+	%s에 %s이(가) 없습니다: 이 런처가 아는 Body Sculpting 버전(4.0.5)이 아닙니다.
+%s has no XIII_Sculpting.bin.
+	%s에 XIII_Sculpting.bin이 없습니다.
+Body Sculpting imported. Pick the shapes on Features & Mods, then Apply Sculpting.
+	Body Sculpting을 가져왔습니다. [기능 및 모드]에서 체형을 고른 후 [체형 적용]을 누르세요.
+Body Sculpting imported
+	Body Sculpting 가져오기 완료
+an if the launcher does not read: %s %s %s
+	런처가 읽지 못하는 if: %s %s %s
+the batch file does not end
+	배치 파일이 끝나지 않습니다
+the model file %s is not there
+	모델 파일 %s이(가) 없습니다
+an echo into another file: %q
+	다른 파일로의 echo: %q
+Default
+	기본값
+a goto without a label
+	레이블이 없는 goto
+a call without a label
+	레이블이 없는 call
+a call to a missing label :%s
+	없는 레이블 :%s에 대한 call
+a question the launcher does not know: %q
+	런처가 모르는 질문: %q
+%q is not one of %q's keys
+	%q은(는) %q의 키가 아닙니다
+a set /A the launcher does not read: %q
+	런처가 읽지 못하는 set /A: %q
+a set the launcher does not read: %q
+	런처가 읽지 못하는 set: %q
+a command the launcher does not run: %q
+	런처가 실행하지 않는 명령: %q
+a goto to a missing label :%s
+	없는 레이블 :%s(으)로의 goto
+Cannot read %s (import Body Sculpting again).
+	%s을(를) 읽을 수 없습니다(Body Sculpting을 다시 가져오세요).
+%s has no :CONTSCULPT
+	%s에 :CONTSCULPT가 없습니다
+%s: %s (is HD Models+ 4.1.7 imported?)
+	%s: %s (HD Models+ 4.1.7을 가져왔나요?)
+%s's HD Models+ Ultimate model could not be sculpted (its .txt has no SCULPTING line: HD Models+ older than the mod?).
+	%s의 HD Models+ 얼티밋 모델의 체형을 조정할 수 없습니다(.txt에 SCULPTING 줄이 없음: HD Models+가 이 모드보다 오래된 버전인가요?).
+Import Body Sculpting's ZIP first.
+	먼저 Body Sculpting의 ZIP을 가져오세요.
+Body Sculpting reshapes HD Models+'s Ultimate models: import HD Models+ (Features & Mods) first.
+	Body Sculpting은 HD Models+의 얼티밋 모델 체형을 바꿉니다: 먼저 HD Models+를 가져오세요([기능 및 모드]).
+Copying HD Models+'s files
+	HD Models+ 파일 복사 중
+HD Models+'s SupportFiles/FF XIII HD Models.exe is missing: import HD Models+ again.
+	HD Models+의 SupportFiles/FF XIII HD Models.exe가 없습니다: HD Models+를 다시 가져오세요.
+Cannot copy XIII_Sculpting.bin into %s.
+	XIII_Sculpting.bin을 %s에 복사할 수 없습니다.
+The game's white_scr%s does not have the main characters' models.
+	게임의 white_scr%s에 주요 캐릭터 모델이 없습니다.
+The game's %s is not the original one (another mod's model, put into the game's files?). Body Sculpting starts from the original models: restore the game's files (Steam: Verify integrity of game files) and Apply again.
+	게임의 %s이(가) 원본이 아닙니다(다른 모드의 모델이 게임 파일에 들어갔나요?). Body Sculpting은 원본 모델에서 시작합니다: 게임 파일을 복원한 후(Steam: 게임 파일 무결성 확인) 다시 적용하세요.
+Sculpting %s
+	%s 체형 조정 중
+HD Models+'s Data/%s is missing: import HD Models+ again.
+	HD Models+의 Data/%s이(가) 없습니다: HD Models+를 다시 가져오세요.
+The models tool could not make %s's model (Data\%s: exit %d). Log: %s
+	모델 도구가 %s의 모델을 만들지 못했습니다(Data\%s: 종료 코드 %d). 로그: %s
+Every choice is as is: HD Models+'s models (or the game's) are used.
+	모든 선택이 그대로입니다: HD Models+ 모델(또는 게임 원래 모델)을 사용합니다.
+Body Sculpting applied to %d characters (HD Models+'s Ultimate models, sculpted). The game uses them the next time it starts.
+	Body Sculpting을 캐릭터 %d명에 적용했습니다(HD Models+의 얼티밋 모델에 체형 조정). 다음 게임 시작 시 사용됩니다.
+Body Sculpting applied
+	Body Sculpting 적용 완료
+%s did not finish within %d minutes: stopped.
+	%s이(가) %d분 안에 끝나지 않아 중지했습니다.
+%s did not finish within %d seconds: stopped.
+	%s이(가) %d초 안에 끝나지 않아 중지했습니다.
+%s printed nothing for %d minutes (stalled?): stopped.
+	%s이(가) %d분 동안 아무것도 출력하지 않아(멈춤?) 중지했습니다.
+%s printed nothing for %d seconds (stalled?): stopped.
+	%s이(가) %d초 동안 아무것도 출력하지 않아(멈춤?) 중지했습니다.
+(%s is still running: %d min so far)
+	(%s이(가) 아직 실행 중: 지금까지 %d분)
+%s could not be stopped (it may run as administrator): the launcher no longer waits for it.
+	%s을(를) 중지할 수 없습니다(관리자 권한으로 실행 중일 수 있음): 런처는 더 이상 기다리지 않습니다.
+%s did not finish in time: stopped.
+	%s이(가) 제시간에 끝나지 않아 중지했습니다.
+Translation %s is for %s, not %s: its text may not fit this game.
+	번역 %s은(는) %s용이며 %s용이 아닙니다: 텍스트가 이 게임에 맞지 않을 수 있습니다.
+Translation %s%s imported (%d text files%s): it replaces the %s text. Chosen on Features & Mods > Language; it applies the next time the game starts.
+	번역 %s%s을(를) 가져왔습니다(텍스트 파일 %d개%s): %s 텍스트를 대체합니다. [기능 및 모드] > 언어에서 선택하며, 다음 게임 시작 시 적용됩니다.
+, %d lines that cannot be used: see above
+	, 사용할 수 없는 줄 %d개: 위 참고
+%s: %d more
+	%s: 외 %d개
+Cannot read translation.txt from the ZIP: %s.
+	ZIP에서 translation.txt를 읽을 수 없습니다: %s.
+%s: its translation.txt names no language it replaces (base = english, french, german, italian, spanish, japanese, koreana or tchinese).
+	%s: translation.txt에 대체할 언어가 지정되어 있지 않습니다(base = english, french, german, italian, spanish, japanese, koreana 또는 tchinese).
+Importing %s (%d files)
+	%s 가져오는 중(파일 %d개)
+Translation imported
+	번역 가져오기 완료
+%s has no translation.txt.
+	%s에 translation.txt가 없습니다.
+%s: its translation.txt names no language it replaces.
+	%s: translation.txt에 대체할 언어가 지정되어 있지 않습니다.
+Cannot copy %s to %s.
+	%s을(를) %s에 복사할 수 없습니다.
+Cannot write %s
+	%s을(를) 쓸 수 없습니다
+No text in %s.
+	%s에 텍스트가 없습니다.
+Cannot write in %s
+	%s에 쓸 수 없습니다
+%d text files left out: not the game's text layout (placeholders such as "event test").
+	텍스트 파일 %d개 제외: 게임의 텍스트 구성이 아닙니다("event test" 같은 자리 표시자).
+Exported %d text files of the %s text to %s.
+	텍스트 파일 %d개(%s 텍스트)를 %s에 내보냈습니다.
+Text exported
+	텍스트 내보내기 완료
+None
+	없음
+Export Text…
+	텍스트 내보내기…
+A pack of translated text (menus, subtitles, all of it): Export Text… writes the game's to start one
+	번역된 텍스트 팩(메뉴, 자막 등 전부): [텍스트 내보내기…]로 게임 텍스트를 써서 새 팩을 시작할 수 있습니다
+Replaces the %s text%s%s
+	%s 텍스트를 대체%s%s
+, by 
+	, 제작: 
+cannot read %s
+	%s을(를) 읽을 수 없음
+Exporting the %s text (%d files)
+	%s 텍스트 내보내는 중(파일 %d개)
+line %d: no tab after the ID
+	%d번째 줄: ID 뒤에 탭이 없습니다
+line %d (%s): %q is not a character the game has (or a broken {..} code)
+	%d번째 줄(%s): %q은(는) 게임에 없는 문자입니다(또는 잘못된 {..} 코드)
+%d of %d
+	%d / %d
+Needs LLVM's linker, lld (e.g. brew install lld).
+	LLVM 링커 lld가 필요합니다(예: brew install lld).
+The game's brightness, not the cutscenes' (a gain: black stays black); no Build needed
+	게임 본편의 밝기(컷신은 별도). 게인 방식이라 검은색은 그대로. 빌드 필요 없음
+The game's contrast about mid-gray; no Build needed
+	게임 본편의 대비(중간 회색 기준). 빌드 필요 없음
+The game's color strength: above 100% for richer colors; no Build needed
+	게임 본편의 색 농도: 100% 초과 시 더 풍부한 색. 빌드 필요 없음
+Output Resolution:
+	출력 해상도:
+Internal Resolution:
+	내부 해상도:
+Native (the Output Resolution)
+	네이티브 (출력 해상도)
+The game drawn at %d x %d, upscaled by %s to %d x %d: faster, a little softer; no Build needed
+	게임을 %d x %d로 그린 뒤 %s가 %d x %d로 업스케일. 더 빠르고 약간 부드러움. 빌드 필요 없음
+DLSS / FSR at the Output Resolution: anti-aliasing only; lower is faster; no Build needed
+	출력 해상도에서 DLSS / FSR: 안티앨리어싱만. 낮을수록 빠름. 빌드 필요 없음
+AMD FSR 4.1 on Radeon RX 6000 / 7000 / 9000, FSR 4.1 Lite on Ryzen AI 300 / 400 and Z2 handhelds (AMD's DLL picks the model by GPU; files downloaded once; FSR 3.1 on other GPUs)
+	Radeon RX 6000 / 7000 / 9000에서는 AMD FSR 4.1, Ryzen AI 300 / 400과 Z2 휴대용 기기에서는 FSR 4.1 Lite (모델은 AMD DLL이 GPU에 따라 선택, 파일은 한 번만 내려받음, 다른 GPU는 FSR 3.1)
+AMD FSR 3.1 (temporal; AMD's DLL)
+	AMD FSR 3.1 (템포럴, AMD DLL)
+AMD FSR 3.1 (temporal)
+	AMD FSR 3.1 (템포럴)
+NVIDIA DLSS 4, preset J: the same cost as K, less ghosting in some scenes
+	NVIDIA DLSS 4, 프리셋 J: K와 같은 부담, 일부 장면에서 잔상이 적음
+NVIDIA DLSS 4, preset K: the default DLSS 4, lighter on RTX 20 and 30 GPUs
+	NVIDIA DLSS 4, 프리셋 K: 기본 DLSS 4, RTX 20 및 30 GPU에서 더 가벼움
+NVIDIA DLSS 4.5, preset L: the best quality, a little costlier than M
+	NVIDIA DLSS 4.5, 프리셋 L: 최고 품질, M보다 약간 무거움
+NVIDIA DLSS 4.5, preset M: close to L for less, may shimmer in foliage
+	NVIDIA DLSS 4.5, 프리셋 M: 더 적은 부담으로 L에 가까움, 수풀에서 깜빡일 수 있음
+the build failed
+	빌드 실패
+the launcher's default
+	런처 기본값
+what an absent key means
+	없는 키의 의미
+Display:
+	디스플레이:
+Primary (Default)
+	주 디스플레이(기본값)
+Display 1
+	디스플레이 1
+Display 2
+	디스플레이 2
+Display 3
+	디스플레이 3
+Display 4
+	디스플레이 4
+Last Used
+	마지막 사용
+Opens where the window was when the game last closed
+	게임을 마지막으로 종료했을 때 창이 있던 곳에서 열립니다
+Opens on that display (the primary if it is not connected); fullscreen there too
+	그 디스플레이에서 열립니다(연결되어 있지 않으면 주 디스플레이). 전체 화면도 그곳에서
+Opens on the system's main display
+	시스템의 주 디스플레이에서 열립니다
+Keep Mouse in Window:
+	마우스를 창 안에 유지:
+The pointer cannot leave the game's window while it has the focus (Alt+Tab still works)
+	게임 창이 포커스를 가진 동안 포인터가 창 밖으로 나가지 않습니다(Alt+Tab은 계속 작동)
+The pointer moves freely to other displays
+	포인터가 다른 디스플레이로 자유롭게 이동합니다
+Field of View:
+	시야:
+The 3D view's field of view, 100% being the game's own: higher shows more, lower zooms in
+	3D 화면의 시야: 100%가 게임 원래 시야, 높이면 더 넓게 보이고 낮추면 확대됩니다
+Compiling %d of %d files, %d at a time (%d cores, but %d MB of memory free)
+	%d / %d 파일 컴파일 중, 동시에 %d개 (%d 코어, 하지만 여유 메모리 %d MB)
+Files that stopped compiling without a message: %d -- compiling them again, one at a time
+	메시지 없이 컴파일이 멈춘 파일: %d -- 하나씩 다시 컴파일합니다
+Compiling again: %d of %d (%s)
+	다시 컴파일 중: %d / %d (%s)
+The computer ran out of memory: close other programs, or make the page file larger, and Build again.
+	메모리가 부족합니다: 다른 프로그램을 닫거나 페이지 파일을 늘린 뒤 다시 빌드하세요.
+The compiler crashed: Build again; if it keeps happening, Clear Cache and Build (it then installs the compiler again if needed).
+	컴파일러가 충돌했습니다: 다시 빌드하세요. 계속되면 캐시를 지우고 빌드하세요 (필요하면 컴파일러를 다시 설치합니다).
+A file the compiler needs is missing (a security program may have removed it): Clear Cache, then Build.
+	컴파일러에 필요한 파일이 없습니다 (보안 프로그램이 삭제했을 수 있습니다): 캐시를 지운 뒤 빌드하세요.
+It was stopped (or could not be waited for). A security program may have stopped it: allow the launcher's folder, then Build again.
+	중지되었습니다 (또는 종료를 기다릴 수 없었습니다). 보안 프로그램이 중지했을 수 있습니다: 런처 폴더를 허용한 뒤 다시 빌드하세요.
+Most likely the computer ran out of memory, or a security program stopped it: close other programs and Build again.
+	메모리가 부족했거나 보안 프로그램이 중지했을 가능성이 큽니다: 다른 프로그램을 닫고 다시 빌드하세요.
+FFmpeg: unpacked the launcher's own again (%s): it was missing or changed
+	FFmpeg: 런처에 포함된 것을 다시 풀었습니다 (%s): 없거나 바뀌어 있었습니다
+FFmpeg: the launcher's own could not be written to %s. Is the disk full, or did a security program block it? Allow that folder in it, then try again.
+	FFmpeg: 런처에 포함된 것을 %s에 쓸 수 없습니다. 디스크가 가득 찼거나 보안 프로그램이 막았나요? 거기서 그 폴더를 허용한 뒤 다시 시도하세요.
+FFmpeg: %s cannot do this (it lacks an encoder or decoder needed)
+	FFmpeg: %s(으)로는 할 수 없습니다 (필요한 인코더나 디코더가 없습니다)
+FFmpeg: using %s instead
+	FFmpeg: 대신 %s을(를) 사용합니다
+FFmpeg: none found. Install FFmpeg (Home > Requirements), then try again.
+	FFmpeg: 찾을 수 없습니다. FFmpeg를 설치한 뒤 (홈 > 요구 사항) 다시 시도하세요.
+FFmpeg: none of these could be used: %s. Install FFmpeg (Home > Requirements: Install it for me), or allow the launcher's folder in your security program, then try again.
+	FFmpeg: 다음 중 어느 것도 사용할 수 없습니다: %s. FFmpeg를 설치하거나 (홈 > 요구 사항: 자동 설치) 보안 프로그램에서 런처 폴더를 허용한 뒤 다시 시도하세요.
+FFmpeg could not be started: %s%s. If a security program (antivirus) blocked or removed it, allow that file or the launcher's folder, then try again.
+	FFmpeg를 시작할 수 없습니다: %s%s. 보안 프로그램(백신)이 막거나 삭제했다면 그 파일이나 런처 폴더를 허용한 뒤 다시 시도하세요.
+FFmpeg (%s) stopped at once (exit code %d).
+	FFmpeg(%s)가 바로 종료되었습니다 (종료 코드 %d).
+FFmpeg (%s) stopped at once under Wine (exit code %d).
+	FFmpeg(%s)가 Wine에서 바로 종료되었습니다 (종료 코드 %d).
+FFmpeg ready: %s
+	FFmpeg 준비됨: %s
+Wine cannot run FFmpeg (%s; exit code %d).
+	Wine에서 FFmpeg를 실행할 수 없습니다 (%s, 종료 코드 %d).
+Saves per Steam Account: each account's Steam Cloud saves go into its own folder (steam_<account>) in %s
+	Steam 계정별 세이브: 각 계정의 Steam 클라우드 세이브는 %s 안의 자기 폴더(steam_<계정>)로 들어갑니다
+21:9, 32:9 and 48:9: the 3D drawn across the whole width
+	21:9, 32:9, 48:9: 3D를 가로 전체에 그립니다
+21:9, 32:9 and 48:9: the 3D across the whole width; the menus, HUD and movies keep their 16:9 shape in the middle
+	21:9, 32:9, 48:9: 3D는 가로 전체, 메뉴·HUD·영상은 가운데에 16:9 그대로
+The game's folder is not set: press Browse… on the Home tab and choose the game's folder.
+	게임 폴더가 설정되지 않았습니다: 홈 탭에서 찾아보기…를 눌러 게임 폴더를 선택하세요.
+The game is not in the folder that is set: press Browse… on the Home tab and choose the game's folder.
+	설정된 폴더에 게임이 없습니다: 홈 탭에서 찾아보기…를 눌러 게임 폴더를 선택하세요.
+Built %s: install it on the iPhone / iPad with a sideloading tool (AltStore, SideStore, Sideloadly); %s says how, and where the game's files go.
+	%s 빌드 완료: 사이드로딩 도구(AltStore, SideStore, Sideloadly)로 iPhone / iPad에 설치하세요. 방법과 게임 파일 위치는 %s에 있습니다.
+iPhone XS / XR, iPad 8 and later (Default)
+	iPhone XS / XR, iPad 8 이후(기본값)
+iPhone 12, iPad Air 4 and later (A14)
+	iPhone 12, iPad Air 4 이후(A14)
+iPad Pro / Air with M1 and later
+	M1 이후의 iPad Pro / Air
+iPhone / iPad, iOS 15 or newer: an .ipa to sideload (AltStore, SideStore); needs Apple's iPhoneOS SDK
+	iPhone / iPad, iOS 15 이상: 사이드로드용 .ipa(AltStore, SideStore); Apple의 iPhoneOS SDK 필요
+Found
+	찾음
+1 .dat file in this folder.
+	이 폴더에 .dat 파일 1개.
+%d .dat files in this folder.
+	이 폴더에 .dat 파일 %d개가 있습니다.
+Needs Apple's iPhoneOS SDK (iPhoneOS<version>.sdk: from Xcode on a Mac -- xcrun --sdk iphoneos --show-sdk-path) in %s or beside the launcher.
+	Apple의 iPhoneOS SDK(iPhoneOS<version>.sdk: Mac의 Xcode에서 -- xcrun --sdk iphoneos --show-sdk-path)가 %s 또는 런처 옆에 필요합니다.
+Cannot copy %s into the app.
+	%s을(를) 앱에 복사할 수 없습니다.
+This launcher carries no MoltenVK for iOS (%s).
+	이 런처에는 iOS용 MoltenVK가 없습니다(%s).
+Cannot sign the app: %s
+	앱에 서명할 수 없습니다: %s
+Cannot write %s: %s
+	%s을(를) 쓸 수 없습니다: %s
+Quarter
+	4분의 1
+Battle effects cost about a sixteenth of the GPU time, visibly softer; for the weakest GPUs
+	전투 효과의 GPU 부담이 약 16분의 1로 줄고 눈에 띄게 부드럽게 표시. 가장 약한 GPU용
+(If %s is already on the device from an APK signed with another key -- another data folder or computer, or RecompLauncher -- Android refuses this one, and some phones only say the APK is damaged. Then uninstall the app first: the saves stay in the "%s Saves" folder on the phone, but the game files in its own folder go with it.)
+	(%s이(가) 다른 키로 서명된 APK로 이미 기기에 설치되어 있다면(다른 데이터 폴더나 컴퓨터, 또는 RecompLauncher) Android가 이 APK를 거부하며, 일부 휴대폰은 APK가 손상되었다고만 표시합니다. 이 경우 먼저 앱을 제거하세요. 세이브는 휴대폰의 "%s Saves" 폴더에 남지만, 앱 전용 폴더의 게임 파일은 함께 삭제됩니다.)
+A file could not be written (in use, or blocked by a security program): close the game if it runs, allow the launcher's folders in the antivirus, then Build again.
+	파일을 쓸 수 없습니다(사용 중이거나 보안 프로그램이 차단). 게임이 실행 중이면 종료하고, 백신 프로그램에서 런처 폴더를 허용한 뒤 다시 빌드하세요.
+A file the link needs is missing (a security program may have removed it, or an earlier build was stopped half-way): Clear Cache, then Build again.
+	링크에 필요한 파일이 없습니다(보안 프로그램이 삭제했거나 이전 빌드가 중간에 중단되었을 수 있습니다). 캐시 지우기 후 다시 빌드하세요.
+Copy Log
+	로그 복사
+Open Log
+	로그 열기
+Options Menu
+	옵션 메뉴
+Puts the whole log on the clipboard: paste it into a bug report.
+	전체 로그를 클립보드에 복사합니다. 버그 보고서에 붙여 넣으세요.
+Some functions were not found: the compiled files are from another launcher version or compiler, or are damaged. Clear Cache, then Build again; if it stays, send the whole log (Copy Log) with a bug report.
+	일부 함수를 찾을 수 없습니다. 컴파일된 파일이 다른 런처 버전이나 다른 컴파일러의 것이거나 손상되었습니다. 캐시 지우기 후 다시 빌드하세요. 계속되면 전체 로그(로그 복사)를 버그 보고서와 함께 보내 주세요.
+The APK signing key of %s is used (copied here): the APK installs over the app that folder's builds signed.
+	%s의 APK 서명 키를 사용합니다(여기로 복사함). 그 폴더의 빌드로 서명된 앱 위에 APK가 설치됩니다.
+The compiler (%s) is too old or not the one the launcher expects: Check again on the Home tab offers to install a newer one (LLVM-MinGW), or pick another with Choose clang.
+	컴파일러(%s)가 너무 오래되었거나 런처가 기대하는 것이 아닙니다. 홈 탭의 다시 확인에서 최신 버전(LLVM-MinGW) 설치를 제안하며, clang 선택으로 다른 것을 고를 수도 있습니다.
+The controller buttons that open the in-game options menu. F1 on the keyboard always opens it.
+	게임 내 옵션 메뉴를 여는 컨트롤러 버튼입니다. 키보드의 F1은 항상 메뉴를 엽니다.
+The disk is full: free some space on the drive of the data folder and of the output folder, then Build again.
+	디스크가 가득 찼습니다. 데이터 폴더와 출력 폴더가 있는 드라이브의 공간을 확보한 뒤 다시 빌드하세요.
+The linker (%s, run through Clang) could not be started%s. Is it still there, or did a security program block or remove it? Check again (Home) re-checks it.
+	링커(%s, Clang을 통해 실행)를 시작할 수 없습니다%s. 아직 있는지, 보안 프로그램이 차단하거나 삭제하지 않았는지 확인하세요. 홈의 다시 확인으로 다시 검사합니다.
+The linker ran out of memory: close other programs, then Build again.
+	링커의 메모리가 부족합니다. 다른 프로그램을 닫은 뒤 다시 빌드하세요.
+The linker stopped without a message (exit code %s). %s
+	링커가 메시지 없이 종료되었습니다(종료 코드 %s). %s
+The whole log: %s
+	전체 로그: %s
+Snapdragon 8cx Gen 3 (Surface Pro 9 5G and alike)
+	Snapdragon 8cx Gen 3 (Surface Pro 9 5G 등)
+Snapdragon X Elite / Plus (Copilot+ PCs)
+	Snapdragon X Elite / Plus (Copilot+ PC)
+Windows 11 on ARM with Vulkan drivers (Snapdragon PCs): a folder with the game's exe
+	Vulkan 드라이버가 있는 Windows 11 on ARM(Snapdragon PC): 게임 exe가 든 폴더
+Needs LLVM-MinGW (github.com/mstorsjo/llvm-mingw, the release for this computer): put its bin folder in PATH, then Check again on the Home tab.
+	LLVM-MinGW가 필요합니다(github.com/mstorsjo/llvm-mingw, 이 컴퓨터용 릴리스). bin 폴더를 PATH에 추가한 뒤 홈 탭에서 다시 확인하세요.
+Needs LLVM's linker (ld.lld) beside LLVM-MinGW's Clang: is that LLVM-MinGW whole?
+	LLVM-MinGW의 Clang 옆에 LLVM 링커(ld.lld)가 필요합니다. 그 LLVM-MinGW가 온전한가요?
+Windows ARM64 needs LLVM-MinGW (its Clang has Windows on ARM's files): installing it
+	Windows ARM64에는 LLVM-MinGW가 필요합니다(그 Clang에 Windows on ARM 파일이 있음): 설치 중
+LLVM-MinGW was installed, but its Clang has no Windows on ARM files.
+	LLVM-MinGW를 설치했지만 그 Clang에 Windows on ARM 파일이 없습니다.
+LLVM-MinGW at Build
+	빌드 시 LLVM-MinGW
+Windows on ARM needs LLVM-MinGW's Clang: the Build downloads and installs it first (once).
+	Windows on ARM에는 LLVM-MinGW의 Clang이 필요합니다. 빌드할 때 먼저 내려받아 설치합니다(한 번만).
+This launcher's APK files for %s are damaged (%s: AndroidManifest.xml is not compiled). Please report it: an APK made from them would not install.
+	이 런처의 %s용 APK 파일이 손상되었습니다(%s: AndroidManifest.xml이 컴파일되지 않음). 신고해 주세요: 이것으로 만든 APK는 설치되지 않습니다.
+Android 10 or newer, 64-bit ARM, Vulkan: an APK to install (new: not yet tried on a phone)
+	Android 10 이상, 64비트 ARM, Vulkan: 설치할 APK(신규: 아직 휴대폰에서 시험하지 않음)
+The compiler found before (%s) is no longer there: looking again.
+	이전에 찾은 컴파일러(%s)가 더 이상 없습니다: 다시 찾는 중입니다.
+Downloading LLVM-MinGW again (the launcher's own compiler, which was deleted).
+	LLVM-MinGW를 다시 다운로드하는 중입니다(삭제된 런처 전용 컴파일러).
+Game Data in App:
+	앱에 게임 데이터 포함:
+Your game folder goes into the APKs (the app and its data APKs): nothing to copy to the phone
+	게임 폴더가 APK(앱과 데이터 APK)에 들어갑니다: 휴대폰으로 복사할 필요가 없습니다
+Your game folder goes into the app: nothing to copy to the iPhone / iPad
+	게임 폴더가 앱에 들어갑니다: iPhone / iPad로 복사할 필요가 없습니다
+Off: only the program; copy the game folder to the device yourself (README.txt)
+	끄기: 프로그램만. 게임 폴더는 직접 기기에 복사합니다 (README.txt)
+Cutscenes in the App:
+	앱에 컷신 포함:
+Off: no cutscenes (a much smaller app)
+	끄기: 컷신 없음 (앱이 훨씬 작아짐)
+The converted cutscenes (Convert Movies, Home tab) go in too
+	변환된 컷신(홈 탭의 동영상 변환)도 들어갑니다
+The game's own movie files go in whole (a much bigger app)
+	게임 원본 동영상 파일이 통째로 들어갑니다 (앱이 훨씬 커짐)
+Cannot read %s back.
+	%s을(를) 다시 읽을 수 없습니다.
+%s would pass 4 GB.
+	%s이(가) 4 GB를 넘게 됩니다.
+%s: %.1f of %.1f GB
+	%s: %.1f / %.1f GB
+No APK files for Android in the data folder.
+	데이터 폴더에 Android용 APK 파일이 없습니다.
+This launcher's APK manifest cannot be read (its package and version): no data APKs.
+	이 런처의 APK 매니페스트(패키지와 버전)를 읽을 수 없습니다: 데이터 APK를 만들지 않습니다.
+No converted cutscenes (Convert Movies, Home tab) in the game folder: the app has none.
+	게임 폴더에 변환된 컷신(홈 탭의 동영상 변환)이 없습니다: 앱에 컷신이 없습니다.
+The game's files are as at the last Build: its %d data APK(s) kept.
+	게임 파일이 지난 빌드와 같습니다: 데이터 APK %d개를 그대로 둡니다.
+Writing the game's files into %d data APK(s): %.1f GB
+	게임 파일을 데이터 APK %d개에 쓰는 중: %.1f GB
+Writing the game into the APKs
+	게임을 APK에 쓰는 중
+Writing the .ipa
+	.ipa 쓰는 중
+Signing the game's files
+	게임 파일 서명 중
+The game's files go into the app: %d files, %.1f GB%s
+	게임 파일이 앱에 들어갑니다: 파일 %d개, %.1f GB%s
+(no cutscenes)
+	(컷신 없음)
+No %s in %s: is the game folder right (Home tab)?
+	%s이(가) %s에 없습니다: 게임 폴더가 맞습니까 (홈 탭)?
+Cannot read the folder %s.
+	폴더 %s을(를) 읽을 수 없습니다.
+cannot read the game's files (or stopped)
+	게임 파일을 읽을 수 없습니다 (또는 중지됨)
+cannot write _CodeSignature/CodeResources
+	_CodeSignature/CodeResources을(를) 쓸 수 없습니다
+cannot write the .ipa (or stopped)
+	.ipa를 쓸 수 없습니다 (또는 중지됨)
+Turnip Driver:
+	Turnip 드라이버:
+Mesa's Turnip for Adreno GPUs (Qualcomm, 6xx and newer) in place of the phone's own; other phones keep theirs
+	Adreno GPU(Qualcomm, 6xx 이상)에서는 휴대폰 자체 드라이버 대신 Mesa의 Turnip 사용; 다른 휴대폰은 자체 드라이버 그대로
+Off: the phone's own Vulkan driver
+	끄기: 휴대폰 자체 Vulkan 드라이버
+Handheld
+	휴대용
+Handheld and tablet screens (3:2, 1:1, 8:7, iPad): the whole screen, the view taller than at 16:9 (the HUD keeps its 16:9 shape; movies letterboxed)
+	휴대용 기기·태블릿 화면(3:2, 1:1, 8:7, iPad): 화면 전체 사용, 16:9보다 세로로 넓은 시야(HUD는 16:9 모양 유지, 동영상은 위아래 검은 띠)

@@ -1,0 +1,2539 @@
+# The launcher in zh-Hans (launcher/i18n.odin): each English text, and its translation under it after a tab.
+# Made by tools/launcher_i18n.sh merge.
+@languages zh-Hans
+Cannot make the APK's signing key (no random numbers from the system).
+	无法生成 APK 的签名密钥（系统未提供随机数）。
+Cannot make the APK's certificate.
+	无法生成 APK 的证书。
+Cannot sign the APK's certificate.
+	无法签名 APK 的证书。
+Cannot keep the APK's signing key in %s.
+	无法将 APK 的签名密钥保存到 %s。
+A new signing key for your APKs: %s (keep it: an update installs over the app only when signed by the same key)
+	你的 APK 的新签名密钥：%s（请妥善保存：只有使用同一密钥签名，更新才能覆盖安装此应用）
+Cannot sign the APK.
+	无法签名 APK。
+Cannot write %s.
+	无法写入 %s。
+This launcher carries no APK files for %s (%s).
+	此启动器未附带 %s（%s）的 APK 文件。
+Cannot read %s.
+	无法读取 %s。
+Writing the APK
+	正在写入 APK
+As AppImage
+	打包为 AppImage
+DAORecomp: the game is not at $XRC_GAME_DIR
+	DAORecomp：游戏不在 $XRC_GAME_DIR
+Copy your "Dragon Age: Origins" folder (the one with weiss_data in it) next to the AppImage, or set XRC_GAME_DIR.
+	请将“Dragon Age: Origins”文件夹（包含 weiss_data 的那个）复制到 AppImage 旁边，或设置 XRC_GAME_DIR。
+Packing the AppImage
+	正在打包 AppImage
+This launcher carries no AppImage runtime for %s.
+	此启动器未附带 %s 的 AppImage 运行时。
+not compressed: install squashfs-tools (mksquashfs) for a smaller file
+	未压缩：安装 squashfs-tools（mksquashfs）可得到更小的文件
+AppImage: %s (%.0f MB, %s)
+	AppImage：%s（%.0f MB，%s）
+Checking the game
+	正在检查游戏
+No C compiler that can build the game: install one first.
+	没有可构建游戏的 C 编译器：请先安装一个。
+Game: %s
+	游戏：%s
+Compiler: %s
+	编译器：%s
+Deleted %d old source files
+	已删除 %d 个旧源文件
+Sources: %s (%d files changed)
+	源文件：%s（%d 个文件有更改）
+This launcher carries no files for %s.
+	此启动器未附带 %s 的文件。
+FFmpeg: your own build in %s
+	FFmpeg：你自己的版本，位于 %s
+Options: %v
+	选项：%v
+Link-Time Optimization is off for this build: Clang's needs LLVM's linker (ld.lld) beside it, and there is none.
+	本次构建已关闭链接时优化：Clang 的此功能需要旁边有 LLVM 的链接器（ld.lld），但未找到。
+Compiling %d of %d files on %d cores
+	正在编译 %d / %d 个文件（%d 个核心）
+Compiling: %d of %d (%s)
+	编译中：%d / %d（%s）
+Linking
+	正在链接
+Linking failed.
+	链接失败。
+(If DAORecomp is running, close it and Build again: Windows cannot replace a running program.)
+	（如果 DAORecomp 正在运行，请关闭它并再次点击“构建”：Windows 无法替换正在运行的程序。）
+Cannot write the output in %s.
+	无法在 %s 中写入输出。
+Built %s: copy it to the %s computer with %s (it says how).
+	已构建 %s：请将它复制到 %s 电脑，方法见 %s（其中有说明）。
+Built %s: install it on the %s device; %s says how, and where the game's files go.
+	已构建 %s：请将它安装到 %s 设备；%s 说明了安装方法及游戏文件的存放位置。
+Built %s: copy the folder %s to the %s computer (its README.txt says how).
+	已构建 %s：请将文件夹 %s 复制到 %s 电脑（方法见其中的 README.txt）。
+Built
+	已构建
+Built %s
+	已构建 %s
+Cannot write %s in %s.
+	无法写入 %s（位于 %s）。
+Profile-Guided Optimization is off for this build: %s.
+	本次构建已关闭配置文件引导优化：%s。
+Profile-Guided Optimization is off for this build: no profile in the bundle.
+	本次构建已关闭配置文件引导优化：包中没有配置文件。
+Profile-Guided Optimization is off for this build: this Clang cannot read the profile (an older version?).
+	本次构建已关闭配置文件引导优化：此 Clang 无法读取配置文件（版本较旧？）。
+Profile-Guided Optimization: %s
+	配置文件引导优化：%s
+Could not read the data folder %s: %v
+	无法读取数据文件夹 %s：%v
+Clearing the data folder: %s
+	正在清理数据文件夹：%s
+Could not delete %s: %v
+	无法删除 %s：%v
+Any ARM64 CPU (Default)
+	任意 ARM64 CPU（默认）
+Raspberry Pi 4 (Cortex-A72)
+	Raspberry Pi 4（Cortex-A72）
+Raspberry Pi 5 (Cortex-A76)
+	Raspberry Pi 5（Cortex-A76）
+Apple M1 / M2 (Asahi Linux)
+	Apple M1 / M2（Asahi Linux）
+Ampere / Graviton 2 servers
+	Ampere / Graviton 2 服务器
+64-bit ARM Linux (glibc 2.34 or newer: Debian 12, Ubuntu 22.04, Raspberry Pi OS 12 and later)
+	64 位 ARM Linux（glibc 2.34 或更高版本：Debian 12、Ubuntu 22.04、Raspberry Pi OS 12 及更高版本）
+Any ARM64 phone (Default)
+	任意 ARM64 手机（默认）
+2019 and later flagships (Cortex-A76)
+	2019 年及之后的旗舰机（Cortex-A76）
+2021 and later flagships (Cortex-X1)
+	2021 年及之后的旗舰机（Cortex-X1）
+Android 10 or newer, 64-bit ARM, Vulkan: an APK to install (no cutscenes yet)
+	Android 10 或更高版本、64 位 ARM、Vulkan：可安装的 APK（暂不支持过场动画）
+Needs Clang (GCC compiles only for its own computer): install Clang, then Check again on the Home tab.
+	需要 Clang（GCC 只能为其所在的电脑编译）：请安装 Clang，然后在“主页”选项卡点击“重新检查”。
+Needs LLVM's linker (ld.lld.exe) beside Clang: LLVM-MinGW and MSYS2's Clang have it.
+	需要 Clang 旁边有 LLVM 的链接器（ld.lld.exe）：LLVM-MinGW 和 MSYS2 的 Clang 都带有。
+Needs LLVM's linker, lld (e.g. sudo apt install lld).
+	需要 LLVM 的链接器 lld（例如 sudo apt install lld）。
+Target: %s, CPU %s
+	目标：%s，CPU %s
+Linker: %s
+	链接器：%s
+Builds the game for another kind of computer, with the Options tab's options. It runs there, not here.
+	使用“选项”选项卡中的选项，为另一种电脑构建游戏。游戏将在那台电脑上运行，而不是这台。
+Target:
+	目标：
+Runs on every 64-bit ARM phone
+	可在所有 64 位 ARM 手机上运行
+Runs on every ARM64 CPU
+	可在所有 ARM64 CPU 上运行
+Faster there, but only that CPU and newer ones
+	在该 CPU 上更快，但仅限该 CPU 及更新的 CPU
+Settings:
+	设置：
+Use Android Preset
+	使用 Android 预设
+Sets the Options tab for a phone: 960x540, 60 fps, 512 shadows, anti-aliasing off, half-resolution effects, 4 GB memory, -O1, 2 pipeline threads. Builds for this computer use them too.
+	将“选项”选项卡设为适合手机：960x540、60 fps、512 阴影、关闭抗锯齿、半分辨率特效、4 GB 内存、-O1、2 个管线线程。为这台电脑构建时也会使用这些设置。
+Sets the Options tab: 960x540, 60 fps, light graphics
+	设置“选项”选项卡：960x540、60 fps、轻量画面
+Compiler:
+	编译器：
+Looking for compilers…
+	正在查找编译器…
+No Clang found
+	未找到 Clang
+Linker:
+	链接器：
+No lld found
+	未找到 lld
+Output:
+	输出：
+Not built yet
+	尚未构建
+Build for %s
+	为 %s 构建
+Wait for the current task to finish.
+	请等待当前任务完成。
+Needs the game (its exe is read for the build): choose its folder on the Home tab.
+	需要游戏（构建时会读取其 exe）：请在“主页”选项卡选择其文件夹。
+Builds the game for %s into %s.
+	为 %s 构建游戏，输出到 %s。
+Cancel
+	取消
+Clang (Best)
+	Clang（最佳）
+Choose clang
+	选择 clang
+cannot write in the launcher's folder
+	无法写入启动器所在的文件夹
+it does not start
+	无法启动
+not found
+	未找到
+No such file
+	没有此文件
+the C library's headers (pthread.h) are missing -- SteamOS removes them; Install it for me puts them back
+	缺少 C 库的头文件（pthread.h）-- SteamOS 会删除它们；“帮我安装”可将其补回
+the C library's headers (pthread.h) are missing: install glibc's development files (Install it for me)
+	缺少 C 库的头文件（pthread.h）：请安装 glibc 的开发文件（帮我安装）
+it cannot build the game (%s)
+	无法构建游戏（%s）
+the programs it makes do not run here (%s)
+	它生成的程序无法在此运行（%s）
+the programs it makes do not run here
+	它生成的程序无法在此运行
+C compiler
+	C 编译器
+builds the game from the bundled sources
+	用附带的源代码构建游戏
+Visual C++ (cl) is installed, but it cannot build the game yet (it needs clang)
+	已安装 Visual C++（cl），但目前还无法构建游戏（需要 clang）
+none found
+	未找到
+Install LLVM-MinGW (winget)
+	安装 LLVM-MinGW（winget）
+Install Apple's command line tools
+	安装 Apple 的命令行工具
+Install Clang and the C headers (%s)
+	安装 Clang 和 C 头文件（%s）
+Install Clang (%s)
+	安装 Clang（%s）
+Links
+	相关链接
+converts the movies (the game plays them without it)
+	转换视频（没有它游戏也能播放视频）
+included with the launcher
+	已随启动器附带
+included with the launcher (the Windows FFmpeg: Convert Movies runs it through Wine)
+	已随启动器附带（Windows 版 FFmpeg：“转换视频”会通过 Wine 运行它）
+Install FFmpeg (winget)
+	安装 FFmpeg（winget）
+Install FFmpeg (Homebrew)
+	安装 FFmpeg（Homebrew）
+Install Homebrew (brew.sh) first, then FFmpeg
+	请先安装 Homebrew（brew.sh），再安装 FFmpeg
+Install FFmpeg (%s)
+	安装 FFmpeg（%s）
+Looking for C compilers
+	正在查找 C 编译器
+Looking for FFmpeg
+	正在查找 FFmpeg
+Looking for Wine
+	正在查找 Wine
+Checked what is installed
+	已检查安装项
+The install ended with code %d.
+	安装结束，退出代码 %d。
+Finish the installer Apple opened, then press Check again.
+	请完成 Apple 打开的安装程序，然后点击“重新检查”。
+Choose clang…
+	选择 clang…
+Choose clang.exe (e.g. LLVM-MinGW's bin\clang.exe)
+	选择 clang.exe（例如 LLVM-MinGW 的 bin\clang.exe）
+Checking
+	检查中
+runs the movie converter (a Windows program) for Convert Movies
+	为“转换视频”运行视频转换器（一个 Windows 程序）
+not found (only Convert Movies needs it)
+	未找到（只有“转换视频”需要它）
+Install Wine (Homebrew)
+	安装 Wine（Homebrew）
+Install Homebrew (brew.sh) first, then Wine
+	请先安装 Homebrew（brew.sh），再安装 Wine
+not found: install Proton in Steam (only Convert Movies needs it)
+	未找到：请在 Steam 中安装 Proton（只有“转换视频”需要它）
+In Steam: Library > search Proton > install one, then Check again
+	在 Steam 中：库 > 搜索 Proton > 安装一个，然后点击“重新检查”
+Install Wine (%s)
+	安装 Wine（%s）
+English
+	英语
+Japanese
+	日语
+French
+	法语
+German
+	德语
+Italian
+	意大利语
+Spanish
+	西班牙语
+Korean
+	韩语
+Traditional Chinese
+	繁体中文
+These can be changed once the current task has finished.
+	当前任务完成后即可更改这些设置。
+These apply the next time the game starts; no Build needed.
+	这些设置将在下次启动游戏时生效；无需“构建”。
+Language
+	语言
+Voice:
+	语音：
+The spoken language, cutscenes included
+	语音的语言，包括过场动画
+Subtitles & UI:
+	字幕与界面：
+The language of subtitles, menus and all other text
+	字幕、菜单及所有其他文字的语言
+Cutscenes
+	过场动画
+Cutscene Colors:
+	过场动画色彩：
+Corrected
+	已校正
+Original
+	原始
+As the PC release shows them: dark scenes crushed to black, bright ones blown out
+	与 PC 版的显示相同：暗场景被压成全黑，亮场景过曝
+The cutscenes' full color range, as encoded: detail kept in dark and bright scenes
+	过场动画编码时的完整色彩范围：保留暗部和亮部细节
+Brightness:
+	亮度：
+Cutscene brightness (a gain: black stays black)
+	过场动画亮度（增益：黑色仍为黑色）
+Contrast:
+	对比度：
+Cutscene contrast, about mid-gray
+	过场动画对比度，以中灰为基准
+Saturation:
+	饱和度：
+Cutscene color strength (0%: black and white)
+	过场动画色彩强度（0%：黑白）
+Reset
+	重置
+Save Folders
+	存档文件夹
+Not found
+	未找到
+1 .dat file
+	1 个 .dat 文件
+Remove
+	移除
+No folders added
+	未添加文件夹
+Add Folder…
+	添加文件夹…
+Folders with save files (.dat) for the game to take in, besides Steam's; the newest copy of each save wins
+	除了 Steam 的存档外，游戏也会读取这些包含存档（.dat）的文件夹；每个存档以最新的副本为准
+HD Textures
+	高清纹理
+FF XIII HD Project:
+	FF XIII HD Project：
+Import ZIP Again…
+	重新导入 ZIP…
+Import ZIP…
+	导入 ZIP…
+Get
+	获取
+Get downloads the mod's ZIP (Nexus Mods); Import ZIP… puts its textures beside the game's (about 25 GB free needed while it runs)
+	“获取”会下载此模组的 ZIP（Nexus Mods）；“导入 ZIP…”会将其纹理放在游戏纹理旁边（运行期间需要约 25 GB 可用空间）
+Importing: %s
+	正在导入：%s
+Imported from %s (%s voices); the game's own files are unchanged
+	已从 %s 导入（%s 语音）；游戏自身的文件未更改
+HD Fonts & GUI:
+	HD Fonts & GUI：
+Import Archive Again…
+	重新导入压缩包…
+Import Archive…
+	导入压缩包…
+Get downloads the mod (Nexus Mods: the standalone version); Import Archive… unpacks its textures (about 3.5 GB) beside the game's
+	“获取”会下载此模组（Nexus Mods：独立版本）；“导入压缩包…”会将其纹理（约 3.5 GB）解压到游戏纹理旁边
+Imported from %s (%s files): sharper fonts, menus and maps
+	已从 %s 导入（%s 个文件）：更清晰的字体、菜单和地图
+HD Textures:
+	高清纹理：
+Import an HD mod first
+	请先导入高清模组
+the HD Project's and the HD Fonts & GUI textures
+	HD Project 与 HD Fonts & GUI 的纹理
+the HD Project's textures
+	HD Project 的纹理
+the HD Fonts & GUI textures
+	HD Fonts & GUI 的纹理
+The game uses %s
+	游戏使用 %s
+The game's own textures
+	游戏自身的纹理
+The game's original archives were discarded: the HD textures are always used
+	游戏的原始压缩包已丢弃：始终使用高清纹理
+Imported for %s voices: with these voices the game's own textures are used (Import again)
+	已为 %s 语音导入：使用这些语音时，游戏会使用自身的纹理（请重新导入）
+Old Assets:
+	旧资源：
+Discard Old Assets
+	丢弃旧资源
+After an import: deletes the mod's ZIP and the game's archives the HD copies replace
+	导入之后：删除模组的 ZIP，以及被高清副本替换的游戏压缩包
+Discarded (Steam's Verify integrity of game files restores them)
+	已丢弃（Steam 的“验证游戏文件的完整性”可将其恢复）
+Frees about %.1f GB (the mod's ZIP and the game's replaced archives)
+	可释放约 %.1f GB（模组的 ZIP 和游戏被替换的压缩包）
+Choose a folder with save files (.dat)
+	选择包含存档（.dat）的文件夹
+Choose an HD mod's archive (the HD Project's .zip, HD Fonts and GUI's .rar)
+	选择高清模组的压缩包（HD Project 的 .zip、HD Fonts and GUI 的 .rar）
+Choose the Dragon Age: Origins folder
+	选择 Dragon Age: Origins 文件夹
+Mod archives (.zip, .rar)
+	模组压缩包（.zip、.rar）
+` : `choose folder with prompt 
+	` : `choose folder with prompt
+*.zip *.ZIP *.rar *.RAR|Mod archives
+	*.zip *.ZIP *.rar *.RAR|模组压缩包
+Up
+	上一级
+Home
+	主页
+(no folders or ZIP files here)
+	（此处没有文件夹或 ZIP 文件）
+(no folders here)
+	（此处没有文件夹）
+Click the FF XIII HD Project's ZIP file to import it.
+	点击 FF XIII HD Project 的 ZIP 文件以导入。
+Dragon Age: Origins is in this folder.
+	Dragon Age: Origins 位于此文件夹。
+Open the folder Dragon Age: Origins is installed in (the one with weiss_data).
+	请打开安装 Dragon Age: Origins 的文件夹（包含 weiss_data 的那个）。
+No .dat files in this folder (only its own files are looked at, not its subfolders').
+	此文件夹中没有 .dat 文件（只查看此文件夹自身的文件，不含子文件夹）。
+Choose this folder
+	选择此文件夹
+the launcher's sources are damaged (no dispatch table)
+	启动器的源代码已损坏（没有分派表）
+the launcher's sources are damaged (no exe check)
+	启动器的源代码已损坏（没有 exe 校验）
+it cannot be read
+	无法读取
+it is not a Windows program
+	不是 Windows 程序
+it is another regional edition of the game (Steam depot %s; this launcher's code is from the North America / Europe edition, depot 292122): it is not supported yet, and re-installing gets the same one
+	这是游戏的另一个地区版本（Steam depot %s；此启动器的代码来自北美 / 欧洲版，depot 292122）：目前尚不支持，重新安装也会得到相同的版本
+Steam's DRM wrapper removed
+	已移除 Steam 的 DRM 外壳
+a modified copy of the game (%s)
+	游戏的修改版本（%s）
+a different version of the game or a modified copy
+	游戏的其他版本或修改版本
+Cannot run %s.
+	无法运行 %s。
+Cannot copy %s to %s (is there room?).
+	无法将 %s 复制到 %s（空间是否足够？）。
+Choose the Dragon Age: Origins folder first (Home).
+	请先选择 Dragon Age: Origins 文件夹（主页）。
+The game's original archives were discarded (Discard Old Assets): an import needs them. Have Steam restore them (Properties > Installed Files > Verify integrity of game files), then Import again.
+	游戏的原始压缩包已被丢弃（丢弃旧资源）：导入需要它们。请让 Steam 恢复它们（属性 > 已安装文件 > 验证游戏文件的完整性），然后重新导入。
+Checking the ZIP
+	正在检查 ZIP
+Cannot open %s.
+	无法打开 %s。
+The game has no weiss_data/sys/%s%s.win32.bin (%s voices).
+	游戏中没有 weiss_data/sys/%s%s.win32.bin（%s 语音）。
+The mod's tools are Windows programs: install Wine (Home tab: Check) and Import again.
+	此模组的工具是 Windows 程序：请安装 Wine（“主页”选项卡：检查），然后重新导入。
+Setting up Wine (the first time: about a minute)
+	正在设置 Wine（首次约需一分钟）
+Wine could not set up its folder (%s).
+	Wine 无法设置其文件夹（%s）。
+Cannot make %s.
+	无法创建 %s。
+Importing %s (%d textures) for %s voices into %s
+	正在导入 %s（%d 个纹理），用于 %s 语音，导入到 %s
+This takes a while and needs about 25 GB free while it runs (about 8 GB stay). The game's own files are not changed.
+	这需要一段时间，运行期间需要约 25 GB 可用空间（完成后约占用 8 GB）。游戏自身的文件不会更改。
+FF XIII HD Project import: %s -> %s (region %s)
+	FF XIII HD Project 导入：%s -> %s（地区 %s）
+Unpacking the ZIP: %d of about %d files
+	正在解压 ZIP：%d / 约 %d 个文件
+Cannot unpack %s from the ZIP (is there room?).
+	无法从 ZIP 解压 %s（空间是否足够？）。
+The mod's ff13tool.exe does not run here.
+	此模组的 ff13tool.exe 无法在此运行。
+Wine needs its 32-bit support for it (see the Home tab's Wine line).
+	Wine 需要 32 位支持才能运行它（请参阅“主页”选项卡中的 Wine 一行）。
+Copying the game's archives
+	正在复制游戏的压缩包
+Unpacking white_img%s
+	正在解压 white_img%s
+Unpacking zone %s
+	正在解压区域 %s
+zone %s: no %s / %s
+	区域 %s：没有 %s / %s
+Unpacking white_scr%s
+	正在解压 white_scr%s
+ff13tool did not unpack white_scr (see the import log).
+	ff13tool 未能解压 white_scr（请参阅导入日志）。
+Log: %s
+	日志：%s
+The main characters' models are not the original ones (another mod's?): they are left as they are.
+	主要角色的模型不是原始模型（来自其他模组？）：将保持原样。
+Putting in the HD textures: %d of %d (%s %s)
+	正在放入高清纹理：%d / %d（%s %s）
+Packing white_scr%s again
+	正在重新打包 white_scr%s
+ff13tool could not pack white_scr again (see the import log).
+	ff13tool 无法重新打包 white_scr（请参阅导入日志）。
+No texture could be put in (see the import log): nothing was changed.
+	未能放入任何纹理（请参阅导入日志）：未做任何更改。
+Finishing
+	正在完成
+Could not keep the HD Fonts and GUI textures: import that mod's archive again.
+	无法保留 HD Fonts and GUI 纹理：请重新导入该模组的压缩包。
+Cannot move the new archives to %s.
+	无法将新的压缩包移动到 %s。
+HD Textures imported: %d zones and %d models, in %s. HD Textures is On.
+	已导入高清纹理：%d 个区域和 %d 个模型，位于 %s。“高清纹理”已开启。
+Imported
+	已导入
+There is no finished HD Textures import.
+	没有已完成的高清纹理导入。
+Cannot write in %s.
+	无法在 %s 中写入。
+Deleting %s
+	正在删除 %s
+Could not delete %s.
+	无法删除 %s。
+Discarded %d of the game's original archives%s: %.1f GB freed. HD Textures stays On; Steam's Verify integrity of game files brings the originals back.
+	已丢弃游戏的 %d 个原始压缩包%s：释放了 %.1f GB。“高清纹理”保持开启；Steam 的“验证游戏文件的完整性”可恢复原始文件。
+Discard the old assets?
+	要丢弃旧资源吗？
+, and the mod's ZIP (%s)
+	，以及模组的 ZIP（%s）
+Discard
+	丢弃
+Keep them
+	保留
+Checking %s
+	正在检查 %s
+Importing %s (%d files, %.1f GB) into %s
+	正在导入 %s（%d 个文件，%.1f GB）到 %s
+Unpacking: %d of %d files
+	正在解压：%d / %d 个文件
+Cannot unpack %s (%s).
+	无法解压 %s（%s）。
+Cannot write %s (is there room?).
+	无法写入 %s（空间是否足够？）。
+Cannot move the textures to %s.
+	无法将纹理移动到 %s。
+HD Fonts and GUI imported: %d files in %s. HD Textures is On.
+	已导入 HD Fonts and GUI：%d 个文件，位于 %s。“高清纹理”已开启。
+Could not make %s: start the game with Run.
+	无法创建 %s：请用“运行”启动游戏。
+no game built yet
+	尚未构建游戏
+Could not write %s: start the game with Run.
+	无法写入 %s：请用“运行”启动游戏。
+The game is in Applications too (%s): start it from there, Launchpad or Spotlight, without the launcher.
+	游戏也在“应用程序”中（%s）：可从那里、Launchpad 或 Spotlight 启动，无需启动器。
+Looking for Dragon Age: Origins
+	正在查找 Dragon Age: Origins
+not found: choose its folder
+	未找到：请选择其文件夹
+that folder has no weiss_data/prog/win/bin/DAOrigins.exe
+	该文件夹中没有 weiss_data/prog/win/bin/DAOrigins.exe
+Game: %s (%s)
+	游戏：%s（%s）
+Rebuild
+	重新构建
+DAORecomp: its bundled sources are missing or damaged
+	DAORecomp：附带的源代码缺失或已损坏
+Build
+	构建
+Cross-Compile
+	交叉编译
+game ok %v, %d cutscenes to convert, %d discardable (%.1f GB), %d kept
+	游戏正常 %v，%d 个过场动画待转换，%d 个可丢弃（%.1f GB），%d 个保留
+compiler: %s (%s)%s
+	编译器：%s（%s）%s
+options: %v
+	选项：%v
+DAORecomp: could not open a window: %s
+	DAORecomp：无法打开窗口：%s
+DAORecomp: could not open a window
+	DAORecomp：无法打开窗口
+Options
+	选项
+Features & Mods
+	功能与模组
+Running…
+	运行中…
+Run
+	运行
+Could not start %s.
+	无法启动 %s。
+The game is running.
+	游戏正在运行。
+Starts %s.
+	启动 %s。
+Rebuild to Run
+	重新构建以运行
+The game here was built by another version of this launcher: its cache is cleared and the game built again, so this version's fixes are in it.
+	此处的游戏是由其他版本的启动器构建的：将清除其缓存并重新构建游戏，以包含此版本的修复。
+Discard Movies
+	丢弃视频
+Convert Movies
+	转换视频
+Clear Cache
+	清除缓存
+Close the game first: it cannot be rebuilt while it runs.
+	请先关闭游戏：游戏运行时无法重新构建。
+Needs the game: choose its folder.
+	需要游戏：请选择其文件夹。
+Needs a C compiler.
+	需要 C 编译器。
+Builds the game with the options of the Options tab.
+	使用“选项”选项卡中的选项构建游戏。
+Needs the game.
+	需要游戏。
+Every movie is converted.
+	所有视频均已转换。
+Converts the %d cutscenes that have no MP4 yet (it can be cancelled and continued later).
+	转换尚无 MP4 的 %d 个过场动画（可取消，之后再继续）。
+Close the game first.
+	请先关闭游戏。
+Deletes what earlier Builds left in the data folder (unpacked sources, compiled objects, tools), so the next Build starts over and compiles everything. Saves and settings stay.
+	删除之前构建留在数据文件夹中的内容（解压的源代码、编译后的目标文件、工具），让下次“构建”从头编译所有内容。存档和设置会保留。
+Nothing to discard: no Bink movie has its MP4 yet.
+	没有可丢弃的内容：尚无任何 Bink 视频有对应的 MP4。
+Frees %.1f GB: the Bink movies that have their MP4.
+	可释放 %.1f GB：已有 MP4 的 Bink 视频。
+Browse…
+	浏览…
+Game folder
+	游戏文件夹
+The North America / Europe edition of the game.
+	游戏的北美 / 欧洲版。
+The Asian edition of the game: Space confirms in menus (Enter does not), and it has Japanese voices only.
+	游戏的亚洲版：在菜单中用 Space 确认（Enter 无效），且只有日语语音。
+Requirements
+	需求
+Check again
+	重新检查
+Activity
+	活动
+The options can be changed once the current task has finished.
+	当前任务完成后即可更改选项。
+Most apply at the next Build; Graphics and Memory the next time the game starts.
+	大多数选项在下次“构建”时生效；“图形”和“内存”在下次启动游戏时生效。
+Display
+	显示
+Aspect Ratio:
+	宽高比：
+16:10: the whole screen, the view taller than at 16:9 (movies keep thin bars)
+	16:10：全屏，画面比 16:9 时更高（视频保留细黑边）
+21:9 and 32:9: the 3D drawn across the whole width
+	21:9 和 32:9：3D 画面横跨整个宽度
+The game's own shape
+	游戏原本的比例
+Resolution:
+	分辨率：
+Ultrawide: in the game, F5 / F6 widen / narrow the field of view, F7 resets it; no Build needed
+	超宽屏：在游戏中，F5 / F6 加宽 / 缩窄视野，F7 重置；无需“构建”
+What the game renders at; the window can be resized; no Build needed
+	游戏的渲染分辨率；窗口可调整大小；无需“构建”
+Lower is faster on the GPU, less sharp; the window can be resized; no Build needed
+	较低：GPU 负担更轻，但不够清晰；窗口可调整大小；无需“构建”
+Higher costs GPU time; the window can be resized; no Build needed
+	较高：占用更多 GPU 时间；窗口可调整大小；无需“构建”
+Window Scaling:
+	窗口缩放：
+Fit (Default)
+	适应（默认）
+Stretch
+	拉伸
+Fills the window; the picture is squeezed if the window is another shape
+	填满窗口；若窗口比例不同，画面会被挤压
+Keeps the picture's shape: black bars in a window of another shape
+	保持画面比例：窗口比例不同时会有黑边
+Graphics Driver:
+	图形驱动：
+The port's Vulkan renderer
+	移植版的 Vulkan 渲染器
+Graphics
+	图形
+Graphics:
+	图形：
+No shadows, no anti-aliasing: the fastest
+	无阴影、无抗锯齿：最快
+Low-resolution shadows, 2x FXAA
+	低分辨率阴影、2x FXAA
+The game's shadows, 4x FXAA
+	游戏原本的阴影、4x FXAA
+The sharpest shadows, 8x FXAA: costly on the GPU
+	最清晰的阴影、8x FXAA：GPU 负担大
+Shadows and anti-aliasing as set below
+	阴影和抗锯齿按下方设置
+Shadow Resolution:
+	阴影分辨率：
+Off (No Shadows)
+	关闭（无阴影）
+1024 x 1024 (Default)
+	1024 x 1024（默认）
+Sharper shadows cost GPU time; Off is the fastest
+	阴影越清晰越占用 GPU 时间；“关闭”最快
+Anti-alias Method:
+	抗锯齿方式：
+FXAA (Default)
+	FXAA（默认）
+A cheap filter on the 3D image (not the HUD)
+	作用于 3D 画面的低开销滤镜（不含 HUD）
+Multisampling: costly on integrated GPUs
+	多重采样：在集成显卡上负担大
+Anti-alias Quality:
+	抗锯齿质量：
+1x (Off)
+	1x（关闭）
+4x (Default)
+	4x（默认）
+FXAA strength: higher smooths longer edges
+	FXAA 强度：越高可平滑越长的边缘
+Samples per pixel (up to what the GPU has)
+	每像素采样数（最高为 GPU 支持的数量）
+Effects Resolution:
+	特效分辨率：
+Half (Default)
+	一半（默认）
+Full
+	完整
+Effects as sharp as the rest; costly in battle on integrated GPUs
+	特效与其他画面一样清晰；在集成显卡上战斗时负担大
+Battle effects cost a quarter of the GPU time, a little softer; no Build needed
+	战斗特效只需四分之一的 GPU 时间，略为柔和；无需“构建”
+Anisotropic Filtering:
+	各向异性过滤：
+16x: ground and walls stay sharp at a distance; no Build needed
+	16x：地面和墙壁在远处仍保持清晰；无需“构建”
+The game's own texture filtering (blurrier at a distance); no Build needed
+	游戏原本的纹理过滤（远处较模糊）；无需“构建”
+Audio & Controls
+	音频与控制
+Audio:
+	音频：
+Music, sound and voices
+	音乐、音效和语音
+No audio work at all (play your own music)
+	完全不处理音频（可播放你自己的音乐）
+Gamepad Scanning:
+	手柄扫描：
+Every 2 seconds (Default)
+	每 2 秒（默认）
+Once
+	一次
+Only the controllers there at the start (plug one in: restart the game)
+	仅识别启动时已连接的手柄（要接入新手柄：需重启游戏）
+A controller plugged in while playing is found within 2 seconds
+	游戏中接入的手柄会在 2 秒内被识别
+Cutscene Files:
+	过场动画文件：
+None found
+	未找到
+No cutscene files: re-install the game fresh from Steam for cutscenes to work
+	没有过场动画文件：请从 Steam 全新重新安装游戏，过场动画才能正常工作
+The game's own Bink 2 videos, no conversion; no Build needed
+	游戏原本的 Bink 2 视频，无需转换；无需“构建”
+The MP4s Convert Movies made; no Build needed
+	由“转换视频”生成的 MP4；无需“构建”
+Cutscenes:
+	过场动画：
+Play
+	播放
+Play if converted
+	已转换才播放
+Auto-skip
+	自动跳过
+No cutscene files to play
+	没有可播放的过场动画文件
+Hover for how cutscenes work
+	将鼠标悬停在此处，了解过场动画的工作方式
+Steam Integration:
+	Steam 集成：
+No achievements or cloud saves; Steam does not show the game as running
+	无成就和云存档；Steam 不会显示游戏正在运行
+Steam Cloud Saves:
+	Steam 云存档：
+Needs Steam Integration
+	需要 Steam 集成
+The saves stay on this computer only; no Build needed
+	存档只保留在这台电脑上；无需“构建”
+Saves synced with your Steam Cloud (the original game's too) while Steam runs; no Build needed
+	Steam 运行时与你的 Steam 云同步存档（包括原版游戏的存档）；无需“构建”
+Performance
+	性能
+Pipeline Build Threads:
+	管线构建线程：
+Threads preparing new graphics effects in the background; no Build needed
+	在后台准备新图形效果的线程；无需“构建”
+Memory:
+	内存：
+4GB (Recommended)
+	4GB（推荐）
+The 2 GB the original exe gets; no Build needed
+	原始 exe 可用的 2 GB；无需“构建”
+The address space a 4 GB-patched exe gets; no Build needed
+	打过 4 GB 补丁的 exe 可用的地址空间；无需“构建”
+No C compiler found
+	未找到 C 编译器
+Where to get one
+	获取方式
+Optimization Level:
+	优化级别：
+Higher: a slower build, a faster game
+	越高：构建越慢，游戏越快
+Profile-Guided Optimization:
+	配置文件引导优化：
+Off: the game built without the profile
+	关闭：不使用配置文件构建游戏
+On: optimized for how the game runs (a faster game)
+	开启：针对游戏的运行方式优化（游戏更快）
+Link-Time Optimization:
+	链接时优化：
+Off: a faster Build
+	关闭：“构建”更快
+On: optimizes across files (a much slower Build)
+	开启：跨文件优化（“构建”慢很多）
+Needs LLVM's linker (lld) beside Clang: not found
+	需要 Clang 旁边有 LLVM 的链接器（lld）：未找到
+Experimental Optimizations:
+	实验性优化：
+On: less-tested speed-ups that may break things
+	开启：测试较少、可能导致问题的加速
+Off: only the tested ones
+	关闭：仅使用已测试的优化
+Debug & Profile Tools:
+	调试与性能分析工具：
+Logs, tracing, the profiler and an FPS counter (console window)
+	日志、跟踪、性能分析器和 FPS 计数器（控制台窗口）
+Off: no console window, nothing printed
+	关闭：无控制台窗口，不输出任何内容
+As AppImage:
+	打包为 AppImage：
+On: Build makes one file, DAORecomp-<CPU>.AppImage, with the game and its settings inside, instead of the program and its .cfg. Off: the program, as before.
+	开启：“构建”会生成单个文件 DAORecomp-<CPU>.AppImage，内含游戏及其设置，而不是程序及其 .cfg。关闭：与以前相同，生成程序。
+Discard the old movies?
+	要丢弃旧视频吗？
+The launcher was updated
+	启动器已更新
+Clear Cache and Build
+	清除缓存并构建
+Later
+	稍后
+A C compiler is needed
+	需要 C 编译器
+The launcher builds the game on your computer, and that needs a C compiler: Clang (the best: a faster game) or GCC. None was found. Install one, then press Check again.
+	启动器会在你的电脑上构建游戏，因此需要 C 编译器：Clang（最佳：游戏更快）或 GCC。目前未找到。请安装一个，然后点击“重新检查”。
+The launcher builds the game on your computer, and that needs Clang (the game is built with Clang only: GCC is not used). None was found. Install one, then press Check again -- or, if it is installed but not found, Choose it.
+	启动器会在你的电脑上构建游戏，因此需要 Clang（游戏只用 Clang 构建，不使用 GCC）。目前未找到。请安装一个，然后点击“重新检查”-- 如果已安装但未找到，请点击“选择”。
+MSYS2 (its clang64 Clang)
+	MSYS2（其 clang64 Clang）
+Tried: %s
+	已尝试：%s
+Install it for me
+	帮我安装
+Choose clang.exe…
+	选择 clang.exe…
+Close
+	关闭
+Achievements and cloud saves while Steam runs (start it first); no Build needed
+	Steam 运行时提供成就和云存档（请先启动 Steam）；无需“构建”
+Achievements and the overlay (Shift+Tab) while Steam runs; no Build needed
+	Steam 运行时提供成就和游戏内覆盖界面（Shift+Tab）；无需“构建”
+Every movie already has its MP4s.
+	所有视频都已有 MP4。
+Nothing to convert
+	没有需要转换的内容
+Converting through %s
+	正在通过 %s 转换
+Converting %d cutscenes (all of them: about 7 hours of video, English and Japanese; it can be cancelled and continued later)
+	正在转换 %d 个过场动画（全部：约 7 小时的视频，含英语和日语；可取消，之后再继续）
+Converting: 0 of %d
+	转换中：0 / %d
+Converting with %s threads
+	正在以 %s 个线程转换
+Converting %s: cutscene %d of %d
+	正在转换 %s：过场动画 %d / %d
+frame 
+	frame
+Converting %s: cutscene %d of %d, frame %d of %d
+	正在转换 %s：过场动画 %d / %d，帧 %d / %d
+The converter failed.
+	转换器失败。
+Converted %d cutscenes
+	已转换 %d 个过场动画
+Kept %s: %d of its %d cutscenes have no MP4 yet
+	已保留 %s：其中 %d 个（共 %d 个）过场动画尚无 MP4
+Discarding %s
+	正在丢弃 %s
+Could not write %s.heads: %s kept
+	无法写入 %s.heads：已保留 %s
+Could not cut down %s: %v
+	无法裁减 %s：%v
+Discarded %d old movies: %.1f GB freed%s
+	已丢弃 %d 个旧视频：释放了 %.1f GB%s
+0 (Fastest)
+	0（最快）
+1 (Recommended)
+	1（推荐）
+3 (Slowest)
+	3（最慢）
+Needs Clang (GCC cannot read the profile)
+	需要 Clang（GCC 无法读取配置文件）
+Ultrawide
+	超宽屏
+Ultrafast (Worst Quality)
+	极速（最差画质）
+Fast
+	快速
+Fancy (Default)
+	精美（默认）
+Ultrafancy
+	极致精美
+Custom
+	自定义
+Cancelled.
+	已取消。
+Could not start %s
+	无法启动 %s
+On
+	开启
+Off
+	关闭
+Setting up Wine's folder for the converter (only the first time)
+	正在为转换器设置 Wine 的文件夹（仅首次）
+Wine could not set up its folder (%s; code %d).
+	Wine 无法设置其文件夹（%s；退出代码 %d）。
+Wine cannot run the converter, a 32-bit Windows program.
+	Wine 无法运行转换器（一个 32 位 Windows 程序）。
+Use a Wine that runs 32-bit programs (Wine 9 or later, e.g. Homebrew's wine-stable); on an Apple silicon Mac it also needs Rosetta 2 (softwareupdate --install-rosetta).
+	请使用可运行 32 位程序的 Wine（Wine 9 或更高版本，例如 Homebrew 的 wine-stable）；在 Apple 芯片的 Mac 上还需要 Rosetta 2（softwareupdate --install-rosetta）。
+This is a Proton's Wine (found in Steam). Install another Proton in Steam (Library > search Proton; e.g. Proton 9.0 or Proton - Experimental) and Check again, or install Wine itself.
+	这是 Proton 自带的 Wine（在 Steam 中找到）。请在 Steam 中安装另一个 Proton（库 > 搜索 Proton；例如 Proton 9.0 或 Proton - Experimental），然后点击“重新检查”，或直接安装 Wine。
+Install Wine's 32-bit support: Debian / Ubuntu wine32 (sudo dpkg --add-architecture i386; sudo apt install wine32:i386), Fedora wine (it brings it), Arch wine.
+	请安装 Wine 的 32 位支持：Debian / Ubuntu 用 wine32（sudo dpkg --add-architecture i386; sudo apt install wine32:i386），Fedora 用 wine（已包含），Arch 用 wine。
+Wine said: %s
+	Wine 提示：%s
+Needs FFmpeg with its H.264 encoder (install it above).
+	需要带 H.264 编码器的 FFmpeg（请在上方安装）。
+This launcher has no Windows FFmpeg to convert the movies with (only the x86-64 Linux and the macOS launchers do): convert them on another PC.
+	此启动器没有可用于转换视频的 Windows 版 FFmpeg（只有 x86-64 Linux 和 macOS 版启动器才有）：请在其他电脑上转换。
+Needs Wine (install it above): the converter is a Windows program.
+	需要 Wine（请在上方安装）：转换器是 Windows 程序。
+Cleared the cache (%d items deleted; the saves, settings and the Android key stay).
+	已清除缓存（删除了 %d 项；存档、设置和 Android 密钥会保留）。
+Cleared the cache (%d items deleted; the saves and the Android key stay).
+	已清除缓存（删除了 %d 项；存档和 Android 密钥会保留）。
+The settings were not this launcher version's own: they are back to the defaults.
+	这些设置不是此版本启动器的：已恢复为默认值。
+The cache could not be cleared completely: close any program using its files and try again.
+	无法完全清除缓存：请关闭正在使用其文件的程序，然后重试。
+Clearing: %s
+	正在清除：%s
+Your game was built by an earlier version of this launcher. To get this version's fixes, its cache is cleared and the game is built again from scratch (a few minutes). Your saves are kept, and your settings if this version still has all of them.
+	你的游戏是由较早版本的启动器构建的。为了包含此版本的修复，将清除其缓存并从头重新构建游戏（需要几分钟）。你的存档会保留；如果此版本仍支持你的全部设置，设置也会保留。
+Profiler:
+	性能分析器：
+Off: F12 does nothing
+	关：F12 不起作用
+On: F12 in the game starts and stops a capture; the report is saved beside the game
+	开：在游戏中按 F12 开始和停止采集；报告保存在游戏旁边
+Force Console Buttons:
+	强制主机按键：
+Auto
+	自动
+Keyboard
+	键盘
+Generic Buttons
+	通用按键
+PS Buttons
+	PS 按键
+XB Buttons
+	XB 按键
+By the controllers plugged in
+	根据已连接的控制器
+Always the keyboard's keys
+	始终显示键盘按键
+Always the game's own controller buttons
+	始终显示游戏自带的手柄按键
+Always these, whatever is plugged in
+	无论连接什么都始终使用这些
+Import the mod above for these icons (else the game's own)
+	请先在上方导入该模组以使用这些图标（否则使用游戏自带图标）
+Uncapped (VSync)
+	不限帧（垂直同步）
+The display's refresh rate (VSync on)
+	显示器的刷新率（垂直同步开启）
+Needs a display at least that fast (VSync on)
+	需要至少这么快的显示器（垂直同步开启）
+Game Options
+	游戏选项
+Build Options
+	构建选项
+The game reads these as it starts: no Build needed.
+	游戏启动时读取这些设置：无需构建。
+The game was built with other Build Options: Build again to use these (Run does it first).
+	游戏是用其他构建选项构建的：请再次构建以使用这些选项（“运行”会先构建）。
+DLSS is compiled into the game: Build again to add it (Run does it first).
+	DLSS 会编译进游戏：请再次构建以加入（“运行”会先构建）。
+Compiled into the game: a change here needs a Build (Run does it first).
+	这些会编译进游戏：更改后需要构建（“运行”会先构建）。
+Build to Run
+	构建后运行
+A Build Option changed since the game was built (or DLSS was picked, which is compiled in): the game is built again with it, then started.
+	游戏构建后有构建选项发生了变化（或选择了需要编译进游戏的 DLSS）：将用新选项重新构建游戏，然后启动。
+NVIDIA DLSS 4.5 at native resolution (RTX GPUs; compiled in: the next Build downloads NVIDIA's files; TAA elsewhere)
+	原生分辨率的 NVIDIA DLSS 4.5（RTX GPU；编译进游戏：下次构建时下载 NVIDIA 的文件；其他 GPU 使用 TAA）
+AMD FSR 4.1 at native resolution (Radeon RX 6000 / 7000 / 9000; FSR 4.1 Lite on Ryzen AI and handheld APUs; AMD's files downloaded once; FSR 3.1 on other GPUs)
+	原生分辨率的 AMD FSR 4.1（Radeon RX 6000 / 7000 / 9000；Ryzen AI 和掌机 APU 上为 FSR 4.1 Lite；AMD 的文件只下载一次；其他 GPU 上为 FSR 3.1）
+Builds the game with the Build Options (the Game Options need no Build).
+	使用构建选项构建游戏（游戏选项无需构建）。
+Builds the game for another kind of computer, with the Game Options and Build Options. It runs there, not here.
+	使用游戏选项和构建选项，为另一种电脑构建游戏。游戏在那里运行，而不是这里。
+Sets the Game Options and Build Options for a phone: 960x540, 60 fps, 512 shadows, anti-aliasing off, half-resolution effects, 4 GB memory, -O1, 2 pipeline threads. Builds for this computer use them too.
+	将游戏选项和构建选项设为适合手机：960x540、60 fps、阴影 512、关闭抗锯齿、半分辨率特效、4 GB 内存、-O1、2 个管线线程。为这台电脑构建时也会使用。
+Sets the options: 960x540, 60 fps, light graphics
+	设置选项：960x540、60 fps、轻量画面
+Mouse Sensitivity:
+	鼠标灵敏度:
+The camera's speed with a mouse (Android: the right side of the touch screen)
+	使用鼠标时的镜头速度（Android：触摸屏的右侧）
+Vibration:
+	振动:
+The controller vibrates when the party is hit and when its attacks land
+	队伍受到攻击时以及攻击命中时，手柄会振动
+No controller vibration
+	手柄不振动
+Cutscene Blur:
+	过场动画模糊:
+Cutscenes blur their backgrounds as the game made them
+	过场动画按原样模糊背景
+Cutscenes are drawn sharp: no depth of field or blur
+	过场动画清晰显示：无景深、无模糊
+GUI Scale:
+	界面缩放:
+The battle HUD and menus, and the field's centred menus and button prompts
+	战斗界面与菜单，以及场景中居中的菜单和按键提示
+Uninstall
+	卸载
+A stopped import's files are kept: Import ZIP… goes on from them, Uninstall deletes them
+	已保留中断的导入的文件：“导入 ZIP…”会从它们继续，“卸载”会删除它们
+Uninstall the HD Project?
+	卸载 HD Project？
+Everything the HD Project's import made is deleted (%.1f GB): its archives, the files it unpacked from the ZIP and its log. An import after this starts from nothing, as the first one did. The mod's ZIP itself is not touched.
+	将删除 HD Project 导入所生成的一切（%.1f GB）：它的压缩包、从 ZIP 解压的文件和日志。之后的导入将像第一次一样从头开始。Mod 的 ZIP 本身不受影响。
+The HD Fonts & GUI textures stay.
+	HD Fonts & GUI 的纹理会保留。
+The game's original archives were discarded: until you verify the game's files in Steam (Properties > Installed Files > Verify integrity of game files), the game cannot start.
+	游戏的原始压缩包已被丢弃：在 Steam 中验证游戏文件之前（属性 > 已安装文件 > 验证游戏文件的完整性），游戏无法启动。
+Keep it
+	保留
+Uninstall HD Project
+	卸载 HD Project
+Uninstalled
+	已卸载
+The HD Project is uninstalled: as if it had never been imported.
+	HD Project 已卸载：如同从未导入过。
+The HD Fonts & GUI textures were kept.
+	已保留 HD Fonts & GUI 的纹理。
+HD Textures is Off.
+	高清纹理已关闭。
+The game's original archives were discarded before: verify the game's files in Steam (Properties > Installed Files > Verify integrity of game files) to get them back -- the game needs them, and so does an Import.
+	游戏的原始压缩包之前已被丢弃：请在 Steam 中验证游戏文件（属性 > 已安装文件 > 验证游戏文件的完整性）以恢复它们——游戏需要它们，导入也需要。
+Some files could not be deleted (see above): close the game and Uninstall again.
+	部分文件无法删除（见上文）：请关闭游戏后再次卸载。
+There is nothing of the HD Project to uninstall.
+	没有可卸载的 HD Project 文件。
+that folder has no DAOrigins.exe
+	该文件夹中没有 DAOrigins.exe
+4:3: the whole screen, the view taller than at 16:9 (the HUD keeps its 16:9 shape; movies letterboxed)
+	4:3：使用整个屏幕，视野比 16:9 更高（HUD 保持 16:9 的形状；影片加黑边）
+Start Fullscreen:
+	启动时全屏：
+Borderless fullscreen from the start; F11 in the game switches to a window; no Build needed
+	从一开始就是无边框全屏；游戏中按 F11 切换为窗口；无需“构建”
+A window to begin with; F11 in the game switches to fullscreen
+	开始时为窗口；游戏中按 F11 切换为全屏
+HDR10 when the display is in HDR (Windows: Settings > Display > Use HDR); else SDR as always; no Build needed
+	显示器处于 HDR 时输出 HDR10（Windows：设置 > 显示 > 使用 HDR）；否则照常为 SDR；无需“构建”
+The game's own SDR picture
+	游戏原本的 SDR 画面
+Peak Brightness:
+	峰值亮度：
+Your display's brightest (nits): highlights reach it
+	显示器的最高亮度（尼特）：高光可达到此值
+Paper White:
+	纸白：
+How bright the game's white and the HUD are (nits)
+	游戏的白色和 HUD 的亮度（尼特）
+AMD FSR 3.1 at native resolution (temporal; AMD's DLL)
+	原生分辨率的 AMD FSR 3.1（时间性；AMD 的 DLL）
+AMD FSR 3.1 at native resolution (temporal)
+	原生分辨率的 AMD FSR 3.1（时间性）
+Temporal: smooth edges and less shimmer, a little softer
+	时间性：边缘平滑、闪烁更少，稍显柔和
+Download FSR 4
+	下载 FSR 4
+Downloading AMD FSR 4
+	正在下载 AMD FSR 4
+FSR 4 ready
+	FSR 4 已就绪
+21:9 and 32:9: the 3D across the whole width; the menus, HUD and movies keep their 16:9 shape in the middle
+	21:9 和 32:9：3D 画面横跨整个宽度；菜单、HUD 和视频在中间保持 16:9 比例
+The whole screen, the view taller than at 16:9; the menus, HUD and movies keep their 16:9 shape
+	全屏，画面比 16:9 时更高；菜单、HUD 和视频保持 16:9 比例
+The game's Settings (Default)
+	游戏内设置（默认）
+What the game's own Settings menu picks (1280 x 720 until changed there); no Build needed
+	由游戏自身的设置菜单决定（在那里更改前为 1280 x 720）；无需“构建”
+In place of the game's Settings menu; lower is faster on the GPU, less sharp; no Build needed
+	代替游戏的设置菜单；较低：GPU 负担更轻，但不够清晰；无需“构建”
+In place of the game's Settings menu; higher costs GPU time; no Build needed
+	代替游戏的设置菜单；较高：占用更多 GPU 时间；无需“构建”
+Button Prompts:
+	按键提示：
+Controller
+	手柄
+Game's Setting
+	游戏设置
+The controller vibrates when Lightning is hit
+	雷光受到攻击时手柄会振动
+Keyboard keys or controller buttons, whichever you used last
+	显示最后使用的键盘按键或手柄按钮
+Always the controller's buttons
+	始终显示手柄按钮
+As the game's own option says
+	按游戏自身的选项
+Outerworld
+	外部世界
+Outerworld (Offline):
+	外部世界（离线）：
+Main Menu > Outerworld: the snapshot camera saves photos to Pictures\Dragon Age: Origins Outerworld
+	主菜单 > 外部世界：相机拍的照片保存到 Pictures\Dragon Age: Origins Outerworld
+Off: no Outerworld in the main menu, as in the PC game
+	关闭：与 PC 版相同，主菜单中没有外部世界
+Import Again…
+	重新导入…
+Import the mod first
+	请先导入模组
+Remove HD Textures
+	移除高清纹理
+Could not delete the HD textures (a file in use?).
+	无法删除高清纹理（文件正在使用？）。
+HD Fonts and GUI removed: the game's own textures. HD Textures is Off.
+	已移除 HD Fonts and GUI：使用游戏原有纹理。高清纹理已关闭。
+Get opens the mod's page (Nexus Mods: download its MANUAL INSTALL ZIP); Import ZIP… unpacks its textures (about 0.7 GB) beside the game's
+	“获取”打开模组页面（Nexus Mods：下载其 MANUAL INSTALL ZIP）；“导入 ZIP…”将其纹理（约 0.7 GB）解压到游戏旁
+Imported from %s (%s files): sharper fonts, menus, maps and portraits; the game's own files are unchanged
+	已从 %s 导入（%s 个文件）：更清晰的字体、菜单、地图和头像；游戏原有文件不变
+The game is running: import once it has closed
+	游戏正在运行：关闭后再导入
+The game uses the HD Fonts & GUI textures (the next time it starts)
+	游戏使用 HD Fonts & GUI 纹理（下次启动时）
+%s is not a mod this launcher imports: for Dragon Age: Origins, the HD Fonts and GUI mod's archive (Get, %s) or a translation pack.
+	%s 不是此启动器可导入的模组：Dragon Age: Origins 可导入 HD Fonts and GUI 模组的压缩包（获取，%s）或翻译包。
+Optional: the cutscenes play from the game's own Bink 2 files without it. Converts the %d cutscenes that have no MP4 yet, for a slow computer (it can be cancelled and continued later).
+	可选：不转换时，过场动画也会直接播放游戏自带的 Bink 2 文件。转换尚无 MP4 的 %d 段过场动画，适合性能较低的电脑（可以取消，之后继续）。
+The install's log (send it with a bug report):
+	安装日志（报告问题时请一并附上）：
+Download LLVM-MinGW (Clang)
+	下载 LLVM-MinGW（Clang）
+LLVM-MinGW was unpacked, but its Clang does not work: %s
+	LLVM-MinGW 已解压，但其 Clang 无法工作：%s
+Checking the download
+	正在检查下载的文件
+Downloading LLVM-MinGW (%.0f%% of %d MB)
+	正在下载 LLVM-MinGW（%.0f%%，共 %d MB）
+LLVM-MinGW is already unpacked: %s
+	LLVM-MinGW 已解压：%s
+Cannot make the folder %s.
+	无法创建文件夹 %s。
+Not enough free disk space for LLVM-MinGW: it needs about %d MB on the disk of %s.
+	磁盘空间不足，无法安装 LLVM-MinGW：需要约 %d MB（%s 所在的磁盘）。
+This Windows has no curl to download LLVM-MinGW with (Windows 10 1803 and later have it). Download it yourself (below).
+	此 Windows 没有用于下载 LLVM-MinGW 的 curl（Windows 10 1803 及更高版本自带）。请自行下载（见下方）。
+Downloading %s (%d MB) to %s
+	正在下载 %s（%d MB）到 %s
+Downloading LLVM-MinGW
+	正在下载 LLVM-MinGW
+curl could not be started to download LLVM-MinGW.
+	无法启动 curl 来下载 LLVM-MinGW。
+curl ended with code %d.
+	curl 已结束，代码 %d。
+Downloading LLVM-MinGW failed (curl code %d): no internet connection, or a firewall, proxy or antivirus blocked it. Try again, or download it yourself (below).
+	LLVM-MinGW 下载失败（curl 代码 %d）：没有网络连接，或被防火墙、代理或杀毒软件阻止。请重试，或自行下载（见下方）。
+The download is not the LLVM-MinGW file expected (its size or SHA-256 differs): it was not used. Try again, or download it yourself (below).
+	下载的文件不是预期的 LLVM-MinGW 文件（大小或 SHA-256 不符）：未使用。请重试，或自行下载（见下方）。
+Downloaded; its SHA-256 is the one expected.
+	已下载；其 SHA-256 与预期一致。
+The LLVM-MinGW ZIP cannot be read: it was deleted. Try again.
+	无法读取 LLVM-MinGW 的 ZIP：已将其删除。请重试。
+Unpacking it into %s
+	正在解压到 %s
+Unpacking LLVM-MinGW
+	正在解压 LLVM-MinGW
+The LLVM-MinGW ZIP holds an unexpected path (%s): not unpacked.
+	LLVM-MinGW 的 ZIP 中有意外的路径（%s）：未解压。
+Unpacking %s failed: %s
+	解压 %s 失败：%s
+The LLVM-MinGW ZIP has no %s.
+	LLVM-MinGW 的 ZIP 中没有 %s。
+Unpacked: %s
+	已解压：%s
+1. Download LLVM-MinGW's ZIP (the link below starts it).
+	1. 下载 LLVM-MinGW 的 ZIP（点击下方链接即开始下载）。
+Download
+	下载
+the ZIP: unzip it, then Choose its bin\clang.exe
+	ZIP：解压后，用“选择 clang.exe…”选取其中的 bin\clang.exe
+winget says it is installed, but its files are not there: installing it again (--force).
+	winget 显示已安装，但其文件不存在：正在重新安装（--force）。
+Still not there: removing winget's record of it, then installing it again.
+	仍然找不到：正在删除 winget 的记录，然后重新安装。
+NVIDIA DLSS 4.0 (its first transformer model, lighter on RTX 20 and 30 GPUs) at native resolution; the same files as DLSS 4.5
+	原生分辨率的 NVIDIA DLSS 4.0（其第一代 Transformer 模型，在 RTX 20 和 30 系列上更轻）；与 DLSS 4.5 使用相同的文件
+it makes Windows Store (UWP) apps, not desktop programs: choose x86_64-w64-mingw32-clang.exe in the same folder
+	它生成的是 Windows 应用商店 (UWP) 应用，不是桌面程序：请选择同一文件夹中的 x86_64-w64-mingw32-clang.exe
+%s, packed by mksquashfs
+	%s，由 mksquashfs 打包
+%s cannot be used: %s.
+	%s 无法使用：%s。
+%s system files: %s (%d files changed)
+	%s 系统文件：%s（%d 个文件有更改）
+FSR 4: AMD FidelityFX SDK %s DLLs in %s (AMD's license: license.md there)
+	FSR 4：AMD FidelityFX SDK %s DLL 位于 %s（AMD 的许可：见其中的 license.md）
+FSR 4: AMD's files could not be fetched: FSR 3.1 instead -- Build again to retry.
+	FSR 4：无法获取 AMD 的文件：改用 FSR 3.1 -- 请再次构建以重试。
+DLSS: not in this build: %s (TAA instead).
+	DLSS：未包含在本次构建中：%s（改用 TAA）。
+DLSS: not in this build (TAA instead): NVIDIA's files could not be fetched -- Build again to retry.
+	DLSS：未包含在本次构建中（改用 TAA）：无法获取 NVIDIA 的文件 -- 请再次构建以重试。
+DLSS: NVIDIA DLSS %s in this build (NVIDIA's license: %s)
+	DLSS：本次构建包含 NVIDIA DLSS %s（NVIDIA 的许可：%s）
+%s does not compile:
+	%s 无法编译：
+Cannot write %s (%s): the link needs it. Is the disk full, or the folder blocked by an antivirus?
+	无法写入 %s（%s）：链接需要它。磁盘是否已满，或文件夹被杀毒软件拦截？
+Cleared the cache (%d items deleted; the saves, settings, imported Button Icons / Hard Mode files and the Android key stay).
+	已清除缓存（删除了 %d 项；存档、设置、已导入的按钮图标 / 困难模式文件和 Android 密钥会保留）。
+Cleared the cache (%d items deleted; the saves, imported Button Icons / Hard Mode files and the Android key stay).
+	已清除缓存（删除了 %d 项；存档、已导入的按钮图标 / 困难模式文件和 Android 密钥会保留）。
+%s's system.win32.%s is %d bytes, not %d: not the version this launcher knows (v2.0). Get it with Get.
+	%s 的 system.win32.%s 大小为 %d 字节，而不是 %d：不是此启动器所知的版本（v2.0）。请点击“获取”获取它。
+Cannot unpack %s from the ZIP: %s.
+	无法从 ZIP 解压 %s：%s。
+system.win32.%s does not hold button icons where the launcher expects them.
+	system.win32.%s 中没有位于启动器预期位置的按钮图标。
+%s: the %s icons
+	%s：%s 图标
+Better Button Icons imported into %s. It is On: with no controller the game shows the keyboard's keys, with a PlayStation controller its buttons, with any other the Xbox 360 ones.
+	更佳按钮图标已导入到 %s。已开启：未连接手柄时，游戏显示键盘按键；连接 PlayStation 手柄时显示其按键；连接其他手柄时显示 Xbox 360 按键。
+Cross-Compile Settings
+	交叉编译设置
+Beside the launcher: %s
+	在启动器旁边：%s
+Chosen: %s
+	已选择：%s
+From an earlier version: %s (Change... moves it)
+	来自较早的版本：%s（“更改…”可移动它）
+The launcher's folder cannot be written, so: %s
+	无法写入启动器所在的文件夹，因此：%s
+RecompLauncher's: %s
+	RecompLauncher 的：%s
+Move Data Folder
+	移动数据文件夹
+Cannot read %s (%s).
+	无法读取 %s（%s）。
+Cannot make the link %s again (-> %s): skipped.
+	无法重新创建链接 %s（-> %s）：已跳过。
+Cannot copy %s to %s (%s).
+	无法将 %s 复制到 %s（%s）。
+Copying: %.1f of %.1f GB
+	复制中：%.1f / %.1f GB
+The data folder could not be moved.
+	无法移动数据文件夹。
+Close the game first: it uses the data folder (its saves).
+	请先关闭游戏：它正在使用数据文件夹（其存档）。
+RecompLauncher chooses this folder: change it there.
+	由 RecompLauncher 选择此文件夹：请在那里更改。
+The data folder is already %s.
+	数据文件夹已经是 %s。
+Nothing to move
+	没有需要移动的内容
+%s is inside the data folder itself: choose a folder outside %s.
+	%s 位于数据文件夹内部：请选择 %s 之外的文件夹。
+%s is not empty: choose an empty folder, or one to put a new %s folder in.
+	%s 不是空的：请选择一个空文件夹，或一个可在其中新建 %s 文件夹的文件夹。
+Cannot write in %s (no permission there?).
+	无法在 %s 中写入（没有权限？）。
+Moving the data folder (%d files, %.1f GB) from %s to %s.
+	正在移动数据文件夹（%d 个文件，%.1f GB），从 %s 到 %s。
+Moved (renamed).
+	已移动（重命名）。
+The data folder stays at %s.
+	数据文件夹仍位于 %s。
+Cancelled: the data folder stays at %s.
+	已取消：数据文件夹仍位于 %s。
+The copy does not match (%d files, %d bytes; the folder has %d, %d): the data folder stays at %s.
+	副本不一致（%d 个文件，%d 字节；文件夹中为 %d、%d）：数据文件夹仍位于 %s。
+Copied %d files (%.1f GB) and checked them.
+	已复制 %d 个文件（%.1f GB）并已检查。
+Could not write %s beside the launcher (or in %s): the launcher would not find the new folder. Moving back.
+	无法写入 %s（在启动器旁边，或在 %s 中）：启动器将找不到新文件夹。正在移回。
+%d settings that named files in it now name the new place.
+	%d 个指向其中文件的设置现已指向新位置。
+%s rewritten: the game finds its saves and imports in the new place.
+	已重写 %s：游戏会在新位置找到其存档和导入内容。
+Could not rewrite %s: Build once to update it.
+	无法重写 %s：请构建一次以更新它。
+The old folder %s could not be deleted entirely (a file in use?): delete it yourself once the game runs fine. The launcher uses the new one.
+	无法完全删除旧文件夹 %s（有文件正在使用？）：请在游戏正常运行后自行删除。启动器会使用新文件夹。
+The old folder %s is deleted.
+	已删除旧文件夹 %s。
+The data folder is now %s.
+	数据文件夹现在是 %s。
+Data folder moved
+	数据文件夹已移动
+%s: %s
+	%s：%s
+%s: GCC (the game is built with Clang here)
+	%s：GCC（此处游戏使用 Clang 构建）
+%s (it has no H.264 encoder: it cannot convert the movies)
+	%s（它没有 H.264 编码器：无法转换视频）
+Running: %s
+	正在运行：%s
+(it asks for administrator permission first: answer that prompt -- it may be behind this window)
+	（它会先请求管理员权限：请回应该提示 -- 提示可能在此窗口后面）
+(this can take several minutes: the download is large. Cancel stops it.)
+	（这可能需要几分钟：下载内容较大。点击“取消”可停止。）
+Administrator permission was not given, so nothing was installed.
+	未获得管理员权限，因此未安装任何内容。
+%s could not be started.
+	%s 无法启动。
+The install failed: %s
+	安装失败：%s
+It is already installed: looking for it again.
+	已经安装：正在重新查找。
+It is there anyway: found it.
+	它其实已经存在：已找到。
+The install finished, but the launcher still cannot find a working %s.
+	安装已完成，但启动器仍找不到可用的 %s。
+%s It found: %s
+	%s 它找到的是：%s
+(this winget is older: trying again without --disable-interactivity)
+	（此 winget 版本较旧：正在不带 --disable-interactivity 重试）
+%s did not finish in time and was stopped (no internet connection, a very slow download, or it waited for something). Try again, or install it yourself.
+	%s 未能及时完成，已被停止（没有网络连接、下载非常慢，或它在等待某些操作）。请重试，或自行安装。
+The disk is full: free some space (the compiler needs about 1 GB), then try again.
+	磁盘已满：请释放一些空间（编译器需要约 1 GB），然后重试。
+The download failed: no internet connection, or a firewall, proxy or antivirus blocked it. Check the connection, then try again.
+	下载失败：没有网络连接，或被防火墙、代理或杀毒软件拦截。请检查网络连接，然后重试。
+winget could not download LLVM-MinGW (no internet connection, or a firewall, proxy or antivirus blocked it). Try again, or install it yourself.
+	winget 无法下载 LLVM-MinGW（没有网络连接，或被防火墙、代理或杀毒软件拦截）。请重试，或自行安装。
+The downloaded file was damaged or changed on the way (its checksum is wrong) -- often an antivirus or proxy. Try again, or install it yourself.
+	下载的文件已损坏或在传输中被更改（校验和不符）-- 通常是杀毒软件或代理所致。请重试，或自行安装。
+winget could not find the LLVM-MinGW package. Its package list may be out of date: in a terminal run  winget source update  then try again, or install it yourself.
+	winget 找不到 LLVM-MinGW 软件包。其软件包列表可能已过期：请在终端中运行  winget source update  然后重试，或自行安装。
+winget's package sources are missing or broken. In a terminal run  winget source reset --force  (as administrator), then try again, or install it yourself.
+	winget 的软件包源缺失或已损坏。请在终端中（以管理员身份）运行  winget source reset --force  然后重试，或自行安装。
+winget found no LLVM-MinGW download for this computer. Install it yourself.
+	winget 没有找到适用于这台电脑的 LLVM-MinGW 下载。请自行安装。
+The install was interrupted.
+	安装被中断。
+winget failed (code 0x%08X). Updating App Installer from the Microsoft Store often fixes winget; or install LLVM-MinGW yourself.
+	winget 失败（代码 0x%08X）。从 Microsoft Store 更新“应用安装程序”通常可以修复 winget；或自行安装 LLVM-MinGW。
+Access was denied while installing (an antivirus, or a folder the account cannot write). Install it yourself.
+	安装时访问被拒绝（杀毒软件，或当前帐户无法写入的文件夹）。请自行安装。
+winget failed (code 0x%08X: see the log above for what it said). Install it yourself.
+	winget 失败（代码 0x%08X：其输出见上方日志）。请自行安装。
+%s could not run (%s).
+	%s 无法运行（%s）。
+Administrator permission was not given (the password prompt was cancelled or the password was wrong), so nothing was installed.
+	未获得管理员权限（密码提示被取消或密码错误），因此未安装任何内容。
+Another program is installing software right now (Software Updater, Discover, or automatic updates) and holds the package manager's lock. Wait for it to finish (or restart the computer), then try again.
+	另一个程序正在安装软件（软件更新器、Discover 或自动更新），并占用着软件包管理器的锁。请等待其完成（或重启电脑），然后重试。
+An earlier install was interrupted. In a terminal run  sudo dpkg --configure -a  then try again.
+	之前的安装被中断。请在终端中运行  sudo dpkg --configure -a  然后重试。
+The package manager does not know the package (its package lists are old, or a needed repository -- e.g. universe on Ubuntu -- is off). Enable it, run  sudo apt update , then try again.
+	软件包管理器不认识该软件包（其软件包列表过旧，或所需的软件源 -- 例如 Ubuntu 的 universe -- 未启用）。请启用它，运行  sudo apt update ，然后重试。
+pacman's database is locked: another pacman is running, or an earlier one left /var/lib/pacman/db.lck behind. Wait for it (or remove that file if nothing is installing), then try again.
+	pacman 的数据库已锁定：另一个 pacman 正在运行，或之前的 pacman 留下了 /var/lib/pacman/db.lck。请等待其完成（如果没有正在进行的安装，也可删除该文件），然后重试。
+The packages' signatures could not be checked (pacman's keyring is out of date). In a terminal run  sudo pacman -Sy archlinux-keyring  then try again.
+	无法检查软件包的签名（pacman 的密钥环已过期）。请在终端中运行  sudo pacman -Sy archlinux-keyring  然后重试。
+The system's files are read-only (SteamOS: steamos-readonly). Install it yourself in Desktop Mode's Konsole.
+	系统文件为只读（SteamOS：steamos-readonly）。请在桌面模式的 Konsole 中自行安装。
+%s ended with code %d. What it printed is in the log above.
+	%s 已结束，退出代码 %d。其输出见上方日志。
+Contents
+	内容
+the launcher's Wine needs Rosetta 2 (Apple's, for Intel programs), which is not installed
+	启动器的 Wine 需要 Rosetta 2（Apple 用于运行 Intel 程序的组件），但尚未安装
+Install Rosetta 2
+	安装 Rosetta 2
+%s (%s)
+	%s（%s）
+DLSS 4.5 (NVIDIA)
+	DLSS 4.5（NVIDIA）
+DLSS is for Windows and Linux on x86-64
+	DLSS 仅适用于 x86-64 上的 Windows 和 Linux
+DLSS is for the game built for this computer only
+	DLSS 仅适用于为这台电脑构建的游戏
+it needs LLVM's linker (lld) beside Clang, and there is none
+	它需要 Clang 旁边有 LLVM 的链接器（lld），但未找到
+DLSS: no curl on this computer to download NVIDIA's files with%s.
+	DLSS：这台电脑上没有可用于下载 NVIDIA 文件的 curl%s。
+Downloading NVIDIA DLSS
+	正在下载 NVIDIA DLSS
+DLSS: downloading NVIDIA's DLSS %s files (about %d MB, once) from github.com/NVIDIA/DLSS -- NVIDIA's license: %s
+	DLSS：正在下载 NVIDIA 的 DLSS %s 文件（约 %d MB，仅一次），来源 github.com/NVIDIA/DLSS -- NVIDIA 的许可：%s
+DLSS: downloading %s failed.
+	DLSS：下载 %s 失败。
+DLSS: %s is not the file expected (its size or SHA-256 differs): not used.
+	DLSS：%s 不是预期的文件（大小或 SHA-256 不符）：不使用。
+DLSS: cannot write %s.
+	DLSS：无法写入 %s。
+DLSS: cannot read %s.
+	DLSS：无法读取 %s。
+Game speed: 1x to 8x in steps of 0.25x (F1 opens the menu, F1 again picks the slider, Left / Right change it)
+	游戏速度：1x 至 8x，每档 0.25x（F1 打开菜单，再按 F1 选中滑块，左 / 右 键调整）
+Time Hack
+	时间修改
+In the F1 menu: the Doomsday clock's speed, 0x to 4x in steps of 0.25x; 0x stops it with no Chronostasis effect
+	在 F1 菜单中：末日时钟的速度，0x 到 4x，步长 0.25x；0x 会使其停止，且没有时间静止效果
+Max stats on / off: Lightning's HP, Strength and Magic at the game's caps; your own come back when off
+	最大属性 开 / 关：雷霆的 HP、力量和魔力达到游戏上限；关闭后恢复你自己的数值
+Max gil on / off: 999,999,999 gil; your own gil comes back when off
+	最大 gil 开 / 关：999,999,999 gil；关闭后恢复你自己的 gil
+One-hit kills on / off
+	一击必杀 开 / 关
+Max EP on / off: EP always full, abilities cost nothing; your own EP comes back when off
+	最大 EP 开 / 关：EP 始终全满，能力不消耗任何东西；关闭后恢复你自己的 EP
+Quest rewards: the stat bonuses quests give (HP, Strength, Magic, ATB, EP) 1x, 2x, 4x, 8x, then back to 1x
+	任务奖励：任务给予的属性加成（HP、力量、魔力、ATB、EP）依次为 1x、2x、4x、8x，然后回到 1x
+Invincible on / off: Lightning takes no damage in battle
+	无敌 开 / 关：雷霆在战斗中不受伤害
+The Translation's below
+	由下方的“翻译”决定
+Translation:
+	翻译：
+%d .dat files
+	%d 个 .dat 文件
+Folders with save files (.dat) for the game to take in too; the newest copy of each save wins
+	游戏也会读取这些包含存档（.dat）的文件夹；每个存档以最新的副本为准
+Import
+	导入
+Boosters
+	增益功能
+Boosters:
+	增益功能：
+In the game these keys turn each one on and off (all start off; the state shows at the top left; saves keep your real values):
+	在游戏中，这些按键可分别开启或关闭各项（初始均为关闭；状态显示在左上角；存档保留你的真实数值）：
+Off: F2-F4 and F8-F10 do what the game makes them do
+	关闭：F2-F4 和 F8-F10 执行游戏原本的功能
+not an encrypted file list
+	不是加密的文件列表
+a damaged file list (its size)
+	已损坏的文件列表（其大小）
+a file list that does not decrypt (another game version?)
+	无法解密的文件列表（其他游戏版本？）
+a damaged file list
+	已损坏的文件列表
+a damaged file list (its header)
+	已损坏的文件列表（其文件头）
+a damaged file list (its chunk table)
+	已损坏的文件列表（其块表）
+a damaged file list (a chunk)
+	已损坏的文件列表（某个块）
+a damaged file list (a chunk does not decompress)
+	已损坏的文件列表（某个块无法解压缩）
+a damaged file list (an entry)
+	已损坏的文件列表（某个条目）
+a damaged file list (entry '%s')
+	已损坏的文件列表（条目“%s”）
+a file list chunk would be too big
+	文件列表的块会过大
+Choose a mod's archive (a translation's .zip)
+	选择模组的压缩包（翻译的 .zip）
+Choose a folder for the game's text (Export Text: a translation pack to start from)
+	选择存放游戏文本的文件夹（导出文本：可作为翻译包的起点）
+Choose where the launcher's data folder goes (an empty folder, or one to make it in)
+	选择启动器数据文件夹的位置（一个空文件夹，或一个可在其中创建数据文件夹的文件夹）
+%d .dat file%s in this folder.
+	此文件夹中有 %d 个 .dat 文件%s。
+FSR 4 (AMD)
+	FSR 4（AMD）
+FSR 4: AMD's files could not be fetched: FSR 3.1 instead -- pick FSR 4 again to retry.
+	FSR 4：无法获取 AMD 的文件：改用 FSR 3.1 -- 请再次选择 FSR 4 以重试。
+FSR 4: no curl on this computer to download AMD's files with.
+	FSR 4：这台电脑上没有可用于下载 AMD 文件的 curl。
+FSR 4: downloading AMD's FidelityFX SDK %s Vulkan DLLs (about 36 MB, once) from github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK -- AMD's license: %s
+	FSR 4：正在下载 AMD 的 FidelityFX SDK %s Vulkan DLL（约 36 MB，仅一次），来源 github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK -- AMD 的许可：%s
+FSR 4: downloading %s failed.
+	FSR 4：下载 %s 失败。
+FSR 4: %s is not the file expected (its size or SHA-256 differs): not used.
+	FSR 4：%s 不是预期的文件（大小或 SHA-256 不符）：不使用。
+FSR 4: cannot write %s.
+	FSR 4：无法写入 %s。
+a different version of the game or a modified copy, SHA-256 %s…. This launcher needs the Steam release's own %s: in Steam, Properties > Installed Files > Verify integrity of game files
+	游戏的其他版本或修改版本，SHA-256 %s…。此启动器需要 Steam 版自身的 %s：请在 Steam 中点击 属性 > 已安装文件 > 验证游戏文件的完整性
+%s could not start: %s
+	%s 无法启动：%s
+This Mac/PC's graphics driver (Vulkan; on macOS MoltenVK) refused what the launcher needs. Please report it with this text (also in %s).
+	这台 Mac/PC 的图形驱动（Vulkan；macOS 上为 MoltenVK）拒绝了启动器所需的功能。请附上此文本报告此问题（也保存在 %s 中）。
+cannot unpack
+	无法解压
+unknown error
+	未知错误
+Unpacking the ZIP
+	正在解压 ZIP
+%s: %d of %d files (%.1f of %.1f GB)
+	%s：%d / %d 个文件（%.1f / %.1f GB）
+the ZIP ends early (at %d of the %d bytes needed): it is not whole -- download it again
+	ZIP 提前结束（读到第 %d 字节，共需 %d 字节）：文件不完整 -- 请重新下载
+the ZIP cannot be read at byte %d (%v): is the disk or drive it is on still there?
+	无法在第 %d 字节处读取 ZIP（%v）：它所在的磁盘或驱动器是否仍已连接？
+cannot make the folder %s
+	无法创建文件夹 %s
+cannot write %s (%v)
+	无法写入 %s（%v）
+cannot write %s (%v): is the disk full?
+	无法写入 %s（%v）：磁盘是否已满？
+its contents do not match the ZIP's checksum: the ZIP is damaged -- download it again
+	其内容与 ZIP 的校验和不符：ZIP 已损坏 -- 请重新下载
+cannot rename %s (%v)
+	无法重命名 %s（%v）
+it is compressed in a way this launcher does not read (method %d): make the ZIP again with plain ZIP compression
+	它使用了此启动器无法读取的压缩方式（方法 %d）：请使用普通 ZIP 压缩重新制作 ZIP
+the ZIP is damaged where this file starts -- download it again
+	ZIP 在此文件的开头处已损坏 -- 请重新下载
+it is too big to unpack compressed (%d MB): make the ZIP again storing the big files uncompressed
+	它太大，无法以压缩形式解压（%d MB）：请重新制作 ZIP，将大文件以不压缩方式存储
+it cannot be decompressed: the ZIP is damaged -- download it again
+	无法解压缩：ZIP 已损坏 -- 请重新下载
+the ZIP's sizes for it do not agree: the ZIP is damaged -- download it again
+	ZIP 中此文件的大小信息不一致：ZIP 已损坏 -- 请重新下载
+%s(exit %d)
+	%s（退出代码 %d）
+%s is not a ZIP file (or it is damaged).
+	%s 不是 ZIP 文件（或已损坏）。
+%s is not the FF XIII HD Project's ZIP (it has no %s). Get it with Get, from %s.
+	%s 不是 FF XIII HD Project 的 ZIP（其中没有 %s）。请点击“获取”从 %s 获取它。
+Not enough room: the import needs about %.0f GB free on the disk of %s while it runs, and there are %.1f GB. Free some space and Import again.
+	空间不足：导入运行期间需要约 %.0f GB 可用空间（位于 %s 所在的磁盘），当前只有 %.1f GB。请释放一些空间，然后重新导入。
+The files unpacked from the ZIP were kept in %s: the next Import goes on from them (delete that folder to free the space).
+	从 ZIP 解压的文件已保留在 %s：下次导入会从它们继续（删除该文件夹可释放空间）。
+The ZIP has a file outside its folder (%s): not the mod's ZIP.
+	ZIP 中有位于其文件夹之外的文件（%s）：不是此模组的 ZIP。
+Unpacked the ZIP: %d files (%.1f GB)
+	已解压 ZIP：%d 个文件（%.1f GB）
+Unpacked the ZIP: %d files.
+	已解压 ZIP：%d 个文件。
+%d of the ZIP's %d files were already unpacked (an earlier import's): kept.
+	%d 个文件（ZIP 中共 %d 个）已在之前的导入中解压：已保留。
+ZIP: %d files, %d unpacked before
+	ZIP：%d 个文件，之前已解压 %d 个
+Checking that the mod's tools run%s
+	正在检查模组的工具能否运行%s
+What it said: %s
+	它的输出：%s
+%.1f GB freed
+	已释放 %.1f GB
+%d of the game's original archives that the HD Project's copies replace are deleted%s, freeing %.1f GB. The game then uses the HD textures only (HD Textures stays On), and the original game cannot start without them. To get them back, verify the game's files in Steam (Properties > Installed Files > Verify integrity of game files).
+	将删除被 HD Project 副本替换的 %d 个游戏原始压缩包%s，释放 %.1f GB。之后游戏只使用高清纹理（“高清纹理”保持开启），原版游戏缺少这些文件将无法启动。要恢复它们，请在 Steam 中验证游戏文件（属性 > 已安装文件 > 验证游戏文件的完整性）。
+%s is a RAR archive this launcher cannot read (encrypted, multi-part, or damaged).
+	%s 是此启动器无法读取的 RAR 压缩包（已加密、分卷或已损坏）。
+%s is an old RAR (RAR 4) archive: unpack it with 7-Zip or WinRAR and make a ZIP of it, or get the mod again.
+	%s 是旧版 RAR（RAR 4）压缩包：请用 7-Zip 或 WinRAR 解压后重新打包为 ZIP，或重新获取该模组。
+%s is not the HD Fonts and GUI mod (it has no hd_textures/hash_database.txt). Get it with Get, from %s.
+	%s 不是 HD Fonts and GUI 模组（其中没有 hd_textures/hash_database.txt）。请点击“获取”从 %s 获取它。
+Not enough room: the textures need about %.1f GB free on the disk of %s, and there are %.1f GB.
+	空间不足：纹理需要约 %.1f GB 可用空间（位于 %s 所在的磁盘），当前只有 %.1f GB。
+The files unpacked so far were kept in %s: the next Import goes on from them.
+	目前已解压的文件已保留在 %s：下次导入会从它们继续。
+Unpacking
+	正在解压
+Cannot write %s: %s.
+	无法写入 %s：%s。
+Unpacked %d files (%.1f GB)
+	已解压 %d 个文件（%.1f GB）
+%d of the %d files were already unpacked (an earlier import's): kept.
+	%d 个文件（共 %d 个）已在之前的导入中解压：已保留。
+Cannot read %s: %v
+	无法读取 %s：%v
+Could not delete %s (is the game running?).
+	无法删除 %s（游戏是否正在运行？）。
+Uninstall stopped: Uninstall again to delete the rest.
+	卸载已停止：请再次卸载以删除剩余部分。
+Deleted the HD Project's files in %s (its HD Fonts & GUI textures kept)
+	已删除 %s 中的 HD Project 文件（保留了其中的 HD Fonts & GUI 纹理）
+Left:
+	剩余：
+Deleted:
+	已删除：
+High Quality
+	高品质
+Ultimate
+	究极
+Costume Weapons
+	服装武器
+Lightning
+	雷霆
+High Quality, Normal Hair
+	高品质，普通头发
+Ultimate, Normal Hair
+	究极，普通头发
+Serah Farron
+	塞拉·法伦
+Lebreau
+	蕾布劳
+Rygdea
+	利格迪亚
+Jihl Nabaat
+	吉尔·纳巴特
+Snow
+	斯诺
+Bandaged (Estheim Residence)
+	绷带（艾斯海姆宅邸）
+Bare Chest
+	赤裸上身
+Fang's Ragnarok
+	芳的拉格纳罗克
+Cid Raines
+	席德·雷恩斯
+Yaag Rosch
+	亚古·罗修
+Sazh
+	萨兹
+Gadot
+	加多
+Hope
+	霍普
+Deportee Robe
+	流放者长袍
+Maqui
+	马奇
+Vanille
+	香草
+Nora Estheim
+	诺拉·艾斯海姆
+Fang
+	芳
+Amodar
+	阿莫达
+Bartholomew Estheim
+	巴索罗缪·艾斯海姆
+Yuj
+	尤吉
+, weapon hidden
+	，武器隐藏
+, weapon shown
+	，武器显示
+Importing %s
+	正在导入 %s
+Unpacking %s
+	正在解压 %s
+%s has no Data/%s: not the HD Models+ version this launcher knows (4.1.7).
+	%s 中没有 Data/%s：不是此启动器所知的 HD Models+ 版本（4.1.7）。
+%s has no SupportFiles/FF XIII HD Models.exe.
+	%s 中没有 SupportFiles/FF XIII HD Models.exe。
+HD Models+ imported. Pick each character's model on Features & Mods, then Apply HD Models.
+	已导入 HD Models+。请在“功能与模组”中为每个角色选择模型，然后点击“应用高清模型”。
+HD Models+ imported
+	已导入 HD Models+
+Import HD Models+'s ZIP first.
+	请先导入 HD Models+ 的 ZIP。
+Copying the mod's files
+	正在复制模组的文件
+Reading the game's models
+	正在读取游戏的模型
+Cannot read the game's weiss_data/sys/filelist_scr%s.win32.bin.
+	无法读取游戏的 weiss_data/sys/filelist_scr%s.win32.bin。
+Cannot open the game's white_scr%s.win32.bin.
+	无法打开游戏的 white_scr%s.win32.bin。
+Cannot read %s from the game's white_scr%s.
+	无法读取 %s（来自游戏的 white_scr%s）。
+Reading the game's models (%d)
+	正在读取游戏的模型（%d）
+The game's %s is not the original one (another mod's model, put into the game's files?). HD Models+ starts from the original models: restore the game's files (Steam: Verify integrity of game files) and Apply again.
+	游戏的 %s 不是原始文件（其他模组的模型被放进了游戏文件？）。HD Models+ 需要从原始模型开始：请恢复游戏文件（Steam：验证游戏文件的完整性），然后重新应用。
+The models tool is a Windows program: install Wine (Home tab: Check) and Apply again.
+	模型工具是 Windows 程序：请安装 Wine（“主页”选项卡：检查），然后重新应用。
+The mod's Data/%s is missing: import its ZIP again.
+	模组的 Data/%s 缺失：请重新导入其 ZIP。
+The models tool could not make %s's %s model (Data\%s: exit %d). Log: %s
+	模型工具无法生成 %s 的 %s 模型（Data\%s：退出代码 %d）。日志：%s
+The models tool made no %s for %s. Log: %s
+	模型工具未生成 %s（用于 %s）。日志：%s
+Every character is Original: the game's own models are used.
+	所有角色均为“原始”：使用游戏自身的模型。
+HD Models+ applied to %d characters. The game uses them the next time it starts.
+	HD Models+ 已应用于 %d 个角色。游戏将在下次启动时使用它们。
+HD Models+ applied
+	HD Models+ 已应用
+Cannot copy %s (is there room?).
+	无法复制 %s（空间是否足够？）。
+Compiler
+	编译器
+Optimization
+	优化
+Debugging
+	调试
+Graphics Driver
+	图形驱动
+Button Icons
+	按钮图标
+Hard Mode
+	困难模式
+Console DLC
+	主机版 DLC
+A (Cross)
+	A（×）
+B (Circle)
+	B（○）
+X (Square)
+	X（□）
+Y (Triangle)
+	Y（△）
+LB (L1)
+	LB（L1）
+RB (R1)
+	RB（R1）
+Back (Select)
+	Back（Select）
+Start (Options)
+	Start（Options）
+Left Stick Click (L3)
+	左摇杆按下（L3）
+Right Stick Click (R3)
+	右摇杆按下（R3）
+D-Pad Up
+	十字键上
+D-Pad Down
+	十字键下
+D-Pad Left
+	十字键左
+D-Pad Right
+	十字键右
+LT (L2)
+	LT（L2）
+RT (R2)
+	RT（R2）
+Key %d
+	按键 %d
+Each of the game's buttons, and the button on your controller that presses it
+	游戏的每个按键，以及手柄上触发它的按键
+Each of the game's buttons, and the button on your controller that presses it (no controller connected now)
+	游戏的每个按键，以及手柄上触发它的按键（当前未连接手柄）
+Reset Controller
+	重置手柄
+The game's prompts keep showing its own buttons. Two inputs never share a button: picking one that's taken swaps them.
+	游戏的按键提示仍显示其自身的按键。两个输入不会共用同一个按键：选择已被占用的按键会将两者互换。
+Keys that act as other keys of the game
+	充当游戏其他按键的键
+acts as
+	充当
+Undo
+	撤销
+Remap a Key…
+	重映射按键…
+No keys remapped: every key is the game's own
+	未重映射任何按键：每个键都是游戏原本的键
+Press a key, then the key of the game it is to act as
+	先按一个键，再按它要充当的游戏按键
+Press the key to change…
+	按下要更改的键…
+Now press the key of the game that %s is to act as…
+	现在按下 %s 要充当的游戏按键…
+Reset Keyboard
+	重置键盘
+The game's prompts keep showing its own keys. The Boosters' F-keys, F11 (fullscreen) and F12 stay where they are.
+	游戏的按键提示仍显示其自身的按键。增益功能的 F 键、F11（全屏）和 F12 保持不变。
+Scan Saves
+	扫描存档
+Import Saves
+	导入存档
+Install
+	安装
+Export Text
+	导出文本
+Translation
+	翻译
+%s written
+	已写入 %s
+no renderer works on this computer
+	这台电脑上没有可用的渲染器
+its fonts could not be made (the renderer makes no textures)
+	无法生成其字体（渲染器无法生成纹理）
+Input Map
+	按键映射
+Show the menu as icons only
+	仅以图标显示菜单
+Show the menu with its names
+	显示菜单名称
+Game Recompilation & Modernization Suite
+	游戏重编译与现代化套件
+Running
+	运行中
+Built; a Build Option changed since: Build to Run builds it again
+	已构建；之后有构建选项发生了变化：“构建后运行”会重新构建
+Built by another version of this launcher: Build it again
+	由其他版本的启动器构建：请重新构建
+Build the game first.
+	请先构建游戏。
+%s (asks for admin)
+	%s（需要管理员权限）
+%s   (%d:%02d on this step)
+	%s   （此步骤已用时 %d:%02d）
+Dragon Age: Origins's cutscenes are Bink 2 videos (in the movie archives of weiss_data/movie, and maybe a few in weiss_data/zone).
+	Dragon Age: Origins 的过场动画是 Bink 2 视频（位于 weiss_data/movie 的视频压缩包中，可能有少数在 weiss_data/zone 中）。
+Bink2: the game's own videos, played by its own Bink library (translated along with the game): nothing to convert, the original picture and sound.
+	Bink2：游戏自身的视频，由游戏自身的 Bink 库播放（与游戏一起转译）：无需转换，原始的画面和声音。
+MP4: optional. Convert Movies on the Home tab makes them, once (it uses the game's Bink library on Windows, or through Wine); FFmpeg plays them (the system's decoder on Android), which is lighter for a slow computer. Discard Movies cuts the movie archives down afterwards to free their space; those cutscenes then play only from their MP4s.
+	MP4：可选。“主页”选项卡中的“转换视频”会生成它们，仅需一次（在 Windows 上使用游戏的 Bink 库，或通过 Wine）；由 FFmpeg 播放（Android 上使用系统解码器），对较慢的电脑负担更轻。“丢弃视频”随后会裁剪视频压缩包以释放空间；之后这些过场动画只能从 MP4 播放。
+Movie archives discarded without their MP4s: have Steam verify the game's files to get them back.
+	没有 MP4 的视频压缩包已被丢弃：请让 Steam 验证游戏文件以恢复它们。
+Saves
+	存档
+Original Game's Saves:
+	原版游戏的存档：
+Close the game first: it uses its save folder.
+	请先关闭游戏：它正在使用其存档文件夹。
+Scan Saves counts the saves of the original game: Steam Cloud's and those in its own save folder. Import Saves copies them into this game's save folder; the originals are not changed. A save already here with the same name and contents is skipped; a newer one replaces this game's (kept first in a backup folder).
+	“扫描存档”会统计原版游戏的存档：Steam 云中的，以及其自身存档文件夹中的。“导入存档”会将它们复制到本游戏的存档文件夹；原始存档不会更改。已存在且名称和内容都相同的存档会被跳过；较新的存档会替换本游戏的存档（原存档会先保留在备份文件夹中）。
+This Game's Saves:
+	本游戏的存档：
+Open Save Folder
+	打开存档文件夹
+1 save, in the data folder
+	1 个存档，位于数据文件夹
+%d saves, in the data folder
+	%d 个存档，位于数据文件夹
+The only save folder the game reads and writes (in the data folder: Options > Launcher > Data Folder).
+	游戏唯一读写的存档文件夹（位于数据文件夹中：选项 > 启动器 > 数据文件夹）。
+%d x %d (Default)
+	%d x %d（默认）
+%d nits
+	%d 尼特
+This %s GPU, whatever the scores; no Build needed
+	始终使用此 %s GPU，无论评分如何；无需“构建”
+That GPU is not in this computer now: the game takes the best one
+	这台电脑现在没有那个 GPU：游戏会使用最佳的 GPU
+The best GPU: a dedicated one first, then the one with the most features; no Build needed
+	最佳 GPU：优先独立显卡，其次是功能最多的；无需“构建”
+%s; no Build needed
+	%s；无需“构建”
+FSR 4.1 (AMD)
+	FSR 4.1（AMD）
+DLSS 4.0 (NVIDIA)
+	DLSS 4.0（NVIDIA）
+Music:
+	音乐：
+The soundtrack (and a cutscene's music and effects)
+	配乐（以及过场动画的音乐和音效）
+Sound Effects:
+	音效：
+Effects, menus, footsteps and surroundings
+	效果音、菜单音、脚步声和环境音
+Voices:
+	语音：
+Speech: battle calls, field talk and cutscene dialogue
+	对话：战斗喊话、场景对话和过场动画台词
+Not converted
+	未转换
+Run Convert Movies (Home tab) for the cutscenes: LR's own Bink 2 files can't be played
+	请为过场动画运行“转换视频”（“主页”选项卡）：LR 自身的 Bink 2 文件无法播放
+%d (Best)
+	%d（最佳）
+Launcher
+	启动器
+Data Folder:
+	数据文件夹：
+Change…
+	更改…
+Open
+	打开
+RecompLauncher chooses this folder.
+	由 RecompLauncher 选择此文件夹。
+Close the game first: it uses this folder (its saves).
+	请先关闭游戏：它正在使用此文件夹（其存档）。
+The launcher's own files: unpacked sources and compiled objects, tools, imported mods, and the game's saves and settings. Change… moves all of it to another folder.
+	启动器自身的文件：解压的源代码和编译后的目标文件、工具、已导入的模组，以及游戏的存档和设置。“更改…”会将所有这些移动到另一个文件夹。
+%s (Clang makes a faster game; no PGO with GCC)
+	%s（Clang 构建的游戏更快；使用 GCC 时没有配置文件引导优化）
+%d Bink movie archives (weiss_data/movie) whose cutscenes all have their MP4 are cut down to their header, freeing %.1f GB. The game keeps playing the MP4s; to get the originals back, verify the game's files in Steam.
+	%d 个 Bink 视频压缩包（weiss_data/movie）的过场动画都已有 MP4，将被裁剪到只剩文件头，释放 %.1f GB。游戏会继续播放 MP4；要恢复原始文件，请在 Steam 中验证游戏文件。
+%s %d movies without an MP4 are kept whole.
+	%s 没有 MP4 的 %d 个视频会保留完整。
+LLVM-MinGW (Clang)
+	LLVM-MinGW（Clang）
+2. Unzip it to a folder of your own, for example C:\llvm-mingw.
+	2. 将其解压到你自己的文件夹，例如 C:\llvm-mingw。
+3. Press Choose clang.exe… and pick bin\clang.exe in that folder (clang.exe, not clang++.exe).
+	3. 点击“选择 clang.exe…”，然后选择该文件夹中的 bin\clang.exe（是 clang.exe，不是 clang++.exe）。
+Open Terminal and run:  xcode-select --install  and follow Apple's installer. Or download "Command Line Tools for Xcode" from Apple's page (below; it needs an Apple account) and install it. Then press Check again.
+	打开“终端”并运行：  xcode-select --install  然后按照 Apple 的安装程序操作。或者从 Apple 的页面（见下方；需要 Apple 帐户）下载 "Command Line Tools for Xcode" 并安装。然后点击“重新检查”。
+Install it in a terminal, then press Check again:
+	请在终端中安装，然后点击“重新检查”：
+Install Homebrew (brew.sh), then in Terminal:  brew install ffmpeg  -- then press Check again.
+	安装 Homebrew（brew.sh），然后在“终端”中运行：  brew install ffmpeg  -- 然后点击“重新检查”。
+Download a Windows build from the page below, unzip it, and put its bin folder on your PATH. Then press Check again.
+	从下方页面下载 Windows 版本，解压后将其 bin 文件夹加入 PATH。然后点击“重新检查”。
+Install it in a terminal (e.g.  sudo apt install ffmpeg  or  sudo dnf install ffmpeg-free ), then press Check again.
+	请在终端中安装（例如  sudo apt install ffmpeg  或  sudo dnf install ffmpeg-free ），然后点击“重新检查”。
+Install Wine from the page below (the macOS builds), or with Homebrew:  brew install --cask wine-stable  -- then press Check again.
+	从下方页面安装 Wine（macOS 版本），或使用 Homebrew：  brew install --cask wine-stable  -- 然后点击“重新检查”。
+Install Wine from your system's package manager or the page below, then press Check again. (Only Convert Movies needs it.)
+	通过系统的软件包管理器或下方页面安装 Wine，然后点击“重新检查”。（只有“转换视频”需要它。）
+%s could not be installed automatically
+	%s 无法自动安装
+Install it yourself instead
+	改为自行安装
+Download Page
+	下载页面
+Faster Enemy ATB:
+	敌人 ATB 加快：
+Enemies' ATB gauges fill faster: they act more often
+	敌人的 ATB 槽填充更快：它们行动更频繁
+Chain Bonus Limit:
+	连锁加成上限：
+The chain gauge stops at 600% (not 999.9%); a stagger adds 60% (not 100%)
+	连锁槽在 600% 封顶（而不是 999.9%）；破防时增加 60%（而不是 100%）
+Enemy HP:
+	敌人 HP：
++50% (Option 1)
+	+50%（选项 1）
++75% (Option 2)
+	+75%（选项 2）
+Mostly weak enemies (+50% / +75% under 100,000 HP); option 2 also +25% at 100,000, +10% from 1,000,000
+	主要针对较弱的敌人（HP 低于 100,000 时 +50% / +75%）；选项 2 还会在 100,000 时 +25%，从 1,000,000 起 +10%
+Enemy Strength & Magic:
+	敌人力量与魔力：
++20% (Option 1)
+	+20%（选项 1）
++35% (Option 2)
+	+35%（选项 2）
+Each enemy's favored stat (balanced ones: both, +15% / +25%)
+	每个敌人偏重的属性（均衡型：两者都加，+15% / +25%）
+Enemy Stagger Gauge:
+	敌人破防槽：
+Half Gain
+	增长减半
+Each attack fills an enemy's stagger gauge half as much: staggers take longer
+	每次攻击对敌人破防槽的填充减半：破防需要更久
+Stagger Time:
+	破防时间：
+A stagger lasts at most 33.75 s (not 45)
+	破防最多持续 33.75 秒（而不是 45 秒）
+Vercingetorix Poison:
+	维钦托利的中毒抗性：
+More Resistant
+	抗性更高
+Mission 64's Vercingetorix resists Poison more (not immune)
+	任务 64 的维钦托利对中毒的抗性更高（但并非免疫）
+Fewer Character HP:
+	角色 HP 降低：
+About 20% less HP from Crystarium levels 1-8 (about 10% less by the end)
+	水晶盘等级 1-8 获得的 HP 减少约 20%（到最后约减少 10%）
+Harder Normal
+	较难的普通
+Easy Hard
+	简单的困难
+Hard
+	困难
+Everything
+	全部
+%s has no %s: not the Hard Mode version this launcher knows (1.16).
+	%s 中没有 %s：不是此启动器所知的 Hard Mode 版本（1.16）。
+Hard Mode: %d files imported. Pick its options on Features & Mods; they apply the next time the game starts.
+	困难模式：已导入 %d 个文件。请在“功能与模组”中选择其选项；它们将在下次启动游戏时生效。
+Hard Mode imported
+	困难模式已导入
+Looking for cutscenes in %s (%d%%)
+	正在查找 %s 中的过场动画（%d%%）
+Looking for cutscenes in %d zone archives (%.1f GB, once)
+	正在查找 %d 个区域压缩包中的过场动画（%.1f GB，仅一次）
+Could not read %s: skipped
+	无法读取 %s：已跳过
+Found %d cutscenes in the zone archives
+	在区域压缩包中找到 %d 个过场动画
+%d movies were discarded by an older launcher, which converted only the first of the cutscenes a movie file can hold: the others are gone from them. To get them back, have Steam verify the game's files (Properties > Installed Files > Verify integrity), then Convert Movies again.
+	%d 个视频曾被较旧的启动器丢弃，而它只转换了一个视频文件可包含的多个过场动画中的第一个：其余的已从中丢失。要恢复它们，请让 Steam 验证游戏文件（属性 > 已安装文件 > 验证完整性），然后再次点击“转换视频”。
+Could not write %s
+	无法写入 %s
+Converting %d cutscenes (all of them, English and Japanese voices; it can be cancelled and continued later)
+	正在转换 %d 个过场动画（全部，包括英语和日语语音；可以取消并在之后继续）
+DAORecomp needs SDL2 for its window, and SDL2 is not installed.
+	DAORecomp 的窗口需要 SDL2，但尚未安装 SDL2。
+Install it now with %s? You will be asked for your password.
+	现在用 %s 安装吗？系统会要求你输入密码。
+Install SDL2
+	安装 SDL2
+Installing SDL2 failed (%s exited with %d).
+	安装 SDL2 失败（%s 退出，代码 %d）。
+Install it yourself, then start DAORecomp again:
+	请自行安装，然后重新启动 DAORecomp：
+SDL2 is not installed. Install it, then start DAORecomp again:
+	未安装 SDL2。请安装后重新启动 DAORecomp：
+DAORecomp could not open its window.
+	DAORecomp 无法打开其窗口。
+Quit
+	退出
+narrower than 16:9
+	比 16:9 更窄
+A newer version is available
+	有新版本可用
+%s is out on GitHub (this launcher is %s). Download the new launcher from the releases page, then Build again with it.
+	%s 已在 GitHub 上发布（此启动器为 %s）。请从发布页面下载新的启动器，然后用它重新“构建”。
+Open Releases Page
+	打开发布页面
+Not scanned yet: Scan Saves looks for the original game's saves (Steam Cloud's and its own save folder)
+	尚未扫描：“扫描存档”会查找原版游戏的存档（Steam 云的及其自身的存档文件夹）
+No saves of the original game found (Steam Cloud's folders and its own save folder)
+	未找到原版游戏的存档（Steam 云的文件夹及其自身的存档文件夹）
+Found %d saves: %d files in Steam Cloud's folders, %d in the original game's save folder
+	找到 %d 个存档：Steam 云的文件夹中有 %d 个文件，原版游戏的存档文件夹中有 %d 个
+Cannot copy %s (%s).
+	无法复制 %s（%s）。
+The copy of %s does not match it: not imported.
+	%s 的副本与其不一致：未导入。
+Cannot put %s in place (%s).
+	无法将 %s 放到位（%s）。
+Cannot make the game's save folder %s.
+	无法创建游戏的存档文件夹 %s。
+The game's save folder: %s
+	游戏的存档文件夹：%s
+No saves of the original game found.
+	未找到原版游戏的存档。
+No saves to import
+	没有可导入的存档
+No saves of the original game found
+	未找到原版游戏的存档
+Importing saves: %d of %d
+	正在导入存档：%d / %d
+Steam Cloud
+	Steam 云
+the original game's save folder
+	原版游戏的存档文件夹
+%s: an older copy (%s, %s) skipped: a newer one was just imported.
+	%s：已跳过较旧的副本（%s，%s）：刚刚导入了较新的副本。
+%s: the game's is newer than %s's (%s): kept.
+	%s：游戏的比 %s 的更新（%s）：已保留。
+%s: cannot keep the game's copy in %s first: not replaced.
+	%s：无法先将游戏的副本保存到 %s：未替换。
+%s: replaced by %s's newer one (%s); the game's earlier one kept as %s.
+	%s：已被 %s 的较新副本替换（%s）；游戏较早的副本保留为 %s。
+%s: imported from %s (%s).
+	%s：已从 %s 导入（%s）。
+%d imported, %d replaced by newer ones, %d already here, %d kept (the game's newer), %d failed.
+	已导入 %d 个，%d 个被较新的替换，%d 个已存在，%d 个保留（游戏的较新），%d 个失败。
+Last import: %d imported, %d replaced, %d already here, %d kept, %d failed
+	上次导入：已导入 %d 个，替换 %d 个，已存在 %d 个，保留 %d 个，失败 %d 个
+Some saves could not be imported
+	部分存档无法导入
+Saves imported
+	存档已导入
+%s (%s): %s
+	%s（%s）：%s
+%s (%d folders looked in).
+	%s（查看了 %d 个文件夹）。
+Saves scanned
+	存档已扫描
+Saves of the original game found
+	已找到原版游戏的存档
+%d saves: %d files in Steam Cloud's folders, %d in the original game's save folder.
+	%d 个存档：Steam 云的文件夹中有 %d 个文件，原版游戏的存档文件夹中有 %d 个。
+This game only uses its own save folder. Import copies these saves into it (the originals are not changed). You can import later too: Options > Saves.
+	本游戏只使用自己的存档文件夹。“导入”会将这些存档复制到其中（原始存档不会更改）。你也可以稍后导入：选项 > 存档。
+Not Now
+	以后再说
+The data folder was not moved
+	数据文件夹未移动
+It stays where it was: %s
+	它仍位于原处：%s
+Normal Hair
+	普通头发
+1 (Smaller)
+	1（较小）
+5 (As Is)
+	5（原样）
+9 (Larger)
+	9（较大）
+1 (Shorter)
+	1（较短）
+9 (Longer)
+	9（较长）
+Red
+	红色
+Violet
+	紫罗兰色
+Green
+	绿色
+Pink
+	粉色
+Blue (As Is)
+	蓝色（原样）
+Cyan
+	青色
+Purple
+	紫色
+Grey
+	灰色
+Silver
+	银色
+White
+	白色
+Light Natural
+	浅自然色
+Lighter Natural
+	更浅的自然色
+Natural (As Is)
+	自然色（原样）
+Darker Natural
+	更深的自然色
+Dark Natural
+	深自然色
+Black
+	黑色
+Hips
+	髋部
+Legs
+	腿部
+Waist
+	腰部
+Butt
+	臀部
+Bust
+	胸部
+Biceps
+	二头肌
+Arms
+	手臂
+Neck
+	颈部
+Skirt
+	裙子
+Sari Color
+	纱丽颜色
+Fur Color
+	毛皮颜色
+%s has no %s: not the Body Sculpting version this launcher knows (4.0.5).
+	%s 中没有 %s：不是此启动器所知的 Body Sculpting 版本（4.0.5）。
+%s has no XIII_Sculpting.bin.
+	%s 中没有 XIII_Sculpting.bin。
+Body Sculpting imported. Pick the shapes on Features & Mods, then Apply Sculpting.
+	已导入 Body Sculpting。请在“功能与模组”中选择体形，然后点击“应用塑形”。
+Body Sculpting imported
+	已导入 Body Sculpting
+an if the launcher does not read: %s %s %s
+	启动器无法读取的 if：%s %s %s
+the batch file does not end
+	批处理文件没有结尾
+the model file %s is not there
+	模型文件 %s 不存在
+an echo into another file: %q
+	向其他文件输出的 echo：%q
+Default
+	默认
+a goto without a label
+	没有标签的 goto
+a call without a label
+	没有标签的 call
+a call to a missing label :%s
+	调用了不存在的标签 :%s
+a question the launcher does not know: %q
+	启动器不认识的问题：%q
+%q is not one of %q's keys
+	%q 不是 %q 的可选键之一
+a set /A the launcher does not read: %q
+	启动器无法读取的 set /A：%q
+a set the launcher does not read: %q
+	启动器无法读取的 set：%q
+a command the launcher does not run: %q
+	启动器不会运行的命令：%q
+a goto to a missing label :%s
+	跳转到不存在的标签 :%s 的 goto
+Cannot read %s (import Body Sculpting again).
+	无法读取 %s（请重新导入 Body Sculpting）。
+%s has no :CONTSCULPT
+	%s 中没有 :CONTSCULPT
+%s: %s (is HD Models+ 4.1.7 imported?)
+	%s：%s（是否已导入 HD Models+ 4.1.7？）
+%s's HD Models+ Ultimate model could not be sculpted (its .txt has no SCULPTING line: HD Models+ older than the mod?).
+	无法对 %s 的 HD Models+“究极”模型进行塑形（其 .txt 中没有 SCULPTING 行：HD Models+ 版本比该模组旧？）。
+Import Body Sculpting's ZIP first.
+	请先导入 Body Sculpting 的 ZIP。
+Body Sculpting reshapes HD Models+'s Ultimate models: import HD Models+ (Features & Mods) first.
+	Body Sculpting 会重塑 HD Models+ 的“究极”模型：请先导入 HD Models+（功能与模组）。
+Copying HD Models+'s files
+	正在复制 HD Models+ 的文件
+HD Models+'s SupportFiles/FF XIII HD Models.exe is missing: import HD Models+ again.
+	HD Models+ 的 SupportFiles/FF XIII HD Models.exe 缺失：请重新导入 HD Models+。
+Cannot copy XIII_Sculpting.bin into %s.
+	无法将 XIII_Sculpting.bin 复制到 %s。
+The game's white_scr%s does not have the main characters' models.
+	游戏的 white_scr%s 中没有主要角色的模型。
+The game's %s is not the original one (another mod's model, put into the game's files?). Body Sculpting starts from the original models: restore the game's files (Steam: Verify integrity of game files) and Apply again.
+	游戏的 %s 不是原始文件（其他模组的模型被放进了游戏文件？）。Body Sculpting 需要从原始模型开始：请恢复游戏文件（Steam：验证游戏文件的完整性），然后重新应用。
+Sculpting %s
+	正在塑形 %s
+HD Models+'s Data/%s is missing: import HD Models+ again.
+	HD Models+ 的 Data/%s 缺失：请重新导入 HD Models+。
+The models tool could not make %s's model (Data\%s: exit %d). Log: %s
+	模型工具无法生成 %s 的模型（Data\%s：退出代码 %d）。日志：%s
+Every choice is as is: HD Models+'s models (or the game's) are used.
+	所有选择均为原样：使用 HD Models+ 的模型（或游戏的模型）。
+Body Sculpting applied to %d characters (HD Models+'s Ultimate models, sculpted). The game uses them the next time it starts.
+	Body Sculpting 已应用于 %d 个角色（HD Models+ 的“究极”模型，经过塑形）。游戏将在下次启动时使用它们。
+Body Sculpting applied
+	Body Sculpting 已应用
+%s did not finish within %d minutes: stopped.
+	%s 未在 %d 分钟内完成：已停止。
+%s did not finish within %d seconds: stopped.
+	%s 未在 %d 秒内完成：已停止。
+%s printed nothing for %d minutes (stalled?): stopped.
+	%s 已有 %d 分钟没有任何输出（卡住了？）：已停止。
+%s printed nothing for %d seconds (stalled?): stopped.
+	%s 已有 %d 秒没有任何输出（卡住了？）：已停止。
+(%s is still running: %d min so far)
+	（%s 仍在运行：已运行 %d 分钟）
+%s could not be stopped (it may run as administrator): the launcher no longer waits for it.
+	无法停止 %s（它可能以管理员身份运行）：启动器不再等待它。
+%s did not finish in time: stopped.
+	%s 未能及时完成：已停止。
+Translation %s is for %s, not %s: its text may not fit this game.
+	翻译 %s 是为 %s 制作的，而不是 %s：其文本可能不适合此游戏。
+Translation %s%s imported (%d text files%s): it replaces the %s text. Chosen on Features & Mods > Language; it applies the next time the game starts.
+	翻译 %s%s 已导入（%d 个文本文件%s）：它将替换%s文本。可在“功能与模组 > 语言”中选择；将在下次启动游戏时生效。
+, %d lines that cannot be used: see above
+	，%d 行无法使用：见上文
+%s, %s
+	%s，%s
+%s: %d more
+	%s：还有 %d 个
+Cannot read translation.txt from the ZIP: %s.
+	无法从 ZIP 读取 translation.txt：%s。
+%s: its translation.txt names no language it replaces (base = english, french, german, italian, spanish, japanese, koreana or tchinese).
+	%s：其 translation.txt 未指明要替换的语言（base = english、french、german、italian、spanish、japanese、koreana 或 tchinese）。
+Importing %s (%d files)
+	正在导入 %s（%d 个文件）
+Translation imported
+	翻译已导入
+%s has no translation.txt.
+	%s 中没有 translation.txt。
+%s: its translation.txt names no language it replaces.
+	%s：其 translation.txt 未指明要替换的语言。
+Cannot copy %s to %s.
+	无法将 %s 复制到 %s。
+Cannot write %s
+	无法写入 %s
+No text in %s.
+	%s 中没有文本。
+Cannot write in %s
+	无法在 %s 中写入
+%d text files left out: not the game's text layout (placeholders such as "event test").
+	已略过 %d 个文本文件：不符合游戏的文本布局（含有“event test”之类的占位文本）。
+Exported %d text files of the %s text to %s.
+	已导出 %d 个%s文本文件到 %s。
+Text exported
+	文本已导出
+None
+	无
+Export Text…
+	导出文本…
+A pack of translated text (menus, subtitles, all of it): Export Text… writes the game's to start one
+	翻译文本包（菜单、字幕，全部文本）：“导出文本…”会写出游戏的文本，作为制作翻译包的起点
+Replaces the %s text%s%s
+	替换%s文本%s%s
+, by 
+	，作者 
+cannot read %s
+	无法读取 %s
+Exporting the %s text (%d files)
+	正在导出%s文本（%d 个文件）
+line %d: no tab after the ID
+	第 %d 行：ID 后没有制表符
+line %d (%s): %q is not a character the game has (or a broken {..} code)
+	第 %d 行（%s）：%q 不是游戏中有的字符（或 {..} 代码已损坏）
+%d of %d
+	%d / %d
+Needs LLVM's linker, lld (e.g. brew install lld).
+	需要 LLVM 的链接器 lld（例如 brew install lld）。
+The game's brightness, not the cutscenes' (a gain: black stays black); no Build needed
+	游戏本体的亮度，不含过场动画（增益：黑色保持黑色）；无需“构建”
+The game's contrast about mid-gray; no Build needed
+	游戏本体的对比度，以中灰为基准；无需“构建”
+The game's color strength: above 100% for richer colors; no Build needed
+	游戏本体的色彩浓度：高于 100% 色彩更鲜艳；无需“构建”
+Output Resolution:
+	输出分辨率：
+Internal Resolution:
+	内部分辨率：
+Native (the Output Resolution)
+	原生（输出分辨率）
+The game drawn at %d x %d, upscaled by %s to %d x %d: faster, a little softer; no Build needed
+	游戏以 %d x %d 绘制，由 %s 放大到 %d x %d：更快，略柔和；无需“构建”
+DLSS / FSR at the Output Resolution: anti-aliasing only; lower is faster; no Build needed
+	输出分辨率下的 DLSS / FSR：仅抗锯齿；越低越快；无需“构建”
+AMD FSR 4.1 on Radeon RX 6000 / 7000 / 9000, FSR 4.1 Lite on Ryzen AI 300 / 400 and Z2 handhelds (AMD's DLL picks the model by GPU; files downloaded once; FSR 3.1 on other GPUs)
+	Radeon RX 6000 / 7000 / 9000 上为 AMD FSR 4.1，Ryzen AI 300 / 400 与 Z2 掌机上为 FSR 4.1 Lite（由 AMD 的 DLL 按 GPU 选择模型；文件只下载一次；其他 GPU 使用 FSR 3.1）
+AMD FSR 3.1 (temporal; AMD's DLL)
+	AMD FSR 3.1（时间性；AMD 的 DLL）
+AMD FSR 3.1 (temporal)
+	AMD FSR 3.1（时间性）
+%dp (%d%%)
+	%dp（%d%%）
+FSR 4.1 / Lite (AMD)
+	FSR 4.1 / Lite（AMD）
+DLSS 4 (J)
+	DLSS 4（J）
+DLSS 4 (K)
+	DLSS 4（K）
+DLSS 4.5 (L)
+	DLSS 4.5（L）
+DLSS 4.5 (M)
+	DLSS 4.5（M）
+NVIDIA DLSS 4, preset J: the same cost as K, less ghosting in some scenes
+	NVIDIA DLSS 4，预设 J：开销与 K 相同，某些场景中拖影更少
+NVIDIA DLSS 4, preset K: the default DLSS 4, lighter on RTX 20 and 30 GPUs
+	NVIDIA DLSS 4，预设 K：默认的 DLSS 4，在 RTX 20 和 30 系列 GPU 上更轻量
+NVIDIA DLSS 4.5, preset L: the best quality, a little costlier than M
+	NVIDIA DLSS 4.5，预设 L：画质最佳，开销比 M 略高
+NVIDIA DLSS 4.5, preset M: close to L for less, may shimmer in foliage
+	NVIDIA DLSS 4.5，预设 M：接近 L 但开销更低，植被可能闪烁
+the build failed
+	构建失败
+Display:
+	显示器：
+Primary (Default)
+	主显示器（默认）
+Display 1
+	显示器 1
+Display 2
+	显示器 2
+Display 3
+	显示器 3
+Display 4
+	显示器 4
+Last Used
+	上次使用
+Opens where the window was when the game last closed
+	在上次关闭游戏时窗口所在的位置打开
+Opens on that display (the primary if it is not connected); fullscreen there too
+	在该显示器上打开（未连接时使用主显示器）；全屏也在那里
+Opens on the system's main display
+	在系统的主显示器上打开
+Keep Mouse in Window:
+	将鼠标限制在窗口内：
+The pointer cannot leave the game's window while it has the focus (Alt+Tab still works)
+	游戏窗口获得焦点时，指针无法离开窗口（Alt+Tab 仍然可用）
+The pointer moves freely to other displays
+	指针可以自由移动到其他显示器
+Field of View:
+	视野:
+The 3D view's field of view, 100% being the game's own: higher shows more, lower zooms in
+	3D 画面的视野：100% 为游戏原本的视野，越高显示越广，越低则拉近
+Compiling %d of %d files, %d at a time (%d cores, but %d MB of memory free)
+	正在编译 %d / %d 个文件，每次 %d 个（%d 个核心，但可用内存只有 %d MB）
+Files that stopped compiling without a message: %d -- compiling them again, one at a time
+	未显示消息就停止编译的文件：%d -- 逐个重新编译
+Compiling again: %d of %d (%s)
+	重新编译：%d / %d（%s）
+The computer ran out of memory: close other programs, or make the page file larger, and Build again.
+	电脑内存不足：请关闭其他程序，或加大页面文件，然后再次构建。
+The compiler crashed: Build again; if it keeps happening, Clear Cache and Build (it then installs the compiler again if needed).
+	编译器崩溃：请再次构建；若持续发生，请清除缓存后构建（必要时会重新安装编译器）。
+A file the compiler needs is missing (a security program may have removed it): Clear Cache, then Build.
+	缺少编译器需要的文件（可能被安全软件移除）：请清除缓存，然后构建。
+It was stopped (or could not be waited for). A security program may have stopped it: allow the launcher's folder, then Build again.
+	它被停止了（或无法等待其结束）。可能是安全软件停止了它：请允许启动器的文件夹，然后再次构建。
+Most likely the computer ran out of memory, or a security program stopped it: close other programs and Build again.
+	很可能是内存不足，或被安全软件停止：请关闭其他程序后再次构建。
+FFmpeg: unpacked the launcher's own again (%s): it was missing or changed
+	FFmpeg：已重新解压启动器自带的版本（%s）：它不见了或被更改
+FFmpeg: the launcher's own could not be written to %s. Is the disk full, or did a security program block it? Allow that folder in it, then try again.
+	FFmpeg：无法将启动器自带的版本写入 %s。磁盘已满，或被安全软件拦截？请在其中允许该文件夹，然后再试一次。
+FFmpeg: %s cannot do this (it lacks an encoder or decoder needed)
+	FFmpeg：%s 无法执行（缺少所需的编码器或解码器）
+FFmpeg: using %s instead
+	FFmpeg：改用 %s
+FFmpeg: none found. Install FFmpeg (Home > Requirements), then try again.
+	FFmpeg：找不到。请安装 FFmpeg（主页 > 需求），然后再试一次。
+FFmpeg: none of these could be used: %s. Install FFmpeg (Home > Requirements: Install it for me), or allow the launcher's folder in your security program, then try again.
+	FFmpeg：以下都无法使用：%s。请安装 FFmpeg（主页 > 需求：帮我安装），或在安全软件中允许启动器的文件夹，然后再试一次。
+FFmpeg could not be started: %s%s. If a security program (antivirus) blocked or removed it, allow that file or the launcher's folder, then try again.
+	无法启动 FFmpeg：%s%s。若是安全软件（杀毒）拦截或移除了它，请允许该文件或启动器的文件夹，然后再试一次。
+FFmpeg (%s) stopped at once (exit code %d).
+	FFmpeg（%s）立即退出了（退出代码 %d）。
+FFmpeg (%s) stopped at once under Wine (exit code %d).
+	FFmpeg（%s）在 Wine 下立即退出了（退出代码 %d）。
+FFmpeg ready: %s
+	FFmpeg 已就绪：%s
+Wine cannot run FFmpeg (%s; exit code %d).
+	Wine 无法运行 FFmpeg（%s；退出代码 %d）。
+Saves per Steam Account: each account's Steam Cloud saves go into its own folder (steam_<account>) in %s
+	按 Steam 账号分开存档：每个账号的 Steam 云存档会放到 %s 中各自的文件夹（steam_<账号>）
+21:9, 32:9 and 48:9: the 3D drawn across the whole width
+	21:9、32:9 和 48:9：3D 画面横跨整个宽度
+21:9, 32:9 and 48:9: the 3D across the whole width; the menus, HUD and movies keep their 16:9 shape in the middle
+	21:9、32:9 和 48:9：3D 横跨整个宽度；菜单、HUD 和影片在中央保持 16:9
+The game's folder is not set: press Browse… on the Home tab and choose the game's folder.
+	未设置游戏文件夹：请在主页选项卡中点击“浏览…”并选择游戏文件夹。
+The game is not in the folder that is set: press Browse… on the Home tab and choose the game's folder.
+	所设置的文件夹中没有游戏：请在主页选项卡中点击“浏览…”并选择游戏文件夹。
+Built %s: install it on the iPhone / iPad with a sideloading tool (AltStore, SideStore, Sideloadly); %s says how, and where the game's files go.
+	已构建 %s：请使用侧载工具（AltStore、SideStore、Sideloadly）安装到 iPhone / iPad；%s 说明了方法以及游戏文件的存放位置。
+iPhone XS / XR, iPad 8 and later (Default)
+	iPhone XS / XR、iPad 8 及更新机型（默认）
+iPhone 12, iPad Air 4 and later (A14)
+	iPhone 12、iPad Air 4 及更新机型（A14）
+iPad Pro / Air with M1 and later
+	搭载 M1 及更新芯片的 iPad Pro / Air
+iPhone / iPad, iOS 15 or newer: an .ipa to sideload (AltStore, SideStore); needs Apple's iPhoneOS SDK
+	iPhone / iPad，iOS 15 或更高版本：用于侧载的 .ipa（AltStore、SideStore）；需要 Apple 的 iPhoneOS SDK
+iOS SDK: %s
+	iOS SDK：%s
+iOS SDK:
+	iOS SDK：
+Found
+	已找到
+1 .dat file in this folder.
+	此文件夹中有 1 个 .dat 文件。
+%d .dat files in this folder.
+	此文件夹中有 %d 个 .dat 文件。
+Needs Apple's iPhoneOS SDK (iPhoneOS<version>.sdk: from Xcode on a Mac -- xcrun --sdk iphoneos --show-sdk-path) in %s or beside the launcher.
+	需要 Apple 的 iPhoneOS SDK（iPhoneOS<version>.sdk：来自 Mac 上的 Xcode -- xcrun --sdk iphoneos --show-sdk-path），放在 %s 或启动器旁边。
+Cannot copy %s into the app.
+	无法将 %s 复制到应用中。
+This launcher carries no MoltenVK for iOS (%s).
+	此启动器未包含 iOS 版 MoltenVK（%s）。
+Cannot sign the app: %s
+	无法签名应用：%s
+Cannot write %s: %s
+	无法写入 %s：%s
+Quarter
+	四分之一
+Battle effects cost about a sixteenth of the GPU time, visibly softer; for the weakest GPUs
+	战斗特效只需约十六分之一的 GPU 时间，明显更柔和；适合最弱的 GPU
+(If %s is already on the device from an APK signed with another key -- another data folder or computer, or RecompLauncher -- Android refuses this one, and some phones only say the APK is damaged. Then uninstall the app first: the saves stay in the "%s Saves" folder on the phone, but the game files in its own folder go with it.)
+	(如果设备上已有用另一把密钥签名的 APK 安装的 %s(其他数据文件夹或电脑，或 RecompLauncher)，Android 会拒绝这个 APK，有些手机只会提示 APK 已损坏。此时请先卸载该应用：存档会保留在手机的“%s Saves”文件夹中，但应用自身文件夹里的游戏文件会一并删除。)
+A file could not be written (in use, or blocked by a security program): close the game if it runs, allow the launcher's folders in the antivirus, then Build again.
+	无法写入某个文件(正在使用，或被安全软件阻止)：如果游戏正在运行请关闭，在杀毒软件中允许启动器的文件夹，然后重新构建。
+A file the link needs is missing (a security program may have removed it, or an earlier build was stopped half-way): Clear Cache, then Build again.
+	链接所需的某个文件缺失(可能被安全软件删除，或上次构建中途被中断)：清除缓存，然后重新构建。
+Copy Log
+	复制日志
+Open Log
+	打开日志
+Options Menu
+	选项菜单
+Puts the whole log on the clipboard: paste it into a bug report.
+	将整个日志复制到剪贴板：粘贴到错误报告中。
+Some functions were not found: the compiled files are from another launcher version or compiler, or are damaged. Clear Cache, then Build again; if it stays, send the whole log (Copy Log) with a bug report.
+	找不到某些函数：编译出的文件来自其他版本的启动器或其他编译器，或已损坏。清除缓存，然后重新构建；如果问题仍在，请将整个日志(复制日志)随错误报告一起发送。
+The APK signing key of %s is used (copied here): the APK installs over the app that folder's builds signed.
+	使用 %s 的 APK 签名密钥(已复制到此处)：APK 可覆盖安装由该文件夹的构建签名的应用。
+The compiler (%s) is too old or not the one the launcher expects: Check again on the Home tab offers to install a newer one (LLVM-MinGW), or pick another with Choose clang.
+	编译器(%s)太旧，或不是启动器所需的那个：主页标签中的“重新检查”可安装较新的版本(LLVM-MinGW)，或用“选择 clang”选择其他编译器。
+The controller buttons that open the in-game options menu. F1 on the keyboard always opens it.
+	打开游戏内选项菜单的手柄按键。键盘上的 F1 始终可以打开。
+The disk is full: free some space on the drive of the data folder and of the output folder, then Build again.
+	磁盘已满：请在数据文件夹和输出文件夹所在的驱动器上释放空间，然后重新构建。
+The linker (%s, run through Clang) could not be started%s. Is it still there, or did a security program block or remove it? Check again (Home) re-checks it.
+	无法启动链接器(%s，经由 Clang 运行)%s。它还在吗？是否被安全软件阻止或删除？主页上的“重新检查”会再次检查它。
+The linker ran out of memory: close other programs, then Build again.
+	链接器内存不足：请关闭其他程序，然后重新构建。
+The linker stopped without a message (exit code %s). %s
+	链接器在没有任何消息的情况下停止(退出代码 %s)。%s
+The whole log: %s
+	完整日志：%s
+Snapdragon 8cx Gen 3 (Surface Pro 9 5G and alike)
+	Snapdragon 8cx Gen 3(Surface Pro 9 5G 等)
+Snapdragon X Elite / Plus (Copilot+ PCs)
+	Snapdragon X Elite / Plus(Copilot+ PC)
+Windows 11 on ARM with Vulkan drivers (Snapdragon PCs): a folder with the game's exe
+	带 Vulkan 驱动的 ARM 版 Windows 11(骁龙 PC)：一个含游戏 exe 的文件夹
+Needs LLVM-MinGW (github.com/mstorsjo/llvm-mingw, the release for this computer): put its bin folder in PATH, then Check again on the Home tab.
+	需要 LLVM-MinGW(github.com/mstorsjo/llvm-mingw，适用于本电脑的版本)：将其 bin 文件夹加入 PATH，然后在主页标签中点“重新检查”。
+Needs LLVM's linker (ld.lld) beside LLVM-MinGW's Clang: is that LLVM-MinGW whole?
+	需要在 LLVM-MinGW 的 Clang 旁有 LLVM 链接器(ld.lld)：这个 LLVM-MinGW 完整吗？
+Windows ARM64 needs LLVM-MinGW (its Clang has Windows on ARM's files): installing it
+	Windows ARM64 需要 LLVM-MinGW(其 Clang 带有 ARM 版 Windows 的文件)：正在安装
+LLVM-MinGW was installed, but its Clang has no Windows on ARM files.
+	LLVM-MinGW 已安装，但其 Clang 没有 ARM 版 Windows 的文件。
+LLVM-MinGW at Build
+	构建时安装 LLVM-MinGW
+Windows on ARM needs LLVM-MinGW's Clang: the Build downloads and installs it first (once).
+	ARM 版 Windows 需要 LLVM-MinGW 的 Clang：构建时会先下载并安装它(仅一次)。
+This launcher's APK files for %s are damaged (%s: AndroidManifest.xml is not compiled). Please report it: an APK made from them would not install.
+	此启动器用于 %s 的 APK 文件已损坏(%s：AndroidManifest.xml 未编译)。请报告此问题：用它们制作的 APK 无法安装。
+Android 10 or newer, 64-bit ARM, Vulkan: an APK to install (new: not yet tried on a phone)
+	Android 10 或更新版本、64 位 ARM、Vulkan：可安装的 APK(新功能：尚未在手机上试过)
+The compiler found before (%s) is no longer there: looking again.
+	之前找到的编译器(%s)已不存在:正在重新查找。
+Downloading LLVM-MinGW again (the launcher's own compiler, which was deleted).
+	正在重新下载 LLVM-MinGW(启动器自带的编译器,已被删除)。
+Game Data in App:
+	游戏数据内置于 App:
+Your game folder goes into the APKs (the app and its data APKs): nothing to copy to the phone
+	游戏文件夹会放进 APK（App 本体及其数据 APK）：无需再复制到手机
+Your game folder goes into the app: nothing to copy to the iPhone / iPad
+	游戏文件夹会放进 App：无需再复制到 iPhone / iPad
+Off: only the program; copy the game folder to the device yourself (README.txt)
+	关闭：只有程序；游戏文件夹需自行复制到设备（README.txt）
+Cutscenes in the App:
+	过场动画内置于 App:
+Off: no cutscenes (a much smaller app)
+	关闭：没有过场动画（App 小很多）
+The converted cutscenes (Convert Movies, Home tab) go in too
+	转换后的过场动画（主页标签的“转换视频”）也会放进去
+The game's own movie files go in whole (a much bigger app)
+	游戏原本的视频文件会整个放进去（App 大很多）
+Cannot read %s back.
+	无法读回 %s。
+%s would pass 4 GB.
+	%s 会超过 4 GB。
+%s: %.1f of %.1f GB
+	%s：%.1f / %.1f GB
+No APK files for Android in the data folder.
+	数据文件夹中没有 Android 的 APK 文件。
+This launcher's APK manifest cannot be read (its package and version): no data APKs.
+	无法读取此启动器的 APK 清单（包名与版本）：不会生成数据 APK。
+No converted cutscenes (Convert Movies, Home tab) in the game folder: the app has none.
+	游戏文件夹中没有转换后的过场动画（主页标签的“转换视频”）：App 不含过场动画。
+The game's files are as at the last Build: its %d data APK(s) kept.
+	游戏文件与上次构建时相同：保留 %d 个数据 APK。
+Writing the game's files into %d data APK(s): %.1f GB
+	正在把游戏文件写入 %d 个数据 APK：%.1f GB
+Writing the game into the APKs
+	正在把游戏写入 APK
+Writing the .ipa
+	正在写入 .ipa
+Signing the game's files
+	正在签名游戏文件
+The game's files go into the app: %d files, %.1f GB%s
+	游戏文件会放进 App：%d 个文件，%.1f GB%s
+(no cutscenes)
+	（无过场动画）
+No %s in %s: is the game folder right (Home tab)?
+	%s 不在 %s 中：游戏文件夹正确吗（主页标签）？
+Cannot read the folder %s.
+	无法读取文件夹 %s。
+cannot read the game's files (or stopped)
+	无法读取游戏文件（或已停止）
+cannot write _CodeSignature/CodeResources
+	无法写入 _CodeSignature/CodeResources
+cannot write the .ipa (or stopped)
+	无法写入 .ipa（或已停止）
+Turnip Driver:
+	Turnip 驱动：
+Mesa's Turnip for Adreno GPUs (Qualcomm, 6xx and newer) in place of the phone's own; other phones keep theirs
+	在 Adreno GPU（Qualcomm，6xx 及更新）上以 Mesa 的 Turnip 代替手机自己的驱动；其他手机仍用自己的
+Off: the phone's own Vulkan driver
+	关闭：手机自己的 Vulkan 驱动
+Handheld
+	掌机
+Handheld and tablet screens (3:2, 1:1, 8:7, iPad): the whole screen, the view taller than at 16:9 (the HUD keeps its 16:9 shape; movies letterboxed)
+	掌机与平板屏幕（3:2、1:1、8:7、iPad）：使用整个屏幕，视野比 16:9 更高（HUD 保持 16:9 的形状；影片加黑边）
