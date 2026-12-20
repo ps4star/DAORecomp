@@ -43,7 +43,7 @@ A **Build** compiles only what changed since the last one, so a second Build is 
 
 ## Requirements
 
-- **Dragon Age: Origins - Ultimate Edition**, with `bin_ship/DAOrigins.exe` version 1.05 unmodified (the launcher checks it). Verified with the GOG edition (2.0.0.3). Another edition works if its `DAOrigins.exe` is that same file; the launcher tells you if it isn't.
+- **Dragon Age: Origins - Ultimate Edition** (version 1.05). Verified with the GOG edition (2.0.0.3). The launcher checks that the folder has `bin_ship/DAOrigins.exe`, `packages/core` and `modules/single player` (by name, in any letter case), and compares only the code and data of `DAOrigins.exe`, the one file the recomp is made from, with the 1.05 program. Its other bytes (a large-address-aware patch, for example) and every other file can differ. Another edition works if its `DAOrigins.exe` holds that same program; the launcher tells you if it doesn't.
 - **Clang** (the C compiler the game is built with). On Windows: LLVM-MinGW (the launcher offers to download it) or MSYS2's Clang; Visual C++ can't build the game. On Linux: `clang`. On macOS: Apple's command line tools (`xcode-select --install`).
 - **A GPU with Vulkan** (1.0 or newer; 1.3 is best).
 - **SDL2 (Linux):** the launcher's window and the game both use it; the launcher offers to install it when it is missing. The macOS app carries its own.

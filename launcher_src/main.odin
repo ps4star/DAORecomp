@@ -65,6 +65,9 @@ refresh_game :: proc(t: ^Task) {
 	g := Game_State{checked = true}
 	if !is_game_dir(settings.game_dir) {
 		g.why = settings.game_dir == "" ? "not found: choose its folder" : "that folder has no DAOrigins.exe"
+	} else if miss := game_missing(settings.game_dir); miss != "" {
+		g.why = strings.clone(fmt.tprintf("that folder has no %s", miss))
+		logf(t, "Game: %s (%s)", settings.game_dir, g.why)
 	} else {
 		set_status(t, -1, "Checking the game")
 		ok, why, edition := check_game_exe(game_exe(settings.game_dir))

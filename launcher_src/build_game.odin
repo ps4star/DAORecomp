@@ -71,6 +71,11 @@ build_task :: proc(t: ^Task, spec: Build_Spec = {}) {
 	game := settings.game_dir
 	exe := game_exe(game)
 	set_status(t, 0, "Checking the game")
+	if miss := game_missing(game); miss != "" {
+		logf(t, "%s cannot be used: it has no %s.", game, miss)
+		t.failed = true
+		return
+	}
 	if ok, why, _ := check_game_exe(exe); !ok {
 		logf(t, "%s cannot be used: %s.", exe, why)
 		t.failed = true

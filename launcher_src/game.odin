@@ -98,23 +98,93 @@ steam_manifest :: proc(game: string) -> string {
 	return ""
 }
 
-// The Steam release's exe, as SHA-256 (the whole file: the runtime checks the translated code's own data hash again at
-// start)
-GAME_EXE_SHA256 :: "2346caee611002d4dff6ecef68eb315b63a37004dd98b39c11a9c26c0b45bfb3" // (GOG 2.0.0.3: DAOrigins.exe 1.05, 2011-11-02)
+// What a Dragon Age: Origins folder must hold (any edition, any store: the names only, no bytes compared): the exe,
+// the core package and the single-player module. Matched without case (a copy from Windows onto a case-sensitive disk).
+GAME_REQUIRED :: [?]string{"bin_ship/DAOrigins.exe", "packages/core", "modules/single player"}
 
+// the first of the required names the folder lacks ("" when it has them all)
+game_missing :: proc(dir: string) -> string {
+	for rel in GAME_REQUIRED {
+		at := dir
+		for part in strings.split(rel, "/", context.temp_allocator) {
+			found := ""
+			if list, err := os.read_all_directory_by_path(at, context.temp_allocator); err == nil {
+				for e in list {if strings.equal_fold(e.name, part) {found = e.fullpath; break}}
+			}
+			if found == "" {return rel}
+			at = found
+		}
+	}
+	return ""
+}
+
+// DAOrigins.exe is the one file whose bytes matter: the translated code reads its data (its sections are loaded as the
+// game's image), so they must be the build it was translated from. Only what the game itself checks when it starts
+// (src/runtime/xrc_rt.c) is compared -- a FNV-1a 64 over the data ranges of the loaded image, the ranges and the hash
+// read from the bundled dispatch table (gen/xrc_table.c) -- not the whole file: a 4GB (large address aware) patch, a
+// new signature or other header bytes are fine (2026-12-20, a macOS player's GOG copy failed the whole-file SHA-256).
+// Every other file of the install is used as it is, whatever its bytes (the middleware DLLs are the runtime's own C,
+// src/runtime/hle_*.c -- none of the install's DLLs is loaded). The runtime ignores the exe's large-address flag
+// (xrc_rt.c reserve_guest: DAO always gets the 2 GB layout), so a 4GB-patched exe runs as the original.
 check_game_exe :: proc(exe: string) -> (ok: bool, why: string, edition: string) {
+	table, tok := bundle_read("gen/xrc_table.c", context.temp_allocator)
+	if !tok {return false, "the launcher's sources are damaged (no dispatch table)", ""}
+	t := string(table)
+	at := strings.index(t, "xrc_hash_ranges[] = {")
+	hat := strings.index(t, "xrc_data_hash = 0x")
+	if at < 0 || hat < 0 || hat + 34 > len(t) {return false, "the launcher's sources are damaged (no exe check)", ""}
+	want, _ := strconv.parse_u64_of_base(t[hat + 18:hat + 34], 16)
+	Range :: struct {va, n: u32}
+	ranges := make([dynamic]Range, context.temp_allocator)
+	rest := t[at:]
+	if e := strings.index(rest, "};"); e >= 0 {rest = rest[:e]}
+	for line in strings.split_lines(rest, context.temp_allocator) {
+		l := strings.trim_space(line)
+		if !strings.has_prefix(l, "{0x") || len(l) < 12 {continue}
+		va, _ := strconv.parse_u64_of_base(l[3:11], 16)
+		comma := strings.index(l, ",")
+		if comma < 0 {continue}
+		n, _ := strconv.parse_u64(strings.trim(l[comma + 1:], " }"))
+		append(&ranges, Range{u32(va), u32(n)})
+	}
+	if len(ranges) == 0 {return false, "the launcher's sources are damaged (no exe check)", ""}
 	d, err := os.read_entire_file(exe, context.temp_allocator)
 	if err != nil {return false, "it cannot be read", ""}
+	u32le :: proc(d: []u8, o: int) -> u32 {return u32(d[o]) | u32(d[o + 1]) << 8 | u32(d[o + 2]) << 16 | u32(d[o + 3]) << 24}
 	if len(d) < 0x400 || d[0] != 'M' || d[1] != 'Z' {return false, "it is not a Windows program", ""}
-	sum: [32]u8
-	c: sha2.Context_256
-	sha2.init_256(&c)
-	sha2.update(&c, d)
-	sha2.final(&c, sum[:])
-	hex := strings.builder_make(context.temp_allocator)
-	for b in sum {fmt.sbprintf(&hex, "%02x", b)}
-	if strings.to_string(hex) != GAME_EXE_SHA256 {
-		return false, fmt.tprintf("a different version of the game or a modified copy, SHA-256 %s…. This launcher needs the Steam release's own %s: in Steam, Properties > Installed Files > Verify integrity of game files", strings.to_string(hex)[:16], filepath.base(exe)), ""
+	pe := int(u32le(d, 0x3c))
+	if pe < 0 || pe + 248 > len(d) || u32le(d, pe) != 0x4550 {return false, "it is damaged (no PE header)", ""}
+	nsec := int(u32le(d, pe + 6) & 0xffff)
+	base := u32le(d, pe + 24 + 28)
+	sh := pe + 24 + int(u32le(d, pe + 20) & 0xffff)
+	if sh + 40 * nsec > len(d) {return false, "it is damaged (its section table is cut short)", ""}
+	// each range's bytes as the game loads them: a section's file bytes (its raw size, or its virtual size when that is
+	// smaller), zeros past them
+	h: u64 = 0xcbf29ce484222325
+	for r in ranges {
+		for k in 0 ..< r.n {
+			a := r.va + k
+			v: u8 = 0
+			for i in 0 ..< nsec {
+				o := sh + 40 * i
+				sva := base + u32le(d, o + 12)
+				vsz, rawsz, raw := u32le(d, o + 8), u32le(d, o + 16), u32le(d, o + 20)
+				sz := rawsz < vsz || vsz == 0 ? rawsz : vsz
+				if int(raw) + int(sz) > len(d) {sz = len(d) > int(raw) ? u32(len(d) - int(raw)) : 0}
+				if a >= sva && a - sva < sz {v = d[int(raw) + int(a - sva)]}
+			}
+			h = (h ~ u64(v)) * 0x100000001b3
+		}
+	}
+	if h != want {
+		sum: [32]u8
+		c: sha2.Context_256
+		sha2.init_256(&c)
+		sha2.update(&c, d)
+		sha2.final(&c, sum[:])
+		hex := strings.builder_make(context.temp_allocator)
+		for b in sum[:8] {fmt.sbprintf(&hex, "%02x", b)}
+		return false, fmt.tprintf("another build of the game than the one this was made from (data hash %016x, expected %016x; SHA-256 %s…): its program data differs, not just its header. DAORecomp is made from the GOG Ultimate Edition's DAOrigins.exe (1.05, installer 2.0.0.3); a mod or patcher that changed more than its header needs the original exe back -- if yours is an unmodified copy from a store, please report the hashes above so that build can be supported", h, want, strings.to_string(hex)), ""
 	}
 	return true, "", "EN"
 }
