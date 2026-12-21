@@ -51,6 +51,19 @@ registry_steam_path :: proc() -> string {
 	return s
 }
 
+// GOG's record of the game's folder (GOG Galaxy and GOG's offline installer both write it:
+// HKLM\SOFTWARE\WOW6432Node\GOG.com\Games\1949616134 path), or ""
+registry_gog_path :: proc() -> string {
+	for key in ([]string{`SOFTWARE\WOW6432Node\GOG.com\Games\1949616134`, `SOFTWARE\GOG.com\Games\1949616134`}) {
+		buf: [1024]u16
+		size := win.DWORD(size_of(buf))
+		if win.RegGetValueW(win.HKEY_LOCAL_MACHINE, win.utf8_to_wstring(key, context.temp_allocator), win.L("path"), win.RRF_RT_REG_SZ, nil, &buf, &size) != 0 {continue}
+		s, _ := win.wstring_to_utf8(win.wstring(&buf[0]), -1, context.temp_allocator)
+		if s != "" {return s}
+	}
+	return ""
+}
+
 // a web page in the player's browser
 open_url :: proc(url: string) {
 	win.ShellExecuteW(nil, win.L("open"), win.utf8_to_wstring(url, context.temp_allocator), nil, nil, win.SW_SHOWNORMAL)

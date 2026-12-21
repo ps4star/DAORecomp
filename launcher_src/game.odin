@@ -67,7 +67,54 @@ find_game :: proc() -> string {
 		if err != nil {continue}
 		for e in list {if is_game_dir(e.fullpath) {return strings.clone(e.fullpath)}}
 	}
+	for d in gog_dirs() {if is_game_dir(d) {return strings.clone(d)}}
 	return ""
+}
+
+// Where a GOG copy is (2026-12-20; every GOG build from 2016 on runs, game.odin OTHER_EDITIONS): Windows -- the folder GOG
+// recorded in the registry (GOG Galaxy and the offline installer), then their default folders (Galaxy: Program
+// Files\GOG Galaxy\Games\Dragon Age Origins; the installer: C:\GOG Games\Dragon Age Origins); Linux and macOS -- the
+// Heroic Games Launcher's GOG installs (gog_store/installed.json "install_path") and its default folder ~/Games/Heroic.
+gog_dirs :: proc() -> [dynamic]string {
+	r := make([dynamic]string, context.temp_allocator)
+	names := []string{"Dragon Age Origins", "Dragon Age Origins - Ultimate Edition"}
+	when ODIN_OS == .Windows {
+		if p := registry_gog_path(); p != "" {append(&r, p)}
+		for env in ([]string{"ProgramFiles(x86)", "ProgramFiles"}) {
+			if v := os.get_env(env, context.temp_allocator); v != "" {for n in names {append(&r, pjoin({v, "GOG Galaxy", "Games", n}, context.temp_allocator))}}
+		}
+		sd := os.get_env("SystemDrive", context.temp_allocator)
+		if sd == "" {sd = "C:"}
+		for n in names {append(&r, pjoin({strings.concatenate({sd, `\`}, context.temp_allocator), "GOG Games", n}, context.temp_allocator))}
+	} else {
+		home := os.get_env("HOME", context.temp_allocator)
+		cfgs: []string
+		when ODIN_OS == .Darwin {
+			cfgs = {pjoin({home, "Library", "Application Support", "heroic"}, context.temp_allocator)}
+		} else {
+			cfgs = {pjoin({home, ".config", "heroic"}, context.temp_allocator), pjoin({home, ".var", "app", "com.heroicgameslauncher.hgl", "config", "heroic"}, context.temp_allocator)}
+		}
+		for cfg in cfgs {
+			d, err := os.read_entire_file(pjoin({cfg, "gog_store", "installed.json"}, context.temp_allocator), context.temp_allocator)
+			if err != nil {continue}
+			rest := string(d)
+			for {
+				at := strings.index(rest, `"install_path"`)
+				if at < 0 {break}
+				rest = rest[at + 14:]
+				q := strings.index(rest, `"`)
+				if q < 0 {break}
+				rest = rest[q + 1:]
+				e := strings.index(rest, `"`)
+				if e < 0 {break}
+				p, _ := strings.replace_all(rest[:e], `\/`, "/", context.temp_allocator)
+				append(&r, p)
+				rest = rest[e + 1:]
+			}
+		}
+		for n in names {append(&r, pjoin({home, "Games", "Heroic", n}, context.temp_allocator))}
+	}
+	return r
 }
 
 // Steam's record of an install: steamapps/appmanifest_<app>.acf (two folders above it) whose "installdir" is the
@@ -126,6 +173,16 @@ game_missing :: proc(dir: string) -> string {
 // Every other file of the install is used as it is, whatever its bytes (the middleware DLLs are the runtime's own C,
 // src/runtime/hle_*.c -- none of the install's DLLs is loaded). The runtime ignores the exe's large-address flag
 // (xrc_rt.c reserve_guest: DAO always gets the 2 GB layout), so a 4GB-patched exe runs as the original.
+// The other GOG builds' DAOrigins.exe (2026-12-20, from GOG's public build manifests: the five builds GOG Galaxy offers
+// hold one of two): 1.05 (hotfix) 2016-07-14, (dlc) 2016-07-19, (A) 2017-03 and the offline installer 2.0.0.3 have the
+// translated one; 1.05 GOG 0.8 (2024-12) and 1.05 CompatCfg (2026-06, Galaxy's default) the same program with its load
+// configuration changed -- the CPU affinity mask (cores 0 and 1) and the SafeSEH table off: Windows' loader settings,
+// which the translation never reads. The same list in the runtime (src/runtime/xrc_rt.c xrc_other_editions).
+OTHER_EDITIONS :: [?]struct {
+	hash: u64,
+	name: string,
+}{{0x27ae30bf23ea4784, "GOG 1.05, 2024 and later builds (GOG 0.8, CompatCfg)"}}
+
 check_game_exe :: proc(exe: string) -> (ok: bool, why: string, edition: string) {
 	table, tok := bundle_read("gen/xrc_table.c", context.temp_allocator)
 	if !tok {return false, "the launcher's sources are damaged (no dispatch table)", ""}
@@ -176,6 +233,7 @@ check_game_exe :: proc(exe: string) -> (ok: bool, why: string, edition: string) 
 			h = (h ~ u64(v)) * 0x100000001b3
 		}
 	}
+	for e in OTHER_EDITIONS {if h == e.hash {return true, "", "EN"}}
 	if h != want {
 		sum: [32]u8
 		c: sha2.Context_256
@@ -184,7 +242,7 @@ check_game_exe :: proc(exe: string) -> (ok: bool, why: string, edition: string) 
 		sha2.final(&c, sum[:])
 		hex := strings.builder_make(context.temp_allocator)
 		for b in sum[:8] {fmt.sbprintf(&hex, "%02x", b)}
-		return false, fmt.tprintf("another build of the game than the one this was made from (data hash %016x, expected %016x; SHA-256 %s…): its program data differs, not just its header. DAORecomp is made from the GOG Ultimate Edition's DAOrigins.exe (1.05, installer 2.0.0.3); a mod or patcher that changed more than its header needs the original exe back -- if yours is an unmodified copy from a store, please report the hashes above so that build can be supported", h, want, strings.to_string(hex)), ""
+		return false, fmt.tprintf("another build of the game than the one this was made from (data hash %016x, expected %016x; SHA-256 %s…): its program data differs, not just its header. DAORecomp is made from the GOG Ultimate Edition's DAOrigins.exe (1.05: every GOG build from 2016 on); a mod or patcher that changed more than its header needs the original exe back -- if yours is an unmodified copy from a store, please report the hashes above so that build can be supported", h, want, strings.to_string(hex)), ""
 	}
 	return true, "", "EN"
 }

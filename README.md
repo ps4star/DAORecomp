@@ -33,7 +33,7 @@ The `DAORecomp-vN-windows-x64.zip`, `-linux-x64.tar.gz` and `-linux-arm64.tar.gz
 
 ## Quick start
 
-1. **Start the launcher.** It looks for the game in Steam's libraries. If it doesn't find it (a GOG or other install), press **Browse…** and pick the game's folder: the one containing `bin_ship\DAOrigins.exe` and `packages`.
+1. **Start the launcher.** It looks for the game in Steam's libraries and in GOG's installs (GOG Galaxy and GOG's offline installer on Windows; the Heroic Games Launcher on Linux and macOS). If it doesn't find it, press **Browse…** and pick the game's folder: the one containing `bin_ship\DAOrigins.exe` and `packages`.
 2. **Install what it says is missing.** Usually that's just a C compiler. The launcher offers to install one.
 3. **Options** (optional). See [Options](#options) below.
 4. **Build.** This compiles the game, which takes a few minutes. The result is `DAORecomp.exe` (Linux: `DAORecomp`) beside the launcher, with `DAORecomp.cfg` next to it, which records where your game and saves are.
@@ -43,7 +43,7 @@ A **Build** compiles only what changed since the last one, so a second Build is 
 
 ## Requirements
 
-- **Dragon Age: Origins - Ultimate Edition** (version 1.05). Verified with the GOG edition (2.0.0.3). The launcher checks that the folder has `bin_ship/DAOrigins.exe`, `packages/core` and `modules/single player` (by name, in any letter case), and compares only the code and data of `DAOrigins.exe`, the one file the recomp is made from, with the 1.05 program. Its other bytes (a large-address-aware patch, for example) and every other file can differ. Another edition works if its `DAOrigins.exe` holds that same program; the launcher tells you if it doesn't.
+- **Dragon Age: Origins - Ultimate Edition** (version 1.05). Verified with the GOG edition: every build GOG Galaxy offers, from 2016's to the current one (2026's "CompatCfg" build; the builds since late 2024 changed only the program's load settings, not its code). The launcher checks that the folder has `bin_ship/DAOrigins.exe`, `packages/core` and `modules/single player` (by name, in any letter case), and compares only the code and data of `DAOrigins.exe`, the one file the recomp is made from, with the 1.05 program. Its other bytes (a large-address-aware patch, for example) and every other file can differ. Another edition works if its `DAOrigins.exe` holds that same program; the launcher tells you if it doesn't.
 - **Clang** (the C compiler the game is built with). On Windows: LLVM-MinGW (the launcher offers to download it) or MSYS2's Clang; Visual C++ can't build the game. On Linux: `clang`. On macOS: Apple's command line tools (`xcode-select --install`).
 - **A GPU with Vulkan** (1.0 or newer; 1.3 is best).
 - **SDL2 (Linux):** the launcher's window and the game both use it; the launcher offers to install it when it is missing. The macOS app carries its own.
