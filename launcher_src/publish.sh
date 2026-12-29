@@ -3,6 +3,7 @@
 # launcher/publish.sh release TAG [REPO]   (WSL; after launcher/build.sh all) a GitHub release of the launchers
 #                                          (REPLACE=1: every earlier release and its tag deleted first)
 # launcher/publish.sh macos TAG            (WSL) the macOS launcher again for release TAG (after a failed run)
+#                                          (MAC_RUNNER=macos-15-intel: on an Intel Mac, when no Apple silicon one is free)
 # launcher/publish.sh update TAG [REPO]    (WSL; after launcher/build.sh for all four) release TAG's launchers replaced by
 #                                          the ones in build/, its tag moved to the commit pushed last (origin/main),
 #                                          and the macOS launcher built again for it
@@ -50,7 +51,7 @@ macos_start() {
 		--data-binary @build/bundle_macos.bin "https://uploads.github.com/repos/$GH_REPO/releases/$2/assets?name=bundle_macos.bin")
 	[ "$CODE" = 201 ] || { echo "publish: uploading bundle_macos.bin failed ($CODE)"; exit 1; }
 	CODE=$(curl -s -o /dev/null -w '%{http_code}' -X POST -H "Authorization: Bearer $TOKEN" -H "Accept: application/vnd.github+json" \
-		"https://api.github.com/repos/$GH_REPO/actions/workflows/macos-launcher.yml/dispatches" -d "{\"ref\":\"main\",\"inputs\":{\"tag\":\"$1\"}}")
+		"https://api.github.com/repos/$GH_REPO/actions/workflows/macos-launcher.yml/dispatches" -d "{\"ref\":\"main\",\"inputs\":{\"tag\":\"$1\"${MAC_RUNNER:+,\"runner\":\"$MAC_RUNNER\"}}}")
 	[ "$CODE" = 204 ] || { echo "publish: starting the macOS workflow failed ($CODE): is .github/workflows/macos-launcher.yml pushed?"; exit 1; }
 	echo "macOS launcher: building on GitHub (https://github.com/$GH_REPO/actions); it adds DAORecompLauncher_macos.zip to $1"
 }

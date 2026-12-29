@@ -13,6 +13,10 @@ on:
       tag:
         description: "Release tag (it must have bundle_macos.bin)"
         required: true
+      runner: # (GitHub is short of Apple silicon Macs at times -- "not acquired by Runner", v6 -- and Intel ones are other machines)
+        description: "The Mac to build on (macos-latest, macos-15-intel): the app is for both kinds either way"
+        required: false
+        default: macos-latest
 permissions:
   contents: write
 env:
@@ -31,7 +35,7 @@ env:
   TAG: ${{ inputs.tag }}
 jobs:
   build:
-    runs-on: macos-latest # (Apple silicon; a pinned version stops working when GitHub retires it)
+    runs-on: ${{ inputs.runner || 'macos-latest' }} # (Apple silicon; a pinned version stops working when GitHub retires it)
     steps:
       - uses: actions/checkout@v4
         with:
