@@ -51,7 +51,8 @@ jobs:
           path: odin
       - name: Odin
         run: |
-          brew install llvm@20
+          # (an Intel Mac: Homebrew has no built LLVM 20 for it -- hours from source --, the image brings LLVM 18)
+          if [ "$(uname -m)" = arm64 ]; then brew install llvm@20; else export LLVM_CONFIG="$(brew --prefix llvm@18)/bin/llvm-config"; "$LLVM_CONFIG" --version; fi
           cd odin && ./build_odin.sh release
           ./odin version
       - name: MoltenVK and SDL2 (universal)
