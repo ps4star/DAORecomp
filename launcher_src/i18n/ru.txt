@@ -2475,3 +2475,13 @@ Handheld
 	Портативные
 Handheld and tablet screens (3:2, 1:1, 8:7, iPad): the whole screen, the view taller than at 16:9 (the HUD keeps its 16:9 shape; movies letterboxed)
 	Экраны портативных консолей и планшетов (3:2, 1:1, 8:7, iPad): весь экран, обзор выше, чем при 16:9 (HUD сохраняет форму 16:9; видео с полосами)
+VSync:
+	Вертикальная синхронизация (VSync):
+Off: the FPS limit alone paces the game, not the display; better for streaming to another device, but the picture may tear
+	Выкл.: темп игры задаёт только ограничение FPS, а не экран; лучше для трансляции на другое устройство, но возможны разрывы кадра
+Each frame waits for the display: no tearing
+	Каждый кадр ждёт экран: без разрывов
+The game's prompts keep showing its own keys. F1 (the options menu), F11 (fullscreen) and F12 stay where they are.
+	Подсказки игры по-прежнему показывают её собственные клавиши. F1 (меню настроек), F11 (полноэкранный режим) и F12 остаются на своих местах.
+F1, F11, F12 and the Options Menu buttons can't be hotkeys. With Boosters on, a hotkey is the Boosters' alone: the game no longer gets that key or button. Two boosters never share one: picking one that's taken swaps them. On a phone, the touch controls' buttons count as the controller's.
+	F1, F11, F12 и кнопки меню настроек нельзя назначить горячими клавишами. Когда бустеры включены, горячая клавиша принадлежит только им: игра больше не получает эту клавишу или кнопку. Два бустера никогда не делят одну клавишу: при выборе занятой они меняются местами. На телефоне кнопки сенсорного управления считаются кнопками контроллера.

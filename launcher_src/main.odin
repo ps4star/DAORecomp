@@ -990,7 +990,7 @@ draw_options :: proc(g: ^Gui, w: ^platform.Window, r: ui.Rect, build: bool) {
 			when LR {
 				note_text(g, cur == RES_DEFAULT ? "What the game's own Settings menu picks (1280 x 720 until changed there); no Build needed" : cur < RES_DEFAULT ? "In place of the game's Settings menu; lower is faster on the GPU, less sharp; no Build needed" : "In place of the game's Settings menu; higher costs GPU time; no Build needed", note, DIM)
 			} else {
-				note_text(g, asp == ASPECT_ULTRAWIDE ? "Ultrawide: in the game, F5 / F6 widen / narrow the field of view, F7 resets it; no Build needed" : cur == RES_DEFAULT ? "What the game renders at; the window can be resized; no Build needed" : cur < RES_DEFAULT ? "Lower is faster on the GPU, less sharp; the window can be resized; no Build needed" : "Higher costs GPU time; the window can be resized; no Build needed", note, DIM)
+				note_text(g, cur == RES_DEFAULT ? "What the game renders at; the window can be resized; no Build needed" : cur < RES_DEFAULT ? "Lower is faster on the GPU, less sharp; the window can be resized; no Build needed" : "Higher costs GPU time; the window can be resized; no Build needed", note, DIM)
 			}
 		}
 		// Internal Resolution (with DLSS / FSR only, 2026-12-09): the height the game draws at -- the Output Resolution's shape
@@ -1110,17 +1110,23 @@ draw_options :: proc(g: ^Gui, w: ^platform.Window, r: ui.Rect, build: bool) {
 				note_text(g, a.tip, {bx, n2.y, n2.x + n2.w - bx, n2.h}, DIM)
 			}
 		}
-		// FPS (2026-12-02): Dragon Age: Origins' own limiter (30) replaced -- ovr_weiss.c m_lr_limit: the frames paced by the
-		// display's vsync when it runs at the rate, the game's clock by its refreshes (m_lr_step); 30 / 60 / over 60 /
-		// Uncapped (VSync) as XIII-2's: XRC_FPS in the .cfg (build_game.odin cfg_game_lines), no Build
+		// FPS: Dragon Age: Origins has no limiter; a rate here is a cap (vk_d3d9.c fps_cap), Uncapped (the default) leaves
+		// VSync alone. XRC_FPS in the .cfg (build_game.odin cfg_game_lines), no Build
 		{
 			_, ctrl, note := next_row(g, oi, &row, row_h, label_w, ctrl_w, "FPS:")
 			fps := FPS_CHOICES
 			names := []string{"30", "60", "Uncapped (VSync)", "120", "144", "165", "240"}
-			sel := 1
+			sel := 2
 			for f, k in fps {if settings.fps == f {sel = k}}
 			if n, ch := dropdown(g, "fps", ctrl, names, sel, active = active); ch {settings.fps = fps[n]; changed = true; game_changed = true}
-			if settings.fps == FPS_VSYNC {note_text(g, "The display's refresh rate (VSync on)", note, DIM)} else if settings.fps > 60 {note_text(g, "Needs a display at least that fast (VSync on)", note, DIM)}
+			if settings.no_vsync {} else if settings.fps == FPS_VSYNC {note_text(g, "The display's refresh rate (VSync on)", note, DIM)} else if settings.fps > 60 {note_text(g, "Needs a display at least that fast (VSync on)", note, DIM)}
+		}
+		// VSync: on (the default), each frame waits for the display; off, the FPS cap alone, or nothing with Uncapped
+		// (XRC_VSYNC=0: vk_d3d9.c make_swapchain). No Build needed; the game's F1 menu has it too, live
+		{
+			_, ctrl, note := next_row(g, oi, &row, row_h, label_w, ctrl_w, "VSync:")
+			if on, ch := toggle(g, ctrl, !settings.no_vsync, active); ch {settings.no_vsync = !on; changed = true; game_changed = true}
+			note_text(g, settings.no_vsync ? "Off: the FPS limit alone paces the game, not the display; better for streaming to another device, but the picture may tear" : "Each frame waits for the display: no tearing", note, DIM)
 		}
 		// ---- Graphics
 		section(g, oi, &row, "Graphics")
@@ -1190,8 +1196,9 @@ draw_options :: proc(g: ^Gui, w: ^platform.Window, r: ui.Rect, build: bool) {
 			Aa_M :: enum {MSAA, FXAA, TAA, FSR, FSR4, DLSS4J, DLSS4K, DLSS45L, DLSS45M}
 			AA_NAMES := [Aa_M]string{.MSAA = "MSAA", .FXAA = "FXAA (Default)", .TAA = "TAA", .FSR = "FSR 3.1", .FSR4 = "FSR 4.1 / Lite (AMD)", .DLSS4J = "DLSS 4 (J)", .DLSS4K = "DLSS 4 (K)", .DLSS45L = "DLSS 4.5 (L)", .DLSS45M = "DLSS 4.5 (M)"}
 			ms := make([dynamic]Aa_M, context.temp_allocator)
-			// (DAORecomp: no MSAA -- Dragon Age: Origins has none, its multisampled path unused (the exe's "MSAA後の描画(未使用)"),
-			// and it ignores -MSAA=: a setting of MSAA, which never did anything there, is FXAA)
+			// (DAORecomp: no MSAA row -- the game ignores -MSAA=; its own MSAA is its in-game Options > Graphics Anti-aliasing
+			// (DragonAge.ini AntialiasingLevel: a multisampled swap chain + depth, rendered and resolved by the runtime since
+			// 12-21); a setting of MSAA here, which never did anything there, is FXAA)
 			when GAME_NAME == "DAORecomp" {
 				if !settings.aa_fxaa {settings.aa_fxaa = true; changed = true; game_changed = true}
 				append(&ms, Aa_M.FXAA, Aa_M.TAA)

@@ -246,7 +246,7 @@ runtime_option_flags :: proc(spec: Build_Spec = {}) -> []string {
 // window is resizable and the picture scaled to fit it). Always passed, 1280x720 (RES_DEFAULT) too (game_args); 854x480 and
 // 960x540 below it for slow GPUs. Then the ultrawide ones (21:9, 32:9; RES_ULTRAWIDE on): the runtime draws the 3D across
 // the whole width instead of the game's 16:9 pillarbox (xrc_widescreen, hle_d3d9.c: the 13UW mod's patches, Hor+, the HUD
-// centred; F5 / F6 / F7 the field of view). 1280x540 first: an ultrawide picture with fewer pixels than 720p (691,200), for
+// centred). 1280x540 first: an ultrawide picture with fewer pixels than 720p (691,200), for
 // trying ultrawide on a slow machine. Then 16:10 (RES_16_10 on): the runtime fills them (xrc_widescreen, narrower than 16:9: the 3D Vert+, the HUD
 // 1280 x 720 centred in a taller canvas, movies letterboxed -- not the retail game's letterbox of everything); no
 // 1280x800 (the game falls back to 1280x720 for a size 1280 wide): 1200x750 instead, fewer pixels than 720p (900,000). The Aspect Ratio dropdown (Display) shows one
@@ -409,6 +409,7 @@ cfg_import :: proc() {
 	if v, ok := kv["XRC_DISPLAY"]; ok {
 		if v == "last" {settings.display = 5} else if n, nok := strconv.parse_int(v); nok && n >= 0 && n <= 4 {settings.display = n}
 	}
+	if v, ok := kv["XRC_VSYNC"]; ok {settings.no_vsync = strings.trim_space(v) == "0"}
 	if v, ok := kv["XRC_MOUSE_CONFINE"]; ok {settings.mouse_confine = flag(v)}
 	// (12-14: the keys RecompLauncher's game page has since -- WhiteRecomp #72: no Boosters there)
 	if v, ok := kv["XRC_BOOST"]; ok {settings.boost = flag(v)}

@@ -2427,3 +2427,13 @@ Handheld
 	Przenośne
 Handheld and tablet screens (3:2, 1:1, 8:7, iPad): the whole screen, the view taller than at 16:9 (the HUD keeps its 16:9 shape; movies letterboxed)
 	Ekrany konsol przenośnych i tabletów (3:2, 1:1, 8:7, iPad): cały ekran, widok wyższy niż przy 16:9 (HUD zachowuje kształt 16:9; filmy z pasami)
+VSync:
+	VSync:
+Off: the FPS limit alone paces the game, not the display; better for streaming to another device, but the picture may tear
+	Wyłączone: tempo gry wyznacza tylko limit FPS, nie ekran; lepsze do strumieniowania na inne urządzenie, ale obraz może się rwać
+Each frame waits for the display: no tearing
+	Każda klatka czeka na ekran: obraz się nie rwie
+The game's prompts keep showing its own keys. F1 (the options menu), F11 (fullscreen) and F12 stay where they are.
+	Podpowiedzi gry nadal pokazują jej własne klawisze. F1 (menu opcji), F11 (pełny ekran) i F12 pozostają bez zmian.
+F1, F11, F12 and the Options Menu buttons can't be hotkeys. With Boosters on, a hotkey is the Boosters' alone: the game no longer gets that key or button. Two boosters never share one: picking one that's taken swaps them. On a phone, the touch controls' buttons count as the controller's.
+	F1, F11, F12 i przyciski menu opcji nie mogą być skrótami. Przy włączonych Wzmocnieniach skrót należy tylko do nich: gra nie dostaje już tego klawisza ani przycisku. Dwa wzmocnienia nigdy nie dzielą skrótu: wybranie zajętego zamienia je miejscami. Na telefonie przyciski dotykowe liczą się jak przyciski kontrolera.

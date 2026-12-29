@@ -14,7 +14,7 @@ The core translation component (XRC; x86 -> C translator+re-compiler) is open so
 > DAORecomp does **not** contain the game or any copyrighted game data or assets. You need your own copy of Dragon Age: Origins - Ultimate Edition, installed.
 
 > [!NOTE]
-> This is the first release. What has been played on the port: the logos and main menu, starting and loading saves, the Dalish Elf origin (exploring, dialogue, the Elven Ruins and its fights), quick save and quick load. Much of the game hasn't been played on it yet, so please report anything that goes wrong (with the game's `DAORecomp.log`, beside it). Known: the party portraits draw their faces dark.
+> This is an early port. What has been played on the port: the logos and main menu, starting and loading saves, the Dalish Elf origin (exploring, dialogue, the Elven Ruins and its fights), quick save and quick load. Much of the game hasn't been played on it yet, so please report anything that goes wrong (with the game's `DAORecomp.log`, beside it). Known: the party portraits draw their faces dark.
 
 ## Download
 
@@ -57,6 +57,7 @@ The options are saved between sessions. **Game Options** are passed to the game 
 - **Resolution:** the launcher's **Resolution** and **Aspect Ratio** are what the game renders at. The game's own Video settings list resolutions up to 7680 x 4320 as well. **F11** switches fullscreen.
 - **GUI Scale** (Options; also **GUI SCALE** in the F1 menu, live): Dragon Age: Origins keeps its menus and HUD at a fixed size in pixels, so above 1600 x 900 they get smaller and smaller on screen. At **1.00x** (the default) they keep the size they have at 1600 x 900 at any resolution, 1440p, 4K or 8K included, drawn from their vector shapes so text and icons stay sharp; the mouse cursor is scaled to match. 0.50x to 2.00x in steps of 0.05x. Below 900 lines the game's own layout is kept.
 - **Anti-aliasing:** FXAA (default), TAA, FSR 3.1, FSR 4.1 (AMD) and DLSS (NVIDIA; its files are downloaded by the launcher, never bundled), with an Internal Resolution for upscaling.
+- **FPS** and **VSync:** with VSync on (the default) each frame waits for the display. **FPS** caps the frame rate; **Uncapped (VSync)**, the default, leaves it to the display.
 - **Brightness**, **Contrast**, **Saturation** of the game's picture, and **Music**, **Sound Effects** and **Voices** volumes.
 - **Input Map:** controller and keyboard remapping. Controllers are read through SDL2.
 - **Boosters** (Features & Mods > Boosters, off by default; no Build needed). With it on, the F1 menu's **BOOSTERS** rows turn each one on and off, as do the hotkeys you give them in **Input Map > Booster Hotkeys** (none by default: Dragon Age uses F1 to F5 and F9 itself). All start off; each change shows the states at the top left for a few seconds.
@@ -77,7 +78,7 @@ The game's Bink movies play as they are (the logos, the intro and the in-game mo
 
 ## macOS
 
-The macOS launcher is built by GitHub Actions on a Mac. It has not been run on a real Mac yet; reports are very welcome.
+The macOS launcher is built by GitHub Actions on a Mac. Players have run it on their Macs, but it is developed without one, so reports are very welcome.
 
 - **The game files:** copy the game's folder from a Windows PC (or from a CrossOver install), then pick it with **Browse…**.
 - **What Build makes:** a native game for your Mac (ARM64 on Apple silicon, x86-64 on Intel) in `~/Library/Application Support/daorecomp-launcher/game`. **Run** starts it.

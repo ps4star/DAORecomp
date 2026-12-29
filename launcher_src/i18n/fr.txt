@@ -2439,3 +2439,13 @@ Handheld
 	Portable
 Handheld and tablet screens (3:2, 1:1, 8:7, iPad): the whole screen, the view taller than at 16:9 (the HUD keeps its 16:9 shape; movies letterboxed)
 	Écrans de consoles portables et de tablettes (3:2, 1:1, 8:7, iPad) : tout l'écran, la vue plus haute qu'en 16:9 (le HUD garde sa forme 16:9 ; films avec bandes)
+VSync:
+	VSync :
+Off: the FPS limit alone paces the game, not the display; better for streaming to another device, but the picture may tear
+	Désactivé : seule la limite de FPS règle le rythme du jeu, pas l'écran ; mieux pour le streaming vers un autre appareil, mais l'image peut se déchirer
+Each frame waits for the display: no tearing
+	Chaque image attend l'écran : pas de déchirement
+The game's prompts keep showing its own keys. F1 (the options menu), F11 (fullscreen) and F12 stay where they are.
+	Les invites du jeu continuent d'afficher ses propres touches. F1 (le menu des options), F11 (plein écran) et F12 restent à leur place.
+F1, F11, F12 and the Options Menu buttons can't be hotkeys. With Boosters on, a hotkey is the Boosters' alone: the game no longer gets that key or button. Two boosters never share one: picking one that's taken swaps them. On a phone, the touch controls' buttons count as the controller's.
+	F1, F11, F12 et les boutons du menu des options ne peuvent pas être des raccourcis. Avec les Boosters activés, un raccourci n'appartient qu'aux Boosters : le jeu ne reçoit plus cette touche ou ce bouton. Deux boosters ne partagent jamais un raccourci : en choisir un déjà pris les échange. Sur un téléphone, les boutons tactiles comptent comme ceux de la manette.

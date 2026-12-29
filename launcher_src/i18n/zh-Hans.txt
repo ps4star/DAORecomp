@@ -2537,3 +2537,13 @@ Handheld
 	掌机
 Handheld and tablet screens (3:2, 1:1, 8:7, iPad): the whole screen, the view taller than at 16:9 (the HUD keeps its 16:9 shape; movies letterboxed)
 	掌机与平板屏幕（3:2、1:1、8:7、iPad）：使用整个屏幕，视野比 16:9 更高（HUD 保持 16:9 的形状；影片加黑边）
+VSync:
+	垂直同步（VSync）:
+The game's prompts keep showing its own keys. F1 (the options menu), F11 (fullscreen) and F12 stay where they are.
+	游戏的按键提示仍显示其自身的按键。F1（选项菜单）、F11（全屏）和 F12 保持不变。
+F1, F11, F12 and the Options Menu buttons can't be hotkeys. With Boosters on, a hotkey is the Boosters' alone: the game no longer gets that key or button. Two boosters never share one: picking one that's taken swaps them. On a phone, the touch controls' buttons count as the controller's.
+	F1、F11、F12 和选项菜单的按键不能用作增益功能的按键。启用增益功能时，增益功能的按键只供增益功能使用：游戏不再得到该按键。两个增益功能不会共用同一个按键：选择已被占用的按键会将两者互换。在手机上，触控按键视为手柄的按键。
+Off: the FPS limit alone paces the game, not the display; better for streaming to another device, but the picture may tear
+	关闭：只由 FPS 上限控制游戏速度，不等待显示器；更适合串流到其他设备，但画面可能撕裂
+Each frame waits for the display: no tearing
+	每一帧都等待显示器：画面不撕裂

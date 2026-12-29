@@ -2417,3 +2417,13 @@ Handheld
 	Portatile
 Handheld and tablet screens (3:2, 1:1, 8:7, iPad): the whole screen, the view taller than at 16:9 (the HUD keeps its 16:9 shape; movies letterboxed)
 	Schermi di console portatili e tablet (3:2, 1:1, 8:7, iPad): tutto lo schermo, la visuale più alta che a 16:9 (l'HUD mantiene la forma 16:9; filmati con bande)
+VSync:
+	VSync:
+Off: the FPS limit alone paces the game, not the display; better for streaming to another device, but the picture may tear
+	Disattivato: è solo il limite di FPS a dare il ritmo al gioco, non lo schermo; meglio per lo streaming su un altro dispositivo, ma l'immagine può spezzarsi
+Each frame waits for the display: no tearing
+	Ogni fotogramma attende lo schermo: l'immagine non si spezza
+The game's prompts keep showing its own keys. F1 (the options menu), F11 (fullscreen) and F12 stay where they are.
+	I suggerimenti del gioco continuano a mostrare i suoi tasti. F1 (il menu delle opzioni), F11 (schermo intero) e F12 restano dove sono.
+F1, F11, F12 and the Options Menu buttons can't be hotkeys. With Boosters on, a hotkey is the Boosters' alone: the game no longer gets that key or button. Two boosters never share one: picking one that's taken swaps them. On a phone, the touch controls' buttons count as the controller's.
+	F1, F11, F12 e i pulsanti del menu delle opzioni non possono essere scorciatoie. Con i Booster attivi, una scorciatoia è solo dei Booster: il gioco non riceve più quel tasto o pulsante. Due booster non ne condividono mai una: sceglierne una già occupata li scambia. Su un telefono, i pulsanti dei comandi touch valgono come quelli del controller.

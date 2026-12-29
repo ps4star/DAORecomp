@@ -181,11 +181,11 @@ Hot_Row :: struct {
 // between 1x and it, it while held, or a press stepping 1x 2x 4x 8x
 SPEED_MODES :: [4]string{"Always", "Toggle", "Hold", "Cycle 1/2/4/8"}
 SPEED_MODE_IDS :: [4]string{"always", "toggle", "hold", "cycle"}
-// never a hotkey: F1 (the options menu), F5-F7 (the field of view), F11 (fullscreen), F12, and the controller buttons
+// never a hotkey: F1 (the options menu), F11 (fullscreen), F12, and the controller buttons
 // that open the options menu (Input Map > Options Menu)
 hot_reserved :: proc(s: Settings, b: int) -> bool {
 	if b >= HOT_PAD {p := b - HOT_PAD; return s.menu_combo == 1 ? p == 4 || p == 5 : p == 6 || p == 7}
-	return b == 58 || (b >= 62 && b <= 64) || b == 68 || b == 69
+	return b == 58 || b == 68 || b == 69
 }
 hot_key :: proc(s: Settings, i: int) -> int {d := HOT_DEFAULT; v := s.boost_hot[i]; return v == 0 ? int(d[i]) : v == HOT_NONE ? 0 : int(v)}
 hot_set :: proc(i, b: int) {d := HOT_DEFAULT; settings.boost_hot[i] = b == int(d[i]) ? 0 : b == 0 ? HOT_NONE : u16(b)}
@@ -425,7 +425,7 @@ draw_input_map :: proc(g: ^Gui, r: ui.Rect) {
 		y = oi.y + row
 		separator(g, {oi.x, y, oi.w, 1})
 		if button(g, {oi.x, y + (row_h - px(g, 32)) / 2, bw, px(g, 32)}, "Reset Keyboard", active && len(remapped) > 0) {settings.key_map = {}; im_capture = 0; changed = true}
-		note_text(g, "The game's prompts keep showing its own keys. F1 (the options menu), F5 to F7 (field of view), F11 (fullscreen), F12 stay where they are.", {oi.x + bw + px(g, 16), y, oi.w - bw - px(g, 16), row_h}, DIM)
+		note_text(g, "The game's prompts keep showing its own keys. F1 (the options menu), F11 (fullscreen) and F12 stay where they are.", {oi.x + bw + px(g, 16), y, oi.w - bw - px(g, 16), row_h}, DIM)
 		row += row_h
 	}
 	when DAO_LR_ROWS { // (DAORecomp: no Boosters -- LR's)
@@ -473,14 +473,14 @@ draw_input_map :: proc(g: ^Gui, r: ui.Rect) {
 		}
 		if im_hot > 0 && input_ctx != nil {
 			if src, ok := input.listen(input_ctx, modifier_keys = true); ok {
-				if b := hot_binding_of(src); b > 0 && !hot_reserved(settings, b) {hot_assign(im_hot - 1, b); im_hot = 0; changed = true} // (F1, F5-F7, F11, F12, the Options Menu buttons: still listening)
+				if b := hot_binding_of(src); b > 0 && !hot_reserved(settings, b) {hot_assign(im_hot - 1, b); im_hot = 0; changed = true} // (F1, F11, F12, the Options Menu buttons: still listening)
 			}
 		}
 		y := oi.y + row
 		separator(g, {oi.x, y, oi.w, 1})
 		rw := max(px(g, 170), text_w(g.font, tr("Reset Hotkeys")) + px(g, 22))
 		if button(g, {oi.x, y + (row_h - px(g, 32)) / 2, rw, px(g, 32)}, "Reset Hotkeys", active && (settings.boost_hot != [11]u16{} || settings.speed_mode != 0)) {settings.boost_hot = {}; settings.speed_mode = 0; im_hot = 0; changed = true}
-		note_text(g, "F1, F5 to F7, F11, F12 and the Options Menu buttons can't be hotkeys. With Boosters on, a hotkey is the Boosters' alone: the game no longer gets that key or button. Two boosters never share one: picking one that's taken swaps them. On a phone, the touch controls' buttons count as the controller's.", {oi.x + rw + px(g, 16), y, oi.w - rw - px(g, 16), row_h}, DIM)
+		note_text(g, "F1, F11, F12 and the Options Menu buttons can't be hotkeys. With Boosters on, a hotkey is the Boosters' alone: the game no longer gets that key or button. Two boosters never share one: picking one that's taken swaps them. On a phone, the touch controls' buttons count as the controller's.", {oi.x + rw + px(g, 16), y, oi.w - rw - px(g, 16), row_h}, DIM)
 		row += row_h
 	}
 	}

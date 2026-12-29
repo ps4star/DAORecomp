@@ -513,7 +513,8 @@ cfg_game_lines :: proc(b: ^strings.Builder, spec: Build_Spec = {}) {
 	if s.game_saturation != 100 {fmt.sbprintf(b, "XRC_GAME_SATURATION=%d\n", s.game_saturation)}
 	// (Features & Mods > Boosters: read by the game at start -- ovr_game.c)
 	input_map_cfg_lines(b, s) // (Input Map: XRC_PAD_MAP / XRC_KEY_MAP -- inputmap.odin)
-	if s.fps == FPS_VSYNC {fmt.sbprintf(b, "XRC_FPS=vsync\n")} else if s.fps > 60 {fmt.sbprintf(b, "XRC_FPS=%d\n", s.fps)} else if s.fps == 30 {fmt.sbprintf(b, "XRC_FPS=30\n")} // (Options > FPS: ovr_weiss.c lr_rate -- 30 through xrc_rt.c xrc_frame_limit)
+	if s.fps == FPS_VSYNC {fmt.sbprintf(b, "XRC_FPS=vsync\n")} else {fmt.sbprintf(b, "XRC_FPS=%d\n", s.fps)} // (Options > FPS: vk_d3d9.c fps_cap; Uncapped: VSync alone)
+	if s.no_vsync {fmt.sbprintf(b, "XRC_VSYNC=0\n")} // (Options > VSync: Off -- vk_d3d9.c make_swapchain)
 	if s.shadow_res == 0 {fmt.sbprintf(b, "XRC_NO_SHADOWS=1\n")}
 	if s.memory_2gb {fmt.sbprintf(b, "XRC_GUEST_2GB=1\n")}
 	if s.stretch {fmt.sbprintf(b, "XRC_STRETCH=1\n")}

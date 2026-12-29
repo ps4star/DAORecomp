@@ -2501,3 +2501,13 @@ Handheld
 	携帯機
 Handheld and tablet screens (3:2, 1:1, 8:7, iPad): the whole screen, the view taller than at 16:9 (the HUD keeps its 16:9 shape; movies letterboxed)
 	携帯機・タブレットの画面（3:2、1:1、8:7、iPad）：画面全体を使用。16:9 より縦に広い視界（HUD は 16:9 の形のまま。ムービーは上下に黒帯）
+VSync:
+	垂直同期（VSync）:
+Off: the FPS limit alone paces the game, not the display; better for streaming to another device, but the picture may tear
+	オフ：ディスプレイではなくFPS上限だけでゲームの速度を調整します。別の機器へのストリーミングに向いていますが、画面が乱れることがあります
+Each frame waits for the display: no tearing
+	各フレームがディスプレイを待ちます：画面の乱れなし
+The game's prompts keep showing its own keys. F1 (the options menu), F11 (fullscreen) and F12 stay where they are.
+	ゲーム内の表示はゲーム本来のキーのままです。F1（オプションメニュー）、F11（フルスクリーン）、F12 は変わりません。
+F1, F11, F12 and the Options Menu buttons can't be hotkeys. With Boosters on, a hotkey is the Boosters' alone: the game no longer gets that key or button. Two boosters never share one: picking one that's taken swaps them. On a phone, the touch controls' buttons count as the controller's.
+	F1、F11、F12 とオプションメニューのボタンはホットキーにできません。ブースターがオンの間、ホットキーはブースター専用です：ゲームはそのキーやボタンを受け取りません。2 つのブースターが同じホットキーを共有することはありません：使用中のものを選ぶと入れ替わります。スマートフォンでは、タッチ操作のボタンはコントローラーのボタンとみなされます。

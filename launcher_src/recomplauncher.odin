@@ -156,7 +156,7 @@ rl_cfg_fill :: proc(b: ^strings.Builder, s: Settings) {
 		return strings.has_prefix(t, fmt.tprintf("%s=", k)) || strings.contains(t, fmt.tprintf("\n%s=", k))
 	}
 	put :: proc(b: ^strings.Builder, k, v: string) {if !have(b, k) {fmt.sbprintf(b, "%s=%s\n", k, v)}}
-	put(b, "XRC_FPS", "60")
+	put(b, "XRC_FPS", "vsync")
 	put(b, "XRC_FULLSCREEN", "0")
 	put(b, "XRC_STRETCH", "0")
 	put(b, "XRC_VK_ANISO", "0")

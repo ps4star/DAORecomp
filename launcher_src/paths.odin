@@ -165,6 +165,7 @@ Settings :: struct {
 	minimap_circle:  bool, // Minimap Shape: Circle (XRC_MINIMAP_CIRCLE=1 in the .cfg); else Default, the game's own tilted oval (hle_d3d9.c)
 	fullscreen:      bool, // Options > Display > Start Fullscreen: On (XRC_FULLSCREEN=1 in the .cfg): the window fullscreen from the start (F11 still toggles; vk_d3d9.c)
 	display:         int, // Options > Display > Display: 0 the primary, 1..4 that display, 5 the last used (XRC_DISPLAY in the .cfg -- vk_d3d9.c disp_*)
+	no_vsync:        bool, // Options > Display > VSync: Off (XRC_VSYNC=0 in the .cfg -- vk_d3d9.c make_swapchain; default on)
 	mouse_confine:   bool, // Options > Display > Keep Mouse in Window (XRC_MOUSE_CONFINE=1 in the .cfg)
 	hdr:             bool, // Options > Display > HDR: On (XRC_HDR=1 in the .cfg): an HDR10 swap chain where the system offers one (vk_hdr.h)
 	hdr_peak:        int,  // its Peak Brightness, nits 400..4000 (XRC_HDR_PEAK)
@@ -222,7 +223,7 @@ settings := Settings {
 	audio           = true,
 	cutscene_blur   = true,
 	vibration       = true,
-	fps             = 60,
+	fps             = FPS_VSYNC, // (2026-12-23: the game has no limiter, and 60 did nothing before settings_version 5)
 	vulkan          = true,
 	graphics        = GRAPHICS_FANCY,
 	resolution      = RES_DEFAULT,
@@ -356,6 +357,8 @@ load_settings :: proc() {
 			settings.fullscreen = v == "1"
 		case "display":
 			if n_ok && n >= 0 && n <= 5 {settings.display = n}
+		case "no_vsync":
+			settings.no_vsync = v == "1"
 		case "mouse_confine":
 			settings.mouse_confine = v == "1"
 		case "hdr":
@@ -432,6 +435,7 @@ load_settings :: proc() {
 	}
 	// (before version 4, no Graphics: the preset the settings match, else Custom -- kept as they were)
 	if version < 4 {settings.graphics = graphics_matching()}
+	if version < 5 {settings.fps = FPS_VSYNC} // (before version 5 the FPS setting did nothing: the display's rate, as it was)
 	graphics_apply()
 }
 
@@ -440,7 +444,7 @@ save_settings :: proc() {_ = os.write_entire_file(data_path("settings.txt"), tra
 // the settings as settings.txt holds them (in the temp allocator)
 settings_text :: proc() -> string {
 	b := strings.builder_make(context.temp_allocator)
-	fmt.sbprintf(&b, "settings_version 4\n")
+	fmt.sbprintf(&b, "settings_version 5\n")
 	fmt.sbprintf(&b, "game_dir %s\n", settings.game_dir)
 	fmt.sbprintf(&b, "compiler %s\n", settings.compiler)
 	fmt.sbprintf(&b, "opt_level %d\n", settings.opt_level)
@@ -489,6 +493,7 @@ settings_text :: proc() -> string {
 	fmt.sbprintf(&b, "minimap_circle %d\n", settings.minimap_circle ? 1 : 0)
 	fmt.sbprintf(&b, "fullscreen %d\n", settings.fullscreen ? 1 : 0)
 	fmt.sbprintf(&b, "display %d\n", settings.display)
+	fmt.sbprintf(&b, "no_vsync %d\n", settings.no_vsync ? 1 : 0)
 	fmt.sbprintf(&b, "mouse_confine %d\n", settings.mouse_confine ? 1 : 0)
 	fmt.sbprintf(&b, "hdr %d\nhdr_peak %d\nhdr_paper %d\n", settings.hdr ? 1 : 0, settings.hdr_peak, settings.hdr_paper)
 	fmt.sbprintf(&b, "aniso %d\n", settings.aniso ? 1 : 0)
