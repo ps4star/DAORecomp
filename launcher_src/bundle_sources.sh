@@ -1,13 +1,13 @@
 # launcher/bundle_sources.sh -- sourced by launcher/build.sh and launcher/publish.sh (2026-12-17). bundle_sources GEN
 # prints, one per line, the SRC=DEST pairs this game's launcher bundle must hold byte for byte: the gen's pages and
 # table, the runtime, xrc.h, the Vulkan and FFmpeg headers, the PGO profile, and the hand-written override routines from
-# where they are edited (xrc_work/overrides/<game>: a gen copies them when it is made, so one edited later makes that gen
+# where they are edited (since 2026-12-23 DAORecomp's own xrc_dao/overrides, not xrc_work's older copy: a gen copies them when it is made, so one edited later makes that gen
 # stale). ff13decomp2's tools/bundle_verify/release_check.sh checks a launcher against them (bundle_check).
 PROFDATA=dao.profdata # (DAORecomp: none yet -- carried when build/pgo/dao.profdata is there)
 # (DAORecomp: the exe's folder, and -- only when the bundle carries them, LAUNCHER_DLL_TRANSLATIONS=1 -- each translated
 # middleware DLL's: xrc/dll_<tag>, tools/dlls.txt. Since 12-19 every DLL is hand-written C and launcher/build.sh packs
 # a gen without them)
-OVR_DIRS="/mnt/c/Users/psivstar/Documents/proj/xrc_work/overrides/Dragon Age Origins"
+OVR_DIRS="/mnt/c/Users/psivstar/Documents/proj/DAORecomp/xrc_dao/overrides/Dragon Age Origins"
 if [ -n "${LAUNCHER_DLL_TRANSLATIONS:-}" ]; then
 	OVR_DIRS="$OVR_DIRS
 $(for d in xrc/dll_*; do [ -d "$d" ] && printf '%s\n' "$(pwd)/$d"; done)"
