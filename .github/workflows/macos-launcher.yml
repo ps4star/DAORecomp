@@ -14,7 +14,7 @@ on:
         description: "Release tag (it must have bundle_macos.bin)"
         required: true
       runner: # (GitHub is short of Apple silicon Macs at times -- "not acquired by Runner", v6 -- and Intel ones are other machines)
-        description: "The Mac to build on (macos-latest, macos-15-intel): the app is for both kinds either way"
+        description: "The Mac to build on (macos-latest, macos-26-intel): the app is for both kinds either way"
         required: false
         default: macos-latest
 permissions:
@@ -51,8 +51,8 @@ jobs:
           path: odin
       - name: Odin
         run: |
-          # (an Intel Mac: Homebrew has no built LLVM 20 for it -- hours from source --, the image brings LLVM 18)
-          if [ "$(uname -m)" = arm64 ]; then brew install llvm@20; else export LLVM_CONFIG="$(brew --prefix llvm@18)/bin/llvm-config"; "$LLVM_CONFIG" --version; fi
+          # (installed already on the macOS 26 images: Homebrew has no built one for an Intel Mac, hours from source)
+          [ -x "$(brew --prefix llvm@20)/bin/llvm-config" ] || brew install llvm@20
           cd odin && ./build_odin.sh release
           ./odin version
       - name: MoltenVK and SDL2 (universal)

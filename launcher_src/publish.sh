@@ -3,7 +3,7 @@
 # launcher/publish.sh release TAG [REPO]   (WSL; after launcher/build.sh all) a GitHub release of the launchers
 #                                          (REPLACE=1: every earlier release and its tag deleted first)
 # launcher/publish.sh macos TAG            (WSL) the macOS launcher again for release TAG (after a failed run)
-#                                          (MAC_RUNNER=macos-15-intel: on an Intel Mac, when no Apple silicon one is free)
+#                                          (MAC_RUNNER=macos-26-intel: on an Intel Mac, when no Apple silicon one is free)
 # launcher/publish.sh update TAG [REPO]    (WSL; after launcher/build.sh for all four) release TAG's launchers replaced by
 #                                          the ones in build/, its tag moved to the commit pushed last (origin/main),
 #                                          and the macOS launcher built again for it
