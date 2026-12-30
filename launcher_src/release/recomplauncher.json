@@ -33,7 +33,6 @@
   "done": [
    "{data}/game/DAORecomp.build-id"
   ],
-  "keeps_copy": true,
   "options": [
    {
     "id": "compiler",
